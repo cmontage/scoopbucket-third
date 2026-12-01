@@ -1,27 +1,19 @@
 {
-  "version": "7.44.1",
-  "description": "Collaborative note taking",
-  "homepage": "https://www.notion.so/",
-  "license": {
-    "identifier": "Proprietary",
-    "url": "https://www.notion.so/Terms-and-Privacy-28ffdd083dc3473e9c2da6ec011b58ac"
+  "version": "7.46.0",
+  "description": "The all-in-one workspace for your notes, tasks, wikis, and databases.",
+  "homepage": "https://www.notion.so",
+  "license": "Proprietary",
+  "notes": "Your Notion data are storaged in '%LOCALAPPDATA%\\Notion'.",
+  "url": "https://desktop-release.notion-static.com/Notion%20Setup%207.46.0.exe#/dl.7z",
+  "hash": "sha512:1dd78fe7a8b0c0768e0aaf5b02caf02d1c7d6f1ea8982e7f45961d9263d0c7b08b67b217d3b1cf39738618d81f95ab8cde6b54a161ea03d382e46c4e3f744a0c",
+  "extract_dir": "$PLUGINSDIR",
+  "installer": {
+    "script": [
+      "Remove-Item \"$dir\\*\" -Exclude \"app-64.7z\"",
+      "Expand-7zipArchive \"$dir\\app-64.7z\" \"$dir\"",
+      "Remove-Item \"$dir\\app-64.7z\""
+    ]
   },
-  "architecture": {
-    "64bit": {
-      "url": "https://desktop-release.notion-static.com/Notion%20Setup%207.44.1.exe#/dl.7z",
-      "hash": "sha512:714e75a4b7b28fee45321053ce7e2ef755f5fa98e1aeff8f0dbafca1d438cb9b849871319195a2ac3cec3dd7e17f57ede70291e904d6f5ef7e00761b7952fa9f"
-    }
-  },
-  "pre_install": [
-    "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-    "Remove-Item \"$dir\\`$*\" -Recurse",
-    "# Disable auto-updates:",
-    "$yaml = \"$dir\\resources\\app-update.yml\"",
-    "$content = Get-Content $yaml | Foreach-Object {",
-    "  if ($_.StartsWith('url')) { \"$($_.Replace('url', '# url')) # Disabled by Scoop\" } else { $_ }",
-    "}",
-    "Set-Content $yaml -Value $content -Encoding ascii"
-  ],
   "shortcuts": [
     [
       "Notion.exe",
@@ -33,11 +25,7 @@
     "regex": "version:\\s+([\\d.]+)"
   },
   "autoupdate": {
-    "architecture": {
-      "64bit": {
-        "url": "https://desktop-release.notion-static.com/Notion%20Setup%20$version.exe#/dl.7z"
-      }
-    },
+    "url": "https://desktop-release.notion-static.com/Notion%20Setup%20$version.exe#/dl.7z",
     "hash": {
       "url": "$baseurl/latest.yml",
       "regex": "sha512:\\s+$base64"
