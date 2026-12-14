@@ -935,7 +935,7 @@ bucket/EnableLoopbackUtility-Portable.json, kkzzhizhou/scoop-apps, 0
 bucket/EnableLoopbackUtility.json, kkzzhizhou/scoop-apps, 0
 bucket/EncodeGUI-UserInstall.json, kkzzhizhou/scoop-apps, 0
 bucket/EncryptCare.json, kkzzhizhou/scoop-apps, 0
-bucket/Encrypto.json, kkzzhizhou/scoop-apps, 0
+bucket/Encrypto_dodorz.json, kkzzhizhou/scoop-apps, 0
 bucket/EnergyStar_batkiz.json, kkzzhizhou/scoop-apps, 0
 bucket/EnigmaVirtualBox-Portable.json, kkzzhizhou/scoop-apps, 0
 bucket/EnigmaVirtualBox.json, kkzzhizhou/scoop-apps, 0
@@ -3658,7 +3658,7 @@ bucket/YoutubeDownloader-Portable.json, kkzzhizhou/scoop-apps, 0
 bucket/Yscan.json, kkzzhizhou/scoop-apps, 0
 bucket/YsoGUI.json, kkzzhizhou/scoop-apps, 0
 bucket/Yu-Writer.json, kkzzhizhou/scoop-apps, 0
-bucket/Yuanbao.json, kkzzhizhou/scoop-apps, 0
+bucket/Yuanbao.json, akirco/aki-apps, 0
 bucket/Yudit.json, kkzzhizhou/scoop-apps, 0
 bucket/Yumi-Portable.json, kkzzhizhou/scoop-apps, 0
 bucket/YumiExFAT-Portable.json, kkzzhizhou/scoop-apps, 0
@@ -4646,6 +4646,7 @@ bucket/behinder_kengwang.json, kkzzhizhou/scoop-apps, 0
 bucket/belautils.json, kkzzhizhou/scoop-apps, 0
 bucket/bencode-editor.json, kkzzhizhou/scoop-apps, 0
 bucket/benjaminmichaelis.omp.json, kkzzhizhou/scoop-apps, 0
+bucket/bento.json, kkzzhizhou/scoop-apps, 0
 bucket/bepass.json, kkzzhizhou/scoop-apps, 0
 bucket/bepass_aliesbelik.json, kkzzhizhou/scoop-apps, 0
 bucket/beroot.json, kkzzhizhou/scoop-apps, 0
@@ -6324,8 +6325,8 @@ bucket/deepseek-harness-desktop.json, kkzzhizhou/scoop-apps, 0
 bucket/deepseek-harness-pre.json, kkzzhizhou/scoop-apps, 0
 bucket/deepseek-harness.json, kkzzhizhou/scoop-apps, 0
 bucket/deepseek-harness_TianXiaTech.json, kkzzhizhou/scoop-apps, 0
-bucket/deepseek-harness_WinApps-share.json, kkzzhizhou/scoop-apps, 0
 bucket/deepseek-harness_batkiz.json, kkzzhizhou/scoop-apps, 0
+bucket/deepseek-harness_windedge.json, kkzzhizhou/scoop-apps, 0
 bucket/deepx-code.json, kkzzhizhou/scoop-apps, 0
 bucket/deew.json, kkzzhizhou/scoop-apps, 0
 bucket/default-programs-editor.json, kkzzhizhou/scoop-apps, 0
@@ -6629,10 +6630,10 @@ bucket/dnspyx.json, kkzzhizhou/scoop-apps, 0
 bucket/dnsquerysniffer.json, kkzzhizhou/scoop-apps, 0
 bucket/dnsquerysniffer_kodybrown.json, kkzzhizhou/scoop-apps, 0
 bucket/dnstrace.json, kkzzhizhou/scoop-apps, 0
-bucket/dnsx.json, kkzzhizhou/scoop-apps, 0
 bucket/dnsx_ViCrack.json, kkzzhizhou/scoop-apps, 0
 bucket/dnsx_aliesbelik.json, kkzzhizhou/scoop-apps, 0
 bucket/dnsx_bright-angel.json, kkzzhizhou/scoop-apps, 0
+bucket/dnsx_opsqw.json, kkzzhizhou/scoop-apps, 0
 bucket/doc-downloader.json, kkzzhizhou/scoop-apps, 0
 bucket/docbank.json, kkzzhizhou/scoop-apps, 0
 bucket/docear.json, kkzzhizhou/scoop-apps, 0
@@ -6818,6 +6819,7 @@ bucket/driver-serial-pl2303-v1200.json, kkzzhizhou/scoop-apps, 0
 bucket/driver-serial-pl2303-v2008-3.3.2.105.json, kkzzhizhou/scoop-apps, 0
 bucket/driver-serial-pl2303-v2013-3.4.48.272.json, kkzzhizhou/scoop-apps, 0
 bucket/driver-serial-silabs-cp210x.json, kkzzhizhou/scoop-apps, 0
+bucket/driver-store-explorer.json, kkzzhizhou/scoop-apps, 0
 bucket/drivergenius_SayCV.json, kkzzhizhou/scoop-apps, 0
 bucket/drivermax-aoks.json, kkzzhizhou/scoop-apps, 0
 bucket/drivers-backup.json, kkzzhizhou/scoop-apps, 0
@@ -6874,7 +6876,7 @@ bucket/duckstation-preview_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
 bucket/duckstation-preview_hermanjustnu.json, kkzzhizhou/scoop-apps, 0
 bucket/duckstation.json, kkzzhizhou/scoop-apps, 0
 bucket/duckstation_Deide.json, kkzzhizhou/scoop-apps, 0
-bucket/duckstation_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
+bucket/duckstation_borger.json, kkzzhizhou/scoop-apps, 0
 bucket/duckstation_hermanjustnu.json, kkzzhizhou/scoop-apps, 0
 bucket/dudesuite.json, kkzzhizhou/scoop-apps, 0
 bucket/dudesuite_Toddli468.json, kkzzhizhou/scoop-apps, 0
@@ -6996,7 +6998,7 @@ bucket/ecopaste_WinApps-share.json, kkzzhizhou/scoop-apps, 0
 bucket/ecwolf.json, kkzzhizhou/scoop-apps, 0
 bucket/ed-market-connector.json, kkzzhizhou/scoop-apps, 0
 bucket/eden-nightly.json, kkzzhizhou/scoop-apps, 0
-bucket/eden-nightly_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
+bucket/eden-nightly_borger.json, kkzzhizhou/scoop-apps, 0
 bucket/eden.json, kkzzhizhou/scoop-apps, 0
 bucket/eden_Deide.json, kkzzhizhou/scoop-apps, 0
 bucket/eden_borger.json, kkzzhizhou/scoop-apps, 0
@@ -7008,7 +7010,7 @@ bucket/edge-portable-dev.json, kkzzhizhou/scoop-apps, 0
 bucket/edge-portable.json, kkzzhizhou/scoop-apps, 0
 bucket/edge-translator.json, kkzzhizhou/scoop-apps, 0
 bucket/edge.json, kkzzhizhou/scoop-apps, 0
-bucket/edge_WinApps-share.json, kkzzhizhou/scoop-apps, 0
+bucket/edge_echoiron.json, kkzzhizhou/scoop-apps, 0
 bucket/edgecookiesview.json, kkzzhizhou/scoop-apps, 0
 bucket/edgecookiesview_kodybrown.json, kkzzhizhou/scoop-apps, 0
 bucket/edgedriver-canary.json, kkzzhizhou/scoop-apps, 0
@@ -7081,6 +7083,7 @@ bucket/elixir@1.16.2-otp-25.json, kkzzhizhou/scoop-apps, 0
 bucket/elixir@1.16.2-otp-26.json, kkzzhizhou/scoop-apps, 0
 bucket/elixir_rivy.json, kkzzhizhou/scoop-apps, 0
 bucket/elvish_HUMORCE.json, kkzzhizhou/scoop-apps, 0
+bucket/ely-office.json, kkzzhizhou/scoop-apps, 0
 bucket/elyoffice.json, kkzzhizhou/scoop-apps, 0
 bucket/elyoffice_batkiz.json, kkzzhizhou/scoop-apps, 0
 bucket/elyterminal_batkiz.json, kkzzhizhou/scoop-apps, 0
@@ -7140,7 +7143,7 @@ bucket/encodegui-np.json, kkzzhizhou/scoop-apps, 0
 bucket/encore.json, kkzzhizhou/scoop-apps, 0
 bucket/encryptedregview.json, kkzzhizhou/scoop-apps, 0
 bucket/encryptedregview_kodybrown.json, kkzzhizhou/scoop-apps, 0
-bucket/encrypto_naderi.json, kkzzhizhou/scoop-apps, 0
+bucket/encrypto.json, kkzzhizhou/scoop-apps, 0
 bucket/encryptpad.json, kkzzhizhou/scoop-apps, 0
 bucket/endfield-essence-recognizer.json, kkzzhizhou/scoop-apps, 0
 bucket/endfield-gacha.json, kkzzhizhou/scoop-apps, 0
@@ -7485,7 +7488,7 @@ bucket/ffmpeg-shared-4.4.1.json, kkzzhizhou/scoop-apps, 0
 bucket/ffmpeg-shared-nightly.json, kkzzhizhou/scoop-apps, 0
 bucket/ffmpeg-shared-svt-av1-hdr.json, kkzzhizhou/scoop-apps, 0
 bucket/ffmpeg-shared-yt-dlp-nightly.json, kkzzhizhou/scoop-apps, 0
-bucket/ffmpeg-shared-yt-dlp-nightly_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
+bucket/ffmpeg-shared-yt-dlp-nightly_Myraxion.json, kkzzhizhou/scoop-apps, 0
 bucket/ffmpeg-yt-dlp-nightly.json, kkzzhizhou/scoop-apps, 0
 bucket/ffmpeg.json, akirco/aki-apps, 0
 bucket/ffmpegFreeUI_TianXiaTech.json, kkzzhizhou/scoop-apps, 0
@@ -8196,6 +8199,7 @@ bucket/ghidramod-nightly.json, kkzzhizhou/scoop-apps, 0
 bucket/ghidramod.json, kkzzhizhou/scoop-apps, 0
 bucket/ghips.json, kkzzhizhou/scoop-apps, 0
 bucket/ghir.json, kkzzhizhou/scoop-apps, 0
+bucket/ghost-downloader.json, kkzzhizhou/scoop-apps, 0
 bucket/ghostdownloader3-portable.json, kkzzhizhou/scoop-apps, 0
 bucket/ghostdownloader3.json, kkzzhizhou/scoop-apps, 0
 bucket/ghostscript_DoveBoy.json, kkzzhizhou/scoop-apps, 0
@@ -8892,6 +8896,7 @@ bucket/herdr_LaelLuo.json, kkzzhizhou/scoop-apps, 0
 bucket/herdr_windedge.json, kkzzhizhou/scoop-apps, 0
 bucket/hermes-desktop-portable.json, kkzzhizhou/scoop-apps, 0
 bucket/hermes-one.json, kkzzhizhou/scoop-apps, 0
+bucket/hermesagent-aoks.json, kkzzhizhou/scoop-apps, 0
 bucket/heroic-games-launcher.json, kkzzhizhou/scoop-apps, 0
 bucket/hetty.json, kkzzhizhou/scoop-apps, 0
 bucket/hetty_bright-angel.json, kkzzhizhou/scoop-apps, 0
@@ -9619,7 +9624,7 @@ bucket/jianqiezhushou.json, kkzzhizhou/scoop-apps, 0
 bucket/jianying-pro.json, ivaquero/scoopet, 0
 bucket/jianying.json, kkzzhizhou/scoop-apps, 0
 bucket/jianyingpro-with-ffmpeg.json, kkzzhizhou/scoop-apps, 0
-bucket/jianyingpro.json, kkzzhizhou/scoop-apps, 0
+bucket/jianyingpro.json, akirco/aki-apps, 0
 bucket/jianyingpro_TianXiaTech.json, kkzzhizhou/scoop-apps, 0
 bucket/jianyingpro_akirco.json, kkzzhizhou/scoop-apps, 0
 bucket/jiduscan.json, kkzzhizhou/scoop-apps, 0
@@ -9799,8 +9804,8 @@ bucket/kawanime.json, kkzzhizhou/scoop-apps, 0
 bucket/kaxaml.json, kkzzhizhou/scoop-apps, 0
 bucket/kaxaml_Deide.json, kkzzhizhou/scoop-apps, 0
 bucket/kazumi.json, kkzzhizhou/scoop-apps, 0
+bucket/kazumi_DoveBoy.json, kkzzhizhou/scoop-apps, 0
 bucket/kazumi_cc713.json, kkzzhizhou/scoop-apps, 0
-bucket/kazumi_wzv5.json, kkzzhizhou/scoop-apps, 0
 bucket/kbootopt.json, kkzzhizhou/scoop-apps, 0
 bucket/kcc.json, kkzzhizhou/scoop-apps, 0
 bucket/kcleaner.json, kkzzhizhou/scoop-apps, 0
@@ -9850,6 +9855,7 @@ bucket/keeperfx.json, kkzzhizhou/scoop-apps, 0
 bucket/keeweb.json, kkzzhizhou/scoop-apps, 0
 bucket/kega-fusion.json, kkzzhizhou/scoop-apps, 0
 bucket/kelivo.json, kkzzhizhou/scoop-apps, 0
+bucket/kelpie.json, kkzzhizhou/scoop-apps, 0
 bucket/kenn-forge.json, kkzzhizhou/scoop-apps, 0
 bucket/kerbrute.json, kkzzhizhou/scoop-apps, 0
 bucket/kero.json, kkzzhizhou/scoop-apps, 0
@@ -9989,7 +9995,7 @@ bucket/kotlin-interactive-shell.json, kkzzhizhou/scoop-apps, 0
 bucket/kotlin-language-server.json, kkzzhizhou/scoop-apps, 0
 bucket/kototoro-portable.json, kkzzhizhou/scoop-apps, 0
 bucket/kototoro.json, kkzzhizhou/scoop-apps, 0
-bucket/kototoro_DoveBoy.json, kkzzhizhou/scoop-apps, 0
+bucket/kototoro_cc713.json, kkzzhizhou/scoop-apps, 0
 bucket/kova-file-manager.json, kkzzhizhou/scoop-apps, 0
 bucket/kova.json, kkzzhizhou/scoop-apps, 0
 bucket/kpcli.json, kkzzhizhou/scoop-apps, 0
@@ -10126,7 +10132,7 @@ bucket/lbry-desktop.json, kkzzhizhou/scoop-apps, 0
 bucket/lbry.json, kkzzhizhou/scoop-apps, 0
 bucket/lceda-pro.json, ivaquero/scoopet, 0
 bucket/lceda-pro_SayCV.json, kkzzhizhou/scoop-apps, 0
-bucket/lceda-pro_chawyehsu.json, kkzzhizhou/scoop-apps, 0
+bucket/lceda-pro_Scoopforge.json, kkzzhizhou/scoop-apps, 0
 bucket/lceda.json, ivaquero/scoopet, 0
 bucket/lcow.json, kkzzhizhou/scoop-apps, 0
 bucket/ldap-admin.json, kkzzhizhou/scoop-apps, 0
@@ -10487,7 +10493,6 @@ bucket/locale-emulator.json, kkzzhizhou/scoop-apps, 0
 bucket/locale-remulator.json, kkzzhizhou/scoop-apps, 0
 bucket/locale-remulator_Myraxion.json, kkzzhizhou/scoop-apps, 0
 bucket/locale-remulator_hu3rror.json, kkzzhizhou/scoop-apps, 0
-bucket/localsend-aoks.json, kkzzhizhou/scoop-apps, 0
 bucket/localsend-cli_DoveBoy.json, kkzzhizhou/scoop-apps, 0
 bucket/localsend-setup.json, kkzzhizhou/scoop-apps, 0
 bucket/localsend.json, kkzzhizhou/scoop-apps, 0
@@ -10688,6 +10693,7 @@ bucket/mailpassview.json, kkzzhizhou/scoop-apps, 0
 bucket/mailpv.json, kkzzhizhou/scoop-apps, 0
 bucket/mailsend-go_rivy.json, kkzzhizhou/scoop-apps, 0
 bucket/mailspring.json, kkzzhizhou/scoop-apps, 0
+bucket/mailx.json, kkzzhizhou/scoop-apps, 0
 bucket/majdata.json, kkzzhizhou/scoop-apps, 0
 bucket/majsoul-ex.json, kkzzhizhou/scoop-apps, 0
 bucket/maka.json, kkzzhizhou/scoop-apps, 0
@@ -10762,7 +10768,6 @@ bucket/marktext.json, kkzzhizhou/scoop-apps, 0
 bucket/marktext_DoveBoy.json, kkzzhizhou/scoop-apps, 0
 bucket/marktext_akirco.json, kkzzhizhou/scoop-apps, 0
 bucket/markview.json, kkzzhizhou/scoop-apps, 0
-bucket/markview_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
 bucket/martianmono-variable.json, kkzzhizhou/scoop-apps, 0
 bucket/martianmono.json, kkzzhizhou/scoop-apps, 0
 bucket/maskit.json, kkzzhizhou/scoop-apps, 0
@@ -11478,8 +11483,8 @@ bucket/musicbee.json, kkzzhizhou/scoop-apps, 0
 bucket/musicbee_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
 bucket/musicbrainz-picard.json, kkzzhizhou/scoop-apps, 0
 bucket/musicdecrypto.json, kkzzhizhou/scoop-apps, 0
-bucket/musicfox.json, kkzzhizhou/scoop-apps, 0
-bucket/musicfox_akirco.json, kkzzhizhou/scoop-apps, 0
+bucket/musicfox.json, akirco/aki-apps, 0
+bucket/musicfox_ygguorun.json, kkzzhizhou/scoop-apps, 0
 bucket/musicfree-np.json, kkzzhizhou/scoop-apps, 0
 bucket/musicfree.json, kkzzhizhou/scoop-apps, 0
 bucket/musicfreedesktop.json, kkzzhizhou/scoop-apps, 0
@@ -11624,6 +11629,7 @@ bucket/neeview_mo-san.json, kkzzhizhou/scoop-apps, 0
 bucket/nefcon.json, kkzzhizhou/scoop-apps, 0
 bucket/neil.json, kkzzhizhou/scoop-apps, 0
 bucket/nekobox.json, kkzzhizhou/scoop-apps, 0
+bucket/nekodrop.json, kkzzhizhou/scoop-apps, 0
 bucket/nekokolpa2.json, kkzzhizhou/scoop-apps, 0
 bucket/nekomata.json, kkzzhizhou/scoop-apps, 0
 bucket/nekoray.json, kkzzhizhou/scoop-apps, 0
@@ -11686,10 +11692,10 @@ bucket/netconnectchoose_kodybrown.json, kkzzhizhou/scoop-apps, 0
 bucket/netease-dd.json, kkzzhizhou/scoop-apps, 0
 bucket/netease-ds.json, kkzzhizhou/scoop-apps, 0
 bucket/neteasemusic-cvp.json, kkzzhizhou/scoop-apps, 0
-bucket/neteasemusic.json, kkzzhizhou/scoop-apps, 0
+bucket/neteasemusic.json, ivaquero/scoopet, 0
 bucket/neteasemusic_DoveBoy.json, kkzzhizhou/scoop-apps, 0
-bucket/neteasemusic_Scoopforge.json, kkzzhizhou/scoop-apps, 0
 bucket/neteasemusic_akirco.json, kkzzhizhou/scoop-apps, 0
+bucket/neteasemusic_chawyehsu.json, kkzzhizhou/scoop-apps, 0
 bucket/neteasemusic_echoiron.json, kkzzhizhou/scoop-apps, 0
 bucket/neteasemusic_wzv5.json, kkzzhizhou/scoop-apps, 0
 bucket/neteasepopo.json, kkzzhizhou/scoop-apps, 0
@@ -13540,7 +13546,6 @@ bucket/poc2jar.json, kkzzhizhou/scoop-apps, 0
 bucket/poc2jar_bright-angel.json, kkzzhizhou/scoop-apps, 0
 bucket/pocket-id.json, kkzzhizhou/scoop-apps, 0
 bucket/pocketasterisk.json, kkzzhizhou/scoop-apps, 0
-bucket/pocketbase_LaelLuo.json, kkzzhizhou/scoop-apps, 0
 bucket/pocketsphinx.json, kkzzhizhou/scoop-apps, 0
 bucket/pocr.json, kkzzhizhou/scoop-apps, 0
 bucket/pocsuite3.json, kkzzhizhou/scoop-apps, 0
@@ -13747,7 +13752,6 @@ bucket/proguard_ViCrack.json, kkzzhizhou/scoop-apps, 0
 bucket/proguard_bright-angel.json, kkzzhizhou/scoop-apps, 0
 bucket/project-euler-offline.json, kkzzhizhou/scoop-apps, 0
 bucket/project-graph.json, kkzzhizhou/scoop-apps, 0
-bucket/project-graph_LaelLuo.json, kkzzhizhou/scoop-apps, 0
 bucket/project64-dev.json, kkzzhizhou/scoop-apps, 0
 bucket/project64-dev_borger.json, kkzzhizhou/scoop-apps, 0
 bucket/project64-dev_hermanjustnu.json, kkzzhizhou/scoop-apps, 0
@@ -14864,7 +14868,7 @@ bucket/rvgl.json, kkzzhizhou/scoop-apps, 0
 bucket/rxrepl.json, kkzzhizhou/scoop-apps, 0
 bucket/ryujinx-ava.json, kkzzhizhou/scoop-apps, 0
 bucket/ryujinx-canary.json, kkzzhizhou/scoop-apps, 0
-bucket/ryujinx-canary_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
+bucket/ryujinx-canary_borger.json, kkzzhizhou/scoop-apps, 0
 bucket/ryujinx.json, kkzzhizhou/scoop-apps, 0
 bucket/ryujinx_AkariiinMKII.json, kkzzhizhou/scoop-apps, 0
 bucket/ryujinx_Deide.json, kkzzhizhou/scoop-apps, 0
@@ -15248,7 +15252,7 @@ bucket/shadowsocksr-hmbsbige_DoveBoy.json, kkzzhizhou/scoop-apps, 0
 bucket/shadowsocksr-windows.json, kkzzhizhou/scoop-apps, 0
 bucket/shadowsocksrr.json, kkzzhizhou/scoop-apps, 0
 bucket/shadps4-dev.json, kkzzhizhou/scoop-apps, 0
-bucket/shadps4-dev_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
+bucket/shadps4-dev_borger.json, kkzzhizhou/scoop-apps, 0
 bucket/shadps4.json, kkzzhizhou/scoop-apps, 0
 bucket/shadps4_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
 bucket/shadps4_babo4d.json, kkzzhizhou/scoop-apps, 0
@@ -15934,10 +15938,10 @@ bucket/subDomainsBrute.json, kkzzhizhou/scoop-apps, 0
 bucket/subconverter_kkzzhizhou.json, kkzzhizhou/scoop-apps, 0
 bucket/subconverter_seumsc.json, kkzzhizhou/scoop-apps, 0
 bucket/subconverter_zhoujin7.json, kkzzhizhou/scoop-apps, 0
-bucket/subfinder.json, kkzzhizhou/scoop-apps, 0
 bucket/subfinder_Toddli468.json, kkzzhizhou/scoop-apps, 0
 bucket/subfinder_ViCrack.json, kkzzhizhou/scoop-apps, 0
 bucket/subfinder_bright-angel.json, kkzzhizhou/scoop-apps, 0
+bucket/subfinder_opsqw.json, kkzzhizhou/scoop-apps, 0
 bucket/subinacl_wangzq.json, kkzzhizhou/scoop-apps, 0
 bucket/sublime-keygen.json, kkzzhizhou/scoop-apps, 0
 bucket/sublime-merge-dev.json, kkzzhizhou/scoop-apps, 0
@@ -16903,7 +16907,7 @@ bucket/ungoogled-chromium_HUMORCE.json, kkzzhizhou/scoop-apps, 0
 bucket/uni.json, kkzzhizhou/scoop-apps, 0
 bucket/uniCSVed.json, kkzzhizhou/scoop-apps, 0
 bucket/uniclipboard.json, kkzzhizhou/scoop-apps, 0
-bucket/uniclipboard_hu3rror.json, kkzzhizhou/scoop-apps, 0
+bucket/uniclipboard_ScoopInstaller.json, kkzzhizhou/scoop-apps, 0
 bucket/unicodia.json, kkzzhizhou/scoop-apps, 0
 bucket/unicsved_naderi.json, kkzzhizhou/scoop-apps, 0
 bucket/uniextract.json, kkzzhizhou/scoop-apps, 0
@@ -17030,6 +17034,7 @@ bucket/userassistview_kodybrown.json, kkzzhizhou/scoop-apps, 0
 bucket/userbenchmark.json, kkzzhizhou/scoop-apps, 0
 bucket/userprofilesview.json, kkzzhizhou/scoop-apps, 0
 bucket/userprofilesview_kodybrown.json, kkzzhizhou/scoop-apps, 0
+bucket/usque-app.json, kkzzhizhou/scoop-apps, 0
 bucket/ussf.json, kkzzhizhou/scoop-apps, 0
 bucket/util-linux-ng.json, kkzzhizhou/scoop-apps, 0
 bucket/utools-install.json, kkzzhizhou/scoop-apps, 0
@@ -18098,6 +18103,7 @@ bucket/woof.json, kkzzhizhou/scoop-apps, 0
 bucket/word-regex-tool.json, kkzzhizhou/scoop-apps, 0
 bucket/wordcraft.json, kkzzhizhou/scoop-apps, 0
 bucket/wordcraft_DoveBoy.json, kkzzhizhou/scoop-apps, 0
+bucket/wordgit.json, kkzzhizhou/scoop-apps, 0
 bucket/wordle.json, kkzzhizhou/scoop-apps, 0
 bucket/wordmark.json, kkzzhizhou/scoop-apps, 0
 bucket/wordweave.json, kkzzhizhou/scoop-apps, 0
@@ -18693,7 +18699,6 @@ bucket/zed_EFLKumo.json, kkzzhizhou/scoop-apps, 0
 bucket/zed_hu3rror.json, kkzzhizhou/scoop-apps, 0
 bucket/zedg.json, kkzzhizhou/scoop-apps, 0
 bucket/zedis.json, kkzzhizhou/scoop-apps, 0
-bucket/zedis_LaelLuo.json, kkzzhizhou/scoop-apps, 0
 bucket/zedra.json, kkzzhizhou/scoop-apps, 0
 bucket/zeebe-modeler.json, kkzzhizhou/scoop-apps, 0
 bucket/zeebe1.3.json, kkzzhizhou/scoop-apps, 0
