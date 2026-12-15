@@ -1,0 +1,48 @@
+{
+  "version": "3.6.7.0",
+  "description": "Screenshots, screen recording, OCR tool.",
+  "homepage": "https://pixpin.cn/",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://pixpin.cn/docs/policy/tos_zh_CN"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://down.pixpin.cn/PixPin_win_3.6.7.0.zip#/dl.zip",
+      "hash": "54df476e908f62de46e24d32450599f87e9d815dab452acfbe1d48985248c69b"
+    }
+  },
+  "extract_dir": "PixPin",
+  "shortcuts": [
+    [
+      "PixPin.exe",
+      "PixPin"
+    ]
+  ],
+  "persist": [
+    "Config",
+    "Data",
+    "History",
+    "OcrModel"
+  ],
+  "post_install": [
+    "$configPath = \"$persist_dir\\Config\\PixPinConfig.json\"",
+    "if (Test-Path $configPath) {",
+    "    return",
+    "}",
+    "$timestamp = [DateTimeOffset]::Now.ToUnixTimeSeconds()",
+    "$content = '{\"System.Update.UpgradeMode#s.win\":{\"t\":' + $timestamp + ',\"v\":0}}'",
+    "$content | Set-Content -Path $configPath -Encoding UTF8"
+  ],
+  "checkver": {
+    "url": "https://pixpin.cn/download/",
+    "regex": "PixPin_win_(\\d+(?:\\.\\d+)*)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://down.pixpin.cn/PixPin_win_$version.zip#/dl.zip"
+      }
+    }
+  }
+}
