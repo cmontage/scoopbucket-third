@@ -1,0 +1,26 @@
+{
+  "version": "0.17.4.0",
+  "description": "Rime for Windows",
+  "homepage": "https://rime.im/",
+  "license": "GPL-3.0-or-later",
+  "url": "https://github.com/rime/weasel/releases/download/0.17.4/weasel-0.17.4.0-installer.exe#/dl.7z",
+  "hash": "",
+  "installer": {
+    "script": [
+      "& \"$dir\\WeaselSetup.exe\" /i",
+      "& \"$dir\\WeaselDeployer.exe\" /install",
+      "& \"$dir\\WeaselServer.exe\""
+    ]
+  },
+  "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Recurse",
+  "uninstaller": {
+    "file": "uninstall.exe"
+  },
+  "checkver": {
+    "url": "https://api.github.com/repos/rime/weasel/releases/latest",
+    "regex": "weasel-([\\d.]+)-installer.exe"
+  },
+  "autoupdate": {
+    "url": "https://github.com/rime/weasel/releases/download/$matchHead/weasel-$version-installer.exe#/dl.7z"
+  }
+}
