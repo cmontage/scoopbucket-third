@@ -2,12 +2,12 @@
   "homepage": "https://wave.h2o.ai/",
   "description": "Realtime Web Apps and Dashboards for Python and R",
   "license": "Apache-2.0",
-  "version": "1.8.19",
+  "version": "1.9.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h2oai/wave/releases/download/v1.8.19/wave-1.8.19-windows-amd64.tar.gz",
-      "hash": "038c86e0ba442e8e913600f874438b5e0ce4a4202872132e2aacd475940b7b3d",
-      "extract_dir": "wave-1.8.19-windows-amd64"
+      "url": "https://github.com/h2oai/wave/releases/download/v1.9.0/wave-1.9.0-windows-amd64.tar.gz",
+      "hash": "ef3fbde868cc3f8ac70b470d1106f2f54f1e2dc05d1b22af0d0aa2421ada4507",
+      "extract_dir": "wave-1.9.0-windows-amd64"
     }
   },
   "bin": "waved.exe",

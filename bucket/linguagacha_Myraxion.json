@@ -1,15 +1,15 @@
 {
-  "version": "0.151.0",
+  "version": "0.152.0",
   "description": "使用 AI 能力一键翻译 小说、游戏、字幕 等文本内容的次世代文本翻译器",
   "homepage": "https://github.com/neavo/LinguaGacha",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.151.0/LinguaGacha_v0.151.0_Windows_x64.zip",
-      "hash": "ddb10ff7ed7be054749df791620041a748bfb584ca16b57fff635afe9ab2bdf7"
+      "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.152.0/LinguaGacha_v0.152.0_Windows_x64.zip",
+      "hash": "006551514046df2049db2c0ce15c68ebaff21c7f1320ec01a2d8b769196e7f3e"
     },
     "arm64": {
-      "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.151.0/LinguaGacha_v0.151.0_Windows_arm64.zip",
-      "hash": "7481bd65dfcda72a8df9fd8ec5fffc2ef624a50fc90c7c148dc1fd98f99b7cc9"
+      "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.152.0/LinguaGacha_v0.152.0_Windows_arm64.zip",
+      "hash": "6734e65fe47d2261298c647bd33d36b98fd75c21ca2c4dbc746d9254aec869f6"
     }
   },
   "license": "Freeware",

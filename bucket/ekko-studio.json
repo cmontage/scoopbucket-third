@@ -1,16 +1,16 @@
 {
-  "version": "0.8.46",
+  "version": "0.8.47",
   "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
   "homepage": "https://github.com/EKKOLearnAI/ekko-studio",
   "license": "BSL-1.1",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.46/Ekko.Studio-0.8.46-x64.exe#/dl.7z",
-      "hash": "c4228d4c5f1011767cd1c4dcde8b99c41378427a8b81ed287e664456d1f6d52e"
+      "url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.47/Ekko.Studio-0.8.47-x64.exe#/dl.7z",
+      "hash": "930e134e55bc110eef04615af01909779360f91defc528c96e6a30d11171e34f"
     },
     "arm64": {
-      "url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.exe#/dl.7z",
-      "hash": "c2f9fc28b84ab5cd68700d9e69f72c01137b9b2fcf8537500f0e01c1730756aa"
+      "url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.exe#/dl.7z",
+      "hash": "f2db529890de03ed705dada29e0003fdd1e154870d1974c50f0e684c4b10794e"
     }
   },
   "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app*.7z\" \"$dir\"",

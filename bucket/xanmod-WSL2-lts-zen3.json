@@ -14,15 +14,16 @@
   "suggest": {
     "modules": "sniffer/xanmod-WSL2-addons-lts-zen3"
   },
-  "version": "6.18.67-1.1",
-  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/6.18.67-locietta-WSL2-xanmod1.1-lts/bzImage-zen3",
-  "hash": "d2d489b8c5e42340a5d66d43ba0c3c1c45dca89a71e9ff8c14dc8ec10f1c01b1",
+  "version": "6.18.69-1.2",
+  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/6.18.69-locietta-WSL2-xanmod1.2-lts/bzImage-zen3",
+  "hash": "90e5b299d0c2a6bc955e0be2682b998b48c9b045eeb94f1f29c72b3123271b29",
   "checkver": {
     "script": [
-      "$LATEST = ((curl.exe -sL -H \"Authorization: Bearer $(Get-GitHubToken)\" https://api.github.com/repos/Locietta/xanmod-kernel-WSL2/tags?per_page=60 | ConvertFrom-Json).name | Select-String 'lts')[0]",
-      "$LATEST"
+      "$tags = git ls-remote --tags --refs --sort=-version:refname $json.homepage",
+      "if ($LASTEXITCODE) { throw \"Failed to list XanMod tags\" }",
+      "$tags -join \"`n\""
     ],
-    "regex": "(?<main>[\\d.]+)-locietta-WSL2-xanmod(?<xanmod>[\\d.]+)",
+    "regex": "(?m)\\trefs/tags/(?<main>\\d+(?:\\.\\d+)+)-locietta-WSL2-xanmod(?<xanmod>\\d+\\.[1-9]\\d*)-lts$",
     "replace": "${1}-${2}"
   },
   "autoupdate": {

@@ -1,15 +1,15 @@
 {
-  "version": "3.23.5",
+  "version": "3.22.6",
   "description": "Image viewer to view all common image formats including RAW and psd images",
   "homepage": "https://nomacs.org",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nomacs/nomacs/releases/download/3.23.5/nomacs-portable-win.zip",
-      "hash": "2888f67a084eb477224f7b421a2d58881f677cb3504d86d26511fe0088245398"
+      "url": "https://github.com/nomacs/nomacs/releases/download/3.22.6/nomacs-portable-win.zip",
+      "hash": "d40b355da246c1bbf99e62fc4f9a91bfee5bb562cede9a7b31fcd869fd5f9ae0"
     }
   },
-  "extract_dir": "nomacs-3.23.5",
+  "extract_dir": "nomacs-3.22.6",
   "pre_install": [
     "ensure \"$persist_dir\" | Out-Null",
     "Copy-Item \"$persist_dir\\settings.ini\" \"$dir\" -ErrorAction SilentlyContinue -Force"
@@ -25,8 +25,7 @@
     ]
   ],
   "checkver": {
-    "url": "https://github.com/nomacs/nomacs/tags",
-    "regex": "releases/tag/(.+?)\""
+    "github": "https://github.com/nomacs/nomacs"
   },
   "autoupdate": {
     "architecture": {

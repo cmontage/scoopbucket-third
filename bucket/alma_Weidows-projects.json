@@ -1,13 +1,13 @@
 {
-  "version": "0.4.2833",
+  "version": "0.4.2879",
   "description": "Elegant AI Provider Orchestration",
   "homepage": "https://alma.now/",
   "license": "Proprietary",
   "##": "0.4.5xx 起上游改用自研 almapack 打包: 安装包内是平铺的应用文件, 不再有 electron-builder 的 $PLUGINSDIR/app-64.7z. pre_install 兼容两种布局",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.2833/alma-0.4.2833-win-x64.exe#/dl.7z",
-      "hash": "32edc5add1f251773b32d33578194c66c970a4f4005f65b66a9f48dbc93a10b2",
+      "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.2879/alma-0.4.2879-win-x64.exe#/dl.7z",
+      "hash": "a24d1dc15a39557aec133000a0b99589569608b292f1911c3e351f8a23d54bd6",
       "pre_install": [
         "$archive = \"$dir\\`$PLUGINSDIR\\app-64.7z\"",
         "if (Test-Path $archive) { Expand-7zipArchive $archive $dir }",

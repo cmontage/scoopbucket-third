@@ -1,12 +1,12 @@
 {
-  "version": "6.3",
+  "version": "6.4",
   "description": "Real-time Game Screen Translation Software",
   "homepage": "https://thanhkeke97.github.io/RSTGameTranslation",
   "license": "BSD-3-Clause",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/thanhkeke97/RSTGameTranslation/releases/download/V6.3/RSTGameTranslation_v6.3.zip",
-      "hash": "ba17e982801ab9e8d7bdded0262cc8b0bb710591f0bfcfea481bd640d3d1e442"
+      "url": "https://github.com/thanhkeke97/RSTGameTranslation/releases/download/V6.4/RSTGameTranslation_v6.4.zip",
+      "hash": "be937e6110a72c076bd79649274c4100d9e2c116b86480ed36ba3a0f7a29167d"
     }
   },
   "extract_dir": "RSTGameTranslation",

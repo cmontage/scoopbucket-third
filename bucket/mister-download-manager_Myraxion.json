@@ -1,13 +1,13 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "An open-source, clean-room download manager written from scratch in pure Rust.",
   "homepage": "https://misterdownloadmanager.com",
   "license": "GPL-3.0-or-later",
-  "extract_dir": "MisterDownloadManager-0.6.0-portable",
+  "extract_dir": "MisterDownloadManager-0.6.1-portable",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable.zip",
-      "hash": "dc854808602f54776d2e479b3093751d79c81e573283c25b8fe61a342fad854c"
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-portable.zip",
+      "hash": "75773fb74ca20b32b4a9e93ba78b358c8af4c5744f09605d946db48a1f991d75"
     }
   },
   "bin": [

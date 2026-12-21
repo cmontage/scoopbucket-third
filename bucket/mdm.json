@@ -1,0 +1,63 @@
+{
+  "version": "0.6.1",
+  "description": "A free download manager that downloads faster than IDM. Supports torrents, browser integration and 87 languages",
+  "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
+  "license": "GPL-3.0-only",
+  "notes": [
+    "User data is stored in persist\\data and linked to %APPDATA%\\misterdownloadmanager.",
+    "Restart your browser after installation. Enable Options > General > Use advanced browser integration in MDM."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-x64.zip",
+      "hash": "c9e0355962ec1cce19c3f9cb16e202f67f5c6806c0ef8baa6ab377a2d7c677d1",
+      "extract_dir": "MisterDownloadManager-0.6.1-x64"
+    },
+    "arm64": {
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-arm64.zip",
+      "hash": "2736fb84f63ee03a9edc7bf329ccae329533ca4ddec08d79529ed31e36899d31",
+      "extract_dir": "MisterDownloadManager-0.6.1-arm64"
+    }
+  },
+  "shortcuts": [
+    [
+      "misterdownloadmanager.exe",
+      "Mister Download Manager"
+    ]
+  ],
+  "installer": {
+    "script": [
+      "New-Item -ItemType Directory -Path \"$persist_dir\\data\" -Force | Out-Null",
+      "New-Item -ItemType Junction -Path \"$env:APPDATA\\misterdownloadmanager\" -Target \"$persist_dir\\data\" -Force | Out-Null",
+      "& \"$dir\\misterdownloadmanager-nmhost.exe\" --register $(if ($global) { '--all-users' })",
+      "if ($LASTEXITCODE -ne 0) { throw \"Browser integration registration failed ($LASTEXITCODE)\" }"
+    ]
+  },
+  "pre_uninstall": [
+    "& \"$dir\\misterdownloadmanager-nmhost.exe\" --unregister $(if ($global) { '--all-users' })",
+    "Remove-Item \"$env:APPDATA\\misterdownloadmanager\" -Recurse -Force -ErrorAction SilentlyContinue"
+  ],
+  "checkver": {
+    "github": "https://github.com/anefzaoui/misterdownloadmanager"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-x64.zip",
+        "hash": {
+          "url": "$baseurl/SHA256SUMS.txt",
+          "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-x64\\.zip"
+        },
+        "extract_dir": "MisterDownloadManager-$version-x64"
+      },
+      "arm64": {
+        "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-arm64.zip",
+        "hash": {
+          "url": "$baseurl/SHA256SUMS.txt",
+          "regex": "([a-fA-F0-9]{64})\\s+\\*?MisterDownloadManager-$version-arm64\\.zip"
+        },
+        "extract_dir": "MisterDownloadManager-$version-arm64"
+      }
+    }
+  }
+}

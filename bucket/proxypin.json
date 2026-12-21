@@ -1,26 +1,35 @@
 {
-  "version": "1.4.1",
-  "description": "Open-source, free HTTP(S) traffic capture tool.",
+  "version": "1.4.2.",
+  "description": "Open source free capture HTTP(S) traffic software ProxyPin, supporting full platform systems",
   "homepage": "https://github.com/wanghongenpin/proxypin",
-  "license": "Apache-2.0",
+  "license": {
+    "identifier": "Apache-2.0 license",
+    "url": "https://github.com/wanghongenpin/proxypin#Apache-2.0-1-ov-file"
+  },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.1/proxypin-windows-1.4.1.zip",
-      "hash": "9f16e457c319e94e54f54aad4487e23c3226129b2402c716671583ec7d7fcf64"
+      "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/proxypin-windows-1.4.2.exe",
+      "hash": "37e92a203716cb3f8af456440ad92175f6c35f9e50e5c8b5d732d4fcdb7483ce"
     }
   },
-  "extract_dir": "ProxyPin",
+  "innosetup": true,
+  "bin": "ProxyPin.exe",
   "shortcuts": [
     [
       "ProxyPin.exe",
       "ProxyPin"
     ]
   ],
-  "checkver": "github",
+  "checkver": {
+    "url": "https://api.github.com/repos/wanghongenpin/proxypin/releases/latest",
+    "jsonpath": "$..['tag_name', 'name', 'browser_download_url']",
+    "regex": "(?<tag>[0-9A-Za-z.]+).*?(?<name>[\\d.]+).*?(?<file>proxypin-windows.*?(?:[\\d.]+)?\\.exe)",
+    "replace": "${name}"
+  },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/wanghongenpin/proxypin/releases/download/v$version/proxypin-windows-$version.zip"
+        "url": "https://github.com/wanghongenpin/proxypin/releases/download/$matchTag/$matchFile"
       }
     }
   }

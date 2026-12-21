@@ -1,12 +1,12 @@
 {
-  "version": "0.4.7-nightly.49d03a9.20261219004615",
+  "version": "0.4.7-nightly.96227ff.20261220004419",
   "description": "Lightning-fast and Powerful Code Editor written in Rust (nightly builds)",
   "homepage": "http://lapce.dev/",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/lapce/lapce/releases/download/nightly/Lapce-windows-portable.zip",
-      "hash": "33e8c3586f6b06b093e0c04d609b9df80868b964299c65f5d15635e206901991"
+      "hash": "416a789ff904e73439b77209d0445831465f6f98e910dcbd186e84a4c733e617"
     }
   },
   "bin": [

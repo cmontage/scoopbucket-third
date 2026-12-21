@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "开源免费的跨平台抓包软件，支持手机扫码连接",
   "homepage": "https://github.com/wanghongenpin/proxypin",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.1/ProxyPin-windows-1.4.1.exe",
-      "hash": "219b15769938d79eeb6e1bc934ea5ac9e9e5d28f90a4fdeb28f7959c88a7bc28"
+      "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/ProxyPin-windows-1.4.2.exe",
+      "hash": "37e92a203716cb3f8af456440ad92175f6c35f9e50e5c8b5d732d4fcdb7483ce"
     }
   },
   "innosetup": true,

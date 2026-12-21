@@ -1,13 +1,13 @@
 {
   "homepage": "https://github.com/terrastruct/d2",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "license": "MIT",
   "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/terrastruct/d2/releases/download/v0.11.0/d2-v0.11.0-windows-amd64.tar.gz",
-      "hash": "a6a0c400a561bd10d4cecea772a3f61b301314ff5b22714de36a1073e50a2440",
-      "extract_dir": "d2-v0.11.0"
+      "url": "https://github.com/terrastruct/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64.tar.gz",
+      "hash": "f5c8086108c39c4e7da041974f92e59b7e27ffdfaf1c23fd976fcf28c66fabc6",
+      "extract_dir": "d2-v0.12.0"
     }
   },
   "bin": "bin/d2.exe",

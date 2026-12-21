@@ -1,0 +1,50 @@
+{
+  "version": "2.7.0",
+  "description": "Manga, Novel, and Video reader for Android",
+  "homepage": "https://github.com/Kototoro-app/Kototoro",
+  "license": {
+    "identifier": "Apache-2.0 license",
+    "url": "https://github.com/Kototoro-app/Kototoro#Apache-2.0-1-ov-file"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.0/Kototoro-2.7.0-windows-x64-release.msi",
+      "hash": "a40c1bf640287b224abce0988e0d9cd30d47580dc91527404a694b0ccd618a74"
+    }
+  },
+  "extract_dir": "Kototoro-App",
+  "installer": {
+    "script": [
+      "# handle runtime cache",
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
+      "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:LOCALAPPDATA\\Kototoro\"",
+      "Remove-Module -Name AppsUtils"
+    ]
+  },
+  "uninstaller": {
+    "script": [
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
+      "Dismount-ExternalRuntimeData -Target \"$env:LOCALAPPDATA\\Kototoro\"",
+      "Remove-Module -Name AppsUtils"
+    ]
+  },
+  "bin": "Kototoro.exe",
+  "shortcuts": [
+    [
+      "Kototoro.exe",
+      "Kototoro"
+    ]
+  ],
+  "checkver": {
+    "github": "https://api.github.com/repos/Kototoro-app/Kototoro/releases",
+    "jp": "$[0].tag_name",
+    "regex": "v([\\d.]+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Kototoro-app/Kototoro/releases/download/v$version/Kototoro-$version-windows-x64-release.msi"
+      }
+    }
+  }
+}

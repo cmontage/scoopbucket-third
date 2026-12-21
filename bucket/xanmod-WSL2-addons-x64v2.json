@@ -14,15 +14,16 @@
     ". $bucketsdir\\$($install.bucket)\\scripts\\IniFile.ps1",
     "$null = [IniFile]::WritePrivateProfileString(\"wsl2\", \"kernelModules\", $null, \"$env:USERPROFILE\\.wslconfig\")"
   ],
-  "version": "7.3.9-1.1",
-  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.9-locietta-WSL2-xanmod1.1/bzImage-x64v2-addons.vhdx.7z",
-  "hash": "f2f082e8099e86f2319f172d10ae345beb43e5d33d0c9397621a696fb817d893",
+  "version": "7.3.10-1.2",
+  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.10-locietta-WSL2-xanmod1.2/bzImage-x64v2-addons.vhdx.7z",
+  "hash": "f82e8276c9be8b2b744505ce1502bb8906e0b5227937b6eccdeff85eb7f4fbff",
   "checkver": {
     "script": [
-      "$LATEST = ((curl.exe -sL -H \"Authorization: Bearer $(Get-GitHubToken)\" https://api.github.com/repos/Locietta/xanmod-kernel-WSL2/tags?per_page=60 | ConvertFrom-Json).name | Select-String 'lts' -NotMatch)[0]",
-      "$LATEST"
+      "$tags = git ls-remote --tags --refs --sort=-version:refname $json.homepage",
+      "if ($LASTEXITCODE) { throw \"Failed to list XanMod tags\" }",
+      "$tags -join \"`n\""
     ],
-    "regex": "(?<main>[\\d.]+)-locietta-WSL2-xanmod(?<xanmod>[\\d.]+)",
+    "regex": "(?m)\\trefs/tags/(?<main>\\d+(?:\\.\\d+)+)-locietta-WSL2-xanmod(?<xanmod>\\d+\\.[1-9]\\d*)$",
     "replace": "${1}-${2}"
   },
   "autoupdate": {

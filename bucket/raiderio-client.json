@@ -21,7 +21,7 @@
     "$linkType = (Get-Item -Path \"$targetPath\" -ErrorAction SilentlyContinue).LinkType",
     "if (Test-Path \"$targetPath\") {",
     "    if ($linkType -eq 'Junction') {",
-    "        Remove-Item -Path \"$targetPath\" -Force",
+    "        Remove-Item -Path \"$targetPath\" -Force -Recurse",
     "    } else {",
     "        Get-ChildItem -Path \"$targetPath\" -Force | Move-Item -Destination $persist_dir -Force",
     "        Remove-Item -Path \"$targetPath\" -Force -Recurse",

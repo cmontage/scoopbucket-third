@@ -1,5 +1,5 @@
 {
-  "version": "20261219.0",
+  "version": "20261220.0",
   "description": "Microsoft Xbox 360 emulator",
   "homepage": "https://github.com/has207/xenia-edge/",
   "license": {
@@ -11,8 +11,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/has207/xenia-edge/releases/download/20261219.0/xenia_edge_20261219.0_windows.zip",
-      "hash": "16c624d25b9f17784627e7c61895c42ad18a1e5c114b4468f0a4b7aea486476a"
+      "url": "https://github.com/has207/xenia-edge/releases/download/20261220.0/xenia_edge_20261220.0_windows.zip",
+      "hash": "ecd6d567c91fa4af317bc97ddf0b86aab7ac05f8ed20e2faac26a39e81d7fce4"
     }
   },
   "pre_install": [

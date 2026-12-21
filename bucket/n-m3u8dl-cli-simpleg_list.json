@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
+  "version": "1.3.0",
   "description": "The gui for N_m3u8DL-CLI",
-  "homepage": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List/blob/master/README.md",
+  "homepage": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List",
   "license": "MIT",
   "depends": "n-m3u8dl-cli",
-  "url": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List/releases/download/v1.0.2/N_m3u8DL-CLI-SimpleG_List_v1.02_CompactUI.zip",
-  "hash": "0159d4671baff2b4c3fe296ead41f57025bd33f2e304193f548b970926dce35d",
+  "url": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List/releases/download/v1.3.0/N_m3u8DL-CLI-SimpleG_List_v1.3.0.zip",
+  "hash": "4cd5152561064e4c323ab436ab37896068cddf9ba3a374937c9b67734600342e",
   "bin": "N_m3u8DL-CLI-SimpleG_List.exe",
   "shortcuts": [
     [
@@ -13,10 +13,8 @@
       "N_m3u8DL-Gui"
     ]
   ],
-  "checkver": {
-    "github": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List"
-  },
+  "checkver": "github",
   "autoupdate": {
-    "url": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List/releases/download/v$version/N_m3u8DL-CLI-SimpleG_List_v$majorVersion.$minorVersion$patchVersion_CompactUI.zip"
+    "url": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List/releases/download/v$version/N_m3u8DL-CLI-SimpleG_List_v$version.zip"
   }
 }

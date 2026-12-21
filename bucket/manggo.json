@@ -1,10 +1,10 @@
 {
-  "version": "1.2.2",
+  "version": "1.4.1",
   "description": "A desktop translation and screenshot OCR assistant for academic reading, web browsing, and cross-language communication.",
   "homepage": "https://manggo.pylogmon.com/",
   "license": "Proprietary",
-  "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.2.2/Manggo-1.2.2-Windows-AMD64.exe#/dl.7z",
-  "hash": "d1beac2f2897da3868379720e30be2df1f76de04e557b49d544534cb59a9006f",
+  "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.1/manggo-1.4.1-windows-amd64.tar.gz",
+  "hash": "b072bd651a4a6f1a5cedba32d1d93a9e49aa572d80487391f79b40c3abdf1e96",
   "post_install": [
     "Remove-Item -Path \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
     "# 数据迁移",
@@ -23,7 +23,7 @@
   ],
   "shortcuts": [
     [
-      "bin\\Manggo.exe",
+      "Manggo.exe",
       "Manggo"
     ]
   ],
@@ -38,6 +38,6 @@
     "jsonpath": "$.tag_name"
   },
   "autoupdate": {
-    "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/$version/Manggo-$version-Windows-AMD64.exe#/dl.7z"
+    "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/$version/manggo-$version-windows-amd64.tar.gz"
   }
 }

@@ -50,7 +50,7 @@
       "    Remove-Item -Path \"$(appdir obs-studio)\\current\\obs-plugins\\$architecture\\$($_.Name)\" -Force -ErrorAction SilentlyContinue",
       "}",
       "Get-ChildItem -Path \"$dir\\data\\obs-plugins\" -Directory | ForEach-Object {",
-      "    Remove-Item -Path \"$(appdir obs-studio)\\current\\data\\obs-plugins\\$($_.Name)\" -Force -ErrorAction SilentlyContinue",
+      "    Remove-Item -Path \"$(appdir obs-studio)\\current\\data\\obs-plugins\\$($_.Name)\" -Force -Recurse -ErrorAction SilentlyContinue",
       "}"
     ]
   },

@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "开源免费的跨平台抓包软件，支持手机扫码连接",
   "homepage": "https://github.com/wanghongenpin/network_proxy_flutter",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.1/ProxyPin-windows7-x64.zip",
-      "hash": "01c263367bab84a24676c43de0f2918b05c4c44774923e6d82e00644c137b9f3"
+      "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/ProxyPin-windows7-x64.zip",
+      "hash": "b898d46a2f530cacacf9824875749d3d1c9aecdd3bc3982955e59713301e609e"
     }
   },
   "extract_dir": "ProxyPin",

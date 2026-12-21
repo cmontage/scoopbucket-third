@@ -1,0 +1,35 @@
+{
+  "version": "6.0.0",
+  "description": "A multi-platform proxy client based on Sing-box universal proxy tool-chain.",
+  "homepage": "https://github.com/hiddify/hiddify-next",
+  "license": {
+    "identifier": "CC-BY-NC-SA-4.0",
+    "url": "https://github.com/hiddify/hiddify-next/blob/main/LICENSE.md"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/hiddify/hiddify-next/releases/download/v6.0.0/Hiddify-Windows-Portable-x64.zip",
+      "hash": "085036c1631e1640297f2d5c1b27e9e9a81f6d2fff1beed6c0a7f9284a24ea50"
+    }
+  },
+  "extract_dir": "hiddify-next",
+  "bin": "Hiddify.exe",
+  "shortcuts": [
+    [
+      "Hiddify.exe",
+      "Hiddify"
+    ]
+  ],
+  "checkver": {
+    "url": "https://api.github.com/repos/hiddify/hiddify-next/releases",
+    "jsonpath": "$.[0].tag_name",
+    "regex": "([\\d.]+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/hiddify/hiddify-next/releases/download/v$version/Hiddify-Windows-Portable-x64.zip"
+      }
+    }
+  }
+}

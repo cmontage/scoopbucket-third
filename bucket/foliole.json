@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Desktop knowledge workspace for local reading and incremental review.",
   "homepage": "https://foliole.app",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/campfirium/foliole/releases/download/v0.9.0/Foliole-Windows-x64-0.9.0.exe#/dl.7z",
-      "hash": "a1f37b87c0ffaad98fa906f3ba92361ca0f3c58945a39eebd99b48cc086a1725",
+      "url": "https://github.com/campfirium/foliole/releases/download/v0.9.1/Foliole-Windows-x64-0.9.1.exe#/dl.7z",
+      "hash": "acdf5c1fe8e96ba5b42ef40a6193facb9622018c73b970b27aff195e668115ef",
       "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
     }
   },

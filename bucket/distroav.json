@@ -50,7 +50,7 @@
       "Get-ChildItem -Path \"$dir\\bin\\$architecture\" -File | ForEach-Object {",
       "    Remove-Item -Path \"$(appdir obs-studio)\\current\\obs-plugins\\$architecture\\$($_.Name)\" -Force -ErrorAction SilentlyContinue",
       "}",
-      "Remove-Item -Path \"$(appdir obs-studio)\\current\\data\\obs-plugins\\distroav\" -Force -ErrorAction SilentlyContinue"
+      "Remove-Item -Path \"$(appdir obs-studio)\\current\\data\\obs-plugins\\distroav\" -Force -Recurse -ErrorAction SilentlyContinue"
     ]
   },
   "version": "6.2.2"

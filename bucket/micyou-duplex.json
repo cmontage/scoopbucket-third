@@ -1,0 +1,47 @@
+{
+  "version": "2.2.3-duplex.1",
+  "description": "Turn your Android phone into a bidirectional microphone and PC audio receiver (MicYou Duplex fork, Wi-Fi / USB / Web)",
+  "homepage": "https://github.com/LaelLuo/MicYou",
+  "license": {
+    "identifier": "GPL-3.0-only",
+    "url": "https://github.com/LaelLuo/MicYou/blob/master/LICENSE"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/LaelLuo/MicYou/releases/download/v2.2.3-duplex.1/MicYou-Win-2.2.3-duplex.1-x64-portable.zip",
+      "hash": "a79a4d122f47428936d4bc48d6533481590469a1c11808b2a956ebc2ba4273fb"
+    }
+  },
+  "bin": [
+    "micyou.exe",
+    "micyou-cli.exe",
+    "micyou-tui.exe"
+  ],
+  "shortcuts": [
+    [
+      "micyou.exe",
+      "MicYou Duplex"
+    ]
+  ],
+  "persist": "data",
+  "notes": [
+    "配置与双向路由隔离持久化在 persist\\data 目录（端口 18554 / Web 18443），与官方版 %APPDATA%\\micyou 互不干扰。",
+    "首次使用需安装普通 VB-CABLE（上行麦克风）与 Hi-Fi Cable（下行播放回环），可在应用引导页或驱动来源页下载安装。",
+    "桌面端与 Android 端（https://github.com/LaelLuo/MicYou/releases）需成对使用 v*-duplex.* 版本以匹配 1000+ 双向协议字段。"
+  ],
+  "checkver": {
+    "github": "https://api.github.com/repos/LaelLuo/MicYou/releases/latest",
+    "jsonpath": "$.tag_name",
+    "regex": "^v(?<version>[\\d.]+-duplex\\.[\\d]+)$"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/LaelLuo/MicYou/releases/download/v$version/MicYou-Win-$version-x64-portable.zip",
+        "hash": {
+          "mode": "download"
+        }
+      }
+    }
+  }
+}

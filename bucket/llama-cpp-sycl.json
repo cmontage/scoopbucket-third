@@ -1,12 +1,12 @@
 {
-  "version": "b13468",
+  "version": "b13526",
   "description": "LLM inference in C/C++ (SYCL-enabled)",
   "homepage": "https://github.com/ggml-org/llama.cpp",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13468/llama-b13468-bin-win-sycl-x64.zip",
-      "hash": "ffe53853009d6e134a3a76f07327ffdd8bffa956d30b48273b4c90b8a980a9bb"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13526/llama-b13526-bin-win-sycl-x64.zip",
+      "hash": "501a7aa27f57dd07c3f3fbe6f2736edff90f758787324cae8180b3f3309233b4"
     }
   },
   "bin": [

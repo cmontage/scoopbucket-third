@@ -1,11 +1,11 @@
 {
   "##": "Orca",
-  "version": "1.4.314",
+  "version": "1.4.315",
   "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop and mobile.",
   "homepage": "https://github.com/stablyai/orca",
   "license": "MIT",
-  "url": "https://github.com/stablyai/orca/releases/download/v1.4.314/orca-windows-setup.exe#/dl.7z",
-  "hash": "243381ab3caa115ebe28a5279788dcb6c6e1b0093a29f5248bd1aa09f97fec9a",
+  "url": "https://github.com/stablyai/orca/releases/download/v1.4.315/orca-windows-setup.exe#/dl.7z",
+  "hash": "7415dfa5891ae5a28d07b7e7a3fb4c2b961057cf9f672a6d0379b41af1aa0457",
   "pre_install": [
     "Move-Item \"$dir\\`$PLUGINSDIR\\app-64.7z\" $dir -Force",
     "Remove-Item $dir\\* -Exclude app-64.7z -Force -Recurse",

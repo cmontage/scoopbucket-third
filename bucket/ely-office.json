@@ -1,12 +1,12 @@
 {
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Seven offline-first desktop apps for documents, slides, sheets, PDF, mail, git and notes",
   "homepage": "https://office.elygpui.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ELY-Open-Source/ElyOffice/releases/download/v0.1.21/ElyOffice-0.1.21-windows-x86_64-setup.exe#/dl.7z",
-      "hash": "7dedfa3a8269645922157e73ded91be4b1d75833297234c157538c2cde7f8070"
+      "url": "https://github.com/ELY-Open-Source/ElyOffice/releases/download/v0.1.22/ElyOffice-0.1.22-windows-x86_64-setup.exe#/dl.7z",
+      "hash": "a9745256e7a3035d59420804a25641fe045b4164a027466dd5a43689d58a24d0"
     }
   },
   "pre_install": [

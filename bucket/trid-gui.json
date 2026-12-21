@@ -1,6 +1,6 @@
 {
   "##": "Autoupdate only updates TrID Definitions. If the main program updates, please change hashes manually",
-  "version": "1.95-26.12.16",
+  "version": "1.95-26.12.19",
   "description": "A GUI utility designed to identify file types from their binary signatures.",
   "homepage": "https://www.mark0.net/soft-tridnet-e.html",
   "license": "Shareware",
@@ -12,7 +12,7 @@
     "https://www.mark0.net/download/trid_net.zip"
   ],
   "hash": [
-    "940a4ed87604eeeb705a6847e7f12075a5dee609e31ba0905a065ef3f392d33d",
+    "ec6516c7368e9b2dcb4cb72382be5328c893117cdcfc21400c339dda5325f4a3",
     "29f2eaa9bd9c1d303d3f031f1c4b29fb1fd628027182f56b7719063b53a5605d"
   ],
   "shortcuts": [

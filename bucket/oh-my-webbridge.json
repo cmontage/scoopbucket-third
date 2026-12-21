@@ -1,16 +1,16 @@
 {
-  "version": "0.6.2",
+  "version": "0.7.0",
   "description": "Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension.",
   "homepage": "https://oh-my-webbridge.github.io",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/download/v0.6.2/omw-0.6.2-windows-amd64.zip",
-      "hash": "9c6d9ca5f2a8129ef407cadd698094be846e8a788fb39f65784d79cce95be4f5"
+      "url": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/download/v0.7.0/omw-0.7.0-windows-amd64.zip",
+      "hash": "3256a4300a3b71f1f9f41b31fa9005cef5e0e9aaa1220467701be7ed7785cf6a"
     },
     "arm64": {
-      "url": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/download/v0.6.2/omw-0.6.2-windows-arm64.zip",
-      "hash": "5227169bfd8d6e84ae2bf6fd50dcc37e9d09f840b12ac7913d0b9fb4b18e08b1"
+      "url": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/download/v0.7.0/omw-0.7.0-windows-arm64.zip",
+      "hash": "c1c7cf0dc3426e6af600ce63c16065afa643346497cf6d79de9d0aa25f0b4f72"
     }
   },
   "bin": "bin\\omw.exe",

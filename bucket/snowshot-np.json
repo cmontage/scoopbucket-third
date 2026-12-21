@@ -1,16 +1,16 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "description": "SnowShot 是一款功能强大的截图工具，集成了文字识别、翻译和 AI 对话等功能",
   "homepage": "https://github.com/mg-chao/snow-shot",
   "license": "Apache-2.0|GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mg-chao/snow-apps/releases/download/v1.9.0_snow-shot/snow-shot-1.9.0-windows-x64-offline.exe#/dl.7z",
-      "hash": "44ed479c34e011a17359d25ce1d3c276743da4eb8c3c7c04e8eb55d3dc248ffe"
+      "url": "https://github.com/mg-chao/snow-apps/releases/download/v1.9.1_snow-shot/snow-shot-1.9.1-windows-x64-offline.exe#/dl.7z",
+      "hash": "7cd598c9dbe3b8107c6db8876182b53088c25af0173d48a22f721845c047b2a1"
     },
     "arm64": {
-      "url": "https://github.com/mg-chao/snow-apps/releases/download/v1.9.0_snow-shot/snow-shot-1.9.0-windows-arm64-offline.exe#/dl.7z",
-      "hash": "a22f8ec8d276bfde3cb5865e3a35b68ac16c0b43480bfe11e216409d4c0c7e63"
+      "url": "https://github.com/mg-chao/snow-apps/releases/download/v1.9.1_snow-shot/snow-shot-1.9.1-windows-arm64-offline.exe#/dl.7z",
+      "hash": "212aa3fe2e9b25e16ee2d0922b473d7a55291bb138dd09d257942f9736db393c"
     }
   },
   "shortcuts": [

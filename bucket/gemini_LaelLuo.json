@@ -1,5 +1,5 @@
 {
-  "version": "1.26.0",
+  "version": "1.29.2",
   "description": "Google Gemini 官方独立桌面应用。",
   "homepage": "https://gemini.google.com/app/download",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://edgedl.me.gvt1.com/edgedl/diffgen-puffin/%7B533dd80c-942a-4464-b6a9-2e59428d784e%7D/0ed9d4c54ad202db65ddfc14d2fc46102f9dadef5cad3aa96ae8432f1681ca11#/dl.xz",
-      "hash": "0ed9d4c54ad202db65ddfc14d2fc46102f9dadef5cad3aa96ae8432f1681ca11"
+      "url": "https://edgedl.me.gvt1.com/edgedl/diffgen-puffin/%7B533dd80c-942a-4464-b6a9-2e59428d784e%7D/7e71093e5aad463f1582d11063d167cfe134918541a5c7b2ea39568e28978614#/dl.xz",
+      "hash": "7e71093e5aad463f1582d11063d167cfe134918541a5c7b2ea39568e28978614"
     },
     "arm64": {
-      "url": "https://edgedl.me.gvt1.com/edgedl/diffgen-puffin/%7B533dd80c-942a-4464-b6a9-2e59428d784e%7D/08dc2e3b46697d41b94e55dcac0eb60632058ce0ae93a93c66803fd1954fa4c0#/dl.xz",
-      "hash": "08dc2e3b46697d41b94e55dcac0eb60632058ce0ae93a93c66803fd1954fa4c0"
+      "url": "https://edgedl.me.gvt1.com/edgedl/diffgen-puffin/%7B533dd80c-942a-4464-b6a9-2e59428d784e%7D/110dedd7301dca993d947cdf255c4ecf720c84cc8757b13c998fbf8c29cfb92b#/dl.xz",
+      "hash": "110dedd7301dca993d947cdf255c4ecf720c84cc8757b13c998fbf8c29cfb92b"
     }
   },
   "pre_install": [
@@ -28,6 +28,23 @@
     "Get-ChildItem -LiteralPath $appDir.FullName -Force -ErrorAction Stop | Move-Item -Destination $dir -Force -ErrorAction Stop",
     "Remove-Item -LiteralPath $appDir.FullName -Recurse -Force -ErrorAction Stop",
     "if (-not (Test-Path -LiteralPath \"$dir\\Gemini.exe\" -PathType Leaf)) { throw \"Flattened Gemini.exe missing in $dir\" }"
+  ],
+  "post_install": [
+    "$realDir = if ($original_dir) { $original_dir } else { $dir }",
+    "$dirItem = Get-Item -LiteralPath $realDir -Force -ErrorAction SilentlyContinue",
+    "if ($dirItem -and $dirItem.Target) { $realDir = if ($dirItem.Target -is [array]) { [string]$dirItem.Target[0] } else { [string]$dirItem.Target } }",
+    "$realExe = Join-Path $realDir 'Gemini.exe'",
+    "if (Test-Path -LiteralPath $realExe -PathType Leaf) {",
+    "    $programs = [Environment]::GetFolderPath($(if ($global) { 'CommonPrograms' } else { 'Programs' }))",
+    "    $lnkPath = Join-Path $programs 'Scoop Apps\\Gemini.lnk'",
+    "    if (Test-Path -LiteralPath $lnkPath -PathType Leaf) {",
+    "        $wsh = New-Object -ComObject WScript.Shell",
+    "        $sc = $wsh.CreateShortcut($lnkPath)",
+    "        $sc.TargetPath = $realExe",
+    "        $sc.WorkingDirectory = $realDir",
+    "        $sc.Save()",
+    "    }",
+    "}"
   ],
   "shortcuts": [
     [
@@ -124,6 +141,7 @@
     "更新或卸载前请先完全退出 Gemini（包括托盘驻留及后台进程 GeminiAppLauncher.exe、GeminiConnector.exe），避免便携符号链接在进程占锁前被提前解除。",
     "设置页内“检查更新”显示不可用或未注册属预期行为（已脱离 GoogleUpdater，不会在 Scoop 目录外自动下载安装第二副本）。",
     "便携化映射：AppData/Gemini → persist/roaming、LocalAppData/Google/Gemini → persist/local/google-gemini、LocalAppData/Gemini → persist/local/gemini；既有普通目录将按文件名与大小核对后改名 *.scoop-portable-backup 并迁移至 persist。",
-    "本清单刻意不接管 %USERPROFILE%\\.gemini（该目录已承载其他 Gemini / Antigravity 工具配置）。"
+    "本清单刻意不接管 %USERPROFILE%\\.gemini（该目录已承载其他 Gemini / Antigravity 工具配置）。",
+    "开始菜单快捷方式 Gemini.lnk 在安装/更新时会自动指向当前真实版本目录（绕过 current 联接点，避免 GeminiAppLauncher 命名管道鉴权拒连导致光标闪烁）；若执行 scoop reset gemini 会还原为 current，固定到任务栏的快捷方式在跨版本更新后需重新固定。"
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "The ultimate open-source, clean-room download manager",
   "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-x64.zip",
-      "hash": "b3b95f18c18631f77d4a358eee6fbb61e39232d12221ea840576a3794605926e",
-      "extract_dir": "MisterDownloadManager-0.6.0-x64"
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-x64.zip",
+      "hash": "c9e0355962ec1cce19c3f9cb16e202f67f5c6806c0ef8baa6ab377a2d7c677d1",
+      "extract_dir": "MisterDownloadManager-0.6.1-x64"
     }
   },
   "bin": "misterdownloadmanager-cli.exe",
