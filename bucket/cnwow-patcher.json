@@ -1,13 +1,13 @@
 {
-  "version": "1.40.1",
+  "version": "1.41.0",
   "description": "国服《魔兽世界》客户端修复工具：解除模型和谐、恢复暴力表现和当前版本载入界面。",
   "homepage": "https://github.com/adavak/CNWoW_Patcher",
   "license": {
     "identifier": "Apache-2.0",
     "url": "https://github.com/adavak/CNWoW_Patcher/blob/master/LICENSE"
   },
-  "url": "https://github.com/adavak/CNWoW_Patcher/releases/download/v1.40.1/CNWoW_Patcher-v1.40.1.zip",
-  "hash": "a7dd0ac7fb1380ae964d79bfc9be60a4610f0e40c92453f4cd77847d57f5acb5",
+  "url": "https://github.com/adavak/CNWoW_Patcher/releases/download/v1.41.0/CNWoW_Patcher-v1.41.0.zip",
+  "hash": "6effefa7205061e5f7e58f8bc59a729cbe959e1943426471db31480e964802f3",
   "post_install": [
     "ensure \"$persist_dir\" | Out-Null",
     "$targetPath = \"$env:LocalAppData\\CN-WoW Patcher\"",
@@ -23,9 +23,7 @@
     "New-Item \"$targetPath\" -ItemType Junction -Target \"$persist_dir\" | Out-Null"
   ],
   "uninstaller": {
-    "script": [
-      "Remove-Item -Path \"$env:LocalAppData\\CN-WoW Patcher\" -Force -Recurse -ErrorAction SilentlyContinue"
-    ]
+    "script": "Remove-Item -Path \"$env:LocalAppData\\CN-WoW Patcher\" -Force -Recurse -ErrorAction SilentlyContinue"
   },
   "shortcuts": [
     [

@@ -1,12 +1,12 @@
 {
-  "version": "3.24.2-build.115",
+  "version": "3.24.3-build.116",
   "description": "BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.",
   "homepage": "https://baocut.com",
   "license": "BaoCut-Community-1.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/JimLiu/baocut/releases/download/baocut-v3.24.2-build.115/BaoCut-3.24.2-build.115-win-x64-vulkan.zip",
-      "hash": "a59071b346e3be0900121bcb36afd342bec1c29d2f63478314706af1c31fb865"
+      "url": "https://github.com/JimLiu/baocut/releases/download/baocut-v3.24.3-build.116/BaoCut-3.24.3-build.116-win-x64-vulkan.zip",
+      "hash": "56b289bc700129acd61a5a9a73c8e64b74f9224f1f22ed843f3d4ca3209715d5"
     }
   },
   "bin": "BaoCut.exe",

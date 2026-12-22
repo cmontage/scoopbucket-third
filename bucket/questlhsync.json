@@ -1,0 +1,43 @@
+{
+  "version": "1.28",
+  "description": "Sync lighthouse tracking with Quest or Steam Frame",
+  "homepage": "https://github.com/CreoleVR/QuestLHSync",
+  "license": "MIT",
+  "notes": [
+    "Requires SteamVR installed and run once (registered with openvr).",
+    "Enable this steamvr setting manually: activateMultipleDrivers"
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/CreoleVR/QuestLHSync/releases/download/v1.28/QuestLHSync-steamvr-1.28.zip",
+      "hash": "3703317d3810bed4bfaeed8f33bbec56d229567612fbaca7ba99439627b251d1"
+    }
+  },
+  "extract_dir": "questlhsync",
+  "installer": {
+    "script": [
+      "$vrPaths = Get-Content (Join-Path $env:LOCALAPPDATA \"openvr\\openvrpaths.vrpath\") -Raw | ConvertFrom-Json",
+      "$vrpathreg = $vrPaths.runtime | ForEach-Object { Join-Path $_ \"bin\\win64\\vrpathreg.exe\" } | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+      "if (-not $vrpathreg) { throw \"SteamVR not found: install and run it once, then try again\" }",
+      "& $vrpathreg adddriver \"$dir\"",
+      "if ($LASTEXITCODE -ne 0) { throw \"vrpathreg adddriver failed with exit code $LASTEXITCODE\" }"
+    ]
+  },
+  "uninstaller": {
+    "script": [
+      "$vrPaths = Get-Content (Join-Path $env:LOCALAPPDATA \"openvr\\openvrpaths.vrpath\") -Raw | ConvertFrom-Json",
+      "$vrpathreg = $vrPaths.runtime | ForEach-Object { Join-Path $_ \"bin\\win64\\vrpathreg.exe\" } | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+      "if (-not $vrpathreg) { throw \"SteamVR not found: install and run it once, then try again\" }",
+      "& $vrpathreg removedriver \"$dir\"",
+      "if ($LASTEXITCODE -ne 0) { throw \"vrpathreg removedriver failed with exit code $LASTEXITCODE\" }"
+    ]
+  },
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/CreoleVR/QuestLHSync/releases/download/v$version/QuestLHSync-steamvr-$version.zip"
+      }
+    }
+  }
+}

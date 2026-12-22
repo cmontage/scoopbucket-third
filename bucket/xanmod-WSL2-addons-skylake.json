@@ -14,9 +14,9 @@
     ". $bucketsdir\\$($install.bucket)\\scripts\\IniFile.ps1",
     "$null = [IniFile]::WritePrivateProfileString(\"wsl2\", \"kernelModules\", $null, \"$env:USERPROFILE\\.wslconfig\")"
   ],
-  "version": "7.3.10-1.2",
-  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.10-locietta-WSL2-xanmod1.2/bzImage-skylake-addons.vhdx.7z",
-  "hash": "813fbcfd60a0c5e56418ad62918f48b2f79758f00a8ce8ebfa46239075d22be3",
+  "version": "7.3.10-2.1",
+  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.10-locietta-WSL2-xanmod2.1/bzImage-skylake-addons.vhdx.7z",
+  "hash": "9fae4186a436cbc0fe57f8e05431a5d391b4cc67b6f0523d534d442217cd497f",
   "checkver": {
     "script": [
       "$tags = git ls-remote --tags --refs --sort=-version:refname $json.homepage",

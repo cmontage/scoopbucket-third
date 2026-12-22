@@ -14,9 +14,9 @@
   "suggest": {
     "modules": "sniffer/xanmod-WSL2-addons-lts-skylake"
   },
-  "version": "6.18.69-1.2",
-  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/6.18.69-locietta-WSL2-xanmod1.2-lts/bzImage-skylake",
-  "hash": "1db0fbbc1a7167f676cf4e84dd71242cf91cc3d52e707c2e6a215c3db7aaa4ba",
+  "version": "6.18.69-2.1",
+  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/6.18.69-locietta-WSL2-xanmod2.1-lts/bzImage-skylake",
+  "hash": "4222b69a779f6239e56cda202ed94f033103fb0691042d8dba7207ec07e2c990",
   "checkver": {
     "script": [
       "$tags = git ls-remote --tags --refs --sort=-version:refname $json.homepage",

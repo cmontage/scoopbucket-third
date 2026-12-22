@@ -1,13 +1,13 @@
 {
-  "version": "1.341.0-45244",
+  "version": "1.342.0-45837",
   "description": "Download and manage your addons, CC and mods.",
   "homepage": "https://download.curseforge.com",
   "license": {
     "identifier": "Freeware",
     "url": "https://www.overwolf.com/legal/terms"
   },
-  "url": "https://appsdl.overwolf.com/prod/apps/cfiahnpaolfnlgaihhmobmnjdafknjnjdpdabpcm/1.341.0-45244/setup.exe#/dl.7z",
-  "hash": "sha512:7eca52c789899b63493a9edee2e047086e1deaf5666d2c7b40d45251d6d73b0a2626143dc6a5b55a2091069d9a5627b48d62b5b1ccbd3fd52be43c3392f5049c",
+  "url": "https://appsdl.overwolf.com/prod/apps/cfiahnpaolfnlgaihhmobmnjdafknjnjdpdabpcm/1.342.0-45837/setup.exe#/dl.7z",
+  "hash": "sha512:adca27acba429bfe7065aeeb7c377d7d94830ad201a1a82fc4fbd723ce24def28cbdd63768af1d288b55f2ee9ce8a602ffc82aa188e264534c4da2394a0bcc78",
   "extract_dir": "$PLUGINSDIR",
   "installer": {
     "script": [

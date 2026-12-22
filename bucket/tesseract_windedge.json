@@ -1,12 +1,12 @@
 {
-  "version": "0.9.10",
+  "version": "0.9.11",
   "description": "Native desktop Matrix client built on the Matrix Rust SDK",
   "homepage": "https://surakin.github.io/tesseract",
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/surakin/tesseract/releases/download/v0.9.10/Tesseract-0.9.10-AMD64.exe#/dl.7z",
-      "hash": "3925de9aa1b88550cc07ab87d39ff78d51706dc72e05002172ed4118b98432df"
+      "url": "https://github.com/surakin/tesseract/releases/download/v0.9.11/Tesseract-0.9.11-AMD64.exe#/dl.7z",
+      "hash": "721811b8441b43f53f1fd1176c391e9bc777b40cb0282f0126df36b69ee16628"
     }
   },
   "bin": "bin\\Tesseract.exe",

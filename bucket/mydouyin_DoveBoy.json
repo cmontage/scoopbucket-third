@@ -1,5 +1,5 @@
 {
-  "version": "0.3.26",
+  "version": "0.3.28",
   "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
   "homepage": "https://mydouyin.pages.dev/",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.26/mydouyin-setup-0.3.26-amd64.exe#/dl.7z",
-      "hash": "608307414bb09cd5c4a2fef663b8486b1557b35983a22be93c409802d939f2f8"
+      "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.28/mydouyin-setup-0.3.28-amd64.exe#/dl.7z",
+      "hash": "fe54abd2ab07aeab15e79cc1ba7b0b20f057eaf0940e517c5ed4cf0b8635e718"
     },
     "arm64": {
-      "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.26/mydouyin-setup-0.3.26-arm64.exe#/dl.7z",
-      "hash": "cfd0f1ce4d00319469331b885c61623c54faabffc68a630997fa64e071a56ba0"
+      "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.28/mydouyin-setup-0.3.28-arm64.exe#/dl.7z",
+      "hash": "f62a59b92b98c431c20ad7d7e790ab0d371f3634875fa1dba9bb1b2fbcb16a32"
     }
   },
   "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Force -Recurse",

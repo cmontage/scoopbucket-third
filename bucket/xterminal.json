@@ -1,13 +1,12 @@
 {
-  "version": "5.12.18",
-  "description": "不仅是强大的SSH工具，更提供本地控制台，以及更多即将推出的开发相关功能，让您专注于创造卓越的代码",
+  "version": "5.12.66",
+  "description": "不仅是强大的SSH工具,更提供本地控制台,以及更多即将推出的开发相关功能,让您专注于创造卓越的代码",
   "homepage": "https://www.terminal.icu/",
   "license": "Freeware",
-  "notes": "https://github.com/ViCrack/scoop-bucket/blob/master/bucket/xterminal.json",
   "architecture": {
     "64bit": {
-      "url": "https://cdn-cn.xterminal.cn/xterminal/XTerminal-5.12.18-win-x64-installer.exe#/dl.7z",
-      "hash": "03ca56b3c816b09ddb3248ba1b8f8caa748a8b713a674c3519e2e04e590ee060",
+      "url": "https://cdn-cn.xterminal.cn/downloads/XTerminal-5.12.66-win-x64-installer.exe#/dl.7z",
+      "hash": "93f46e5ac1d5b7a00afc375975cc6f89a82357aefbdc829d27f8166788716718",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse"
@@ -27,7 +26,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://cdn-cn.xterminal.cn/xterminal/XTerminal-$version-win-x64-installer.exe#/dl.7z"
+        "url": "https://cdn-cn.xterminal.cn/downloads/XTerminal-$version-win-x64-installer.exe#/dl.7z"
       }
     }
   }

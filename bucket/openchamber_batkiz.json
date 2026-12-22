@@ -1,12 +1,12 @@
 {
-  "version": "2.11.0",
+  "version": "2.11.1",
   "description": "A rich interface for OpenCode.",
   "homepage": "https://github.com/openchamber/openchamber",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/openchamber/openchamber/releases/download/v2.11.0/OpenChamber-2.11.0-win-x64.exe#/dl.7z",
-      "hash": "3eea327c7620b7544e2a61a8251b7093e744def9ac2f8cb2394c445a9c5849ff"
+      "url": "https://github.com/openchamber/openchamber/releases/download/v2.11.1/OpenChamber-2.11.1-win-x64.exe#/dl.7z",
+      "hash": "5337f5f0cc3cae4a065bd74124782736dedc374ec5fc95887a2954294621d742"
     }
   },
   "pre_install": [

@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "插件化、定制化、无广告的免费音乐播放器",
   "homepage": "https://github.com/maotoumao/MusicFreeDesktop",
   "license": "AGPL-3.0 license",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-win32-x64-setup.exe",
-      "hash": "1bc03d916ee10a0849fb38ea36aebac71907c0b671fc182d1adbfbfb17351baf"
+      "url": "https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.2/MusicFree-1.0.2-win32-x64-setup.exe",
+      "hash": "3fd5ac1a01fa1f227ad39d6f6e735ea2c12ad734a00e5a2d9570b0db428e684c"
     }
   },
   "innosetup": true,

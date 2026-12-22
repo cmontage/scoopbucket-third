@@ -1,5 +1,5 @@
 {
-  "version": "0.9.6",
+  "version": "0.9.7",
   "description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
   "homepage": "https://github.com/chen08209/FlClash",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-setup.exe",
-      "hash": "06ed797ed4bfc830d8f9950813cdaeb57287fefcd3980fa9573f38fa4cb3c284"
+      "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-setup.exe",
+      "hash": "b7049d04a152ab7b0d8649eacf803b3ea4f8257c7417828e0506f33322c4efa0"
     },
     "arm64": {
-      "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-arm64-setup.exe",
-      "hash": "72104bbfff7133c890badade9ed1305f9638f49715e5a43a2451ab9134d9e999"
+      "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-arm64-setup.exe",
+      "hash": "4036df01d265d3446d492485455fac284cc8ba80aad5e5ae8a033de981406b6d"
     }
   },
   "innosetup": true,

@@ -1,18 +1,18 @@
 {
-  "version": "20261219.342",
+  "version": "20261221.363",
   "description": "Native client for Sheprd (formerly Herdr UI) on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local daemon.",
   "homepage": "https://sheprd.org",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sheprd-labs/sheprd/releases/download/v20261219.342/Sheprd-20261219.342-x86_64-pc-windows-msvc.zip",
-      "hash": "585641064ec320c09f71957c9a70eda8c9aad004f1ef29ec990ca6563ee5ddda",
-      "extract_dir": "Sheprd-20261219.342-x86_64-pc-windows-msvc"
+      "url": "https://github.com/sheprd-labs/sheprd/releases/download/v20261221.363/Sheprd-20261221.363-x86_64-pc-windows-msvc.zip",
+      "hash": "75e29273242c3f50376450a62140bc77b114da7757d8d89e4393d05b9fb10d17",
+      "extract_dir": "Sheprd-20261221.363-x86_64-pc-windows-msvc"
     },
     "arm64": {
-      "url": "https://github.com/sheprd-labs/sheprd/releases/download/v20261219.342/Sheprd-20261219.342-aarch64-pc-windows-msvc.zip",
-      "hash": "d1eee3a134d8238ff73ca37432cd0d248a7d4ab0c6e0d84674bad931bacea264",
-      "extract_dir": "Sheprd-20261219.342-aarch64-pc-windows-msvc"
+      "url": "https://github.com/sheprd-labs/sheprd/releases/download/v20261221.363/Sheprd-20261221.363-aarch64-pc-windows-msvc.zip",
+      "hash": "318809375380c34aee77d8a041b8bd3d76a3f47b442c7de79a1fa7dfbc6005b7",
+      "extract_dir": "Sheprd-20261221.363-aarch64-pc-windows-msvc"
     }
   },
   "bin": [

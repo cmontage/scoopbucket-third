@@ -1,12 +1,12 @@
 {
-  "version": "1.4.315",
+  "version": "1.4.316",
   "description": "Agent development environment for working with a fleet of parallel AI coding agents",
   "homepage": "https://onOrca.dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/stablyai/orca/releases/download/v1.4.315/orca-windows-setup.exe#/dl.7z",
-      "hash": "7415dfa5891ae5a28d07b7e7a3fb4c2b961057cf9f672a6d0379b41af1aa0457"
+      "url": "https://github.com/stablyai/orca/releases/download/v1.4.316/orca-windows-setup.exe#/dl.7z",
+      "hash": "93ff2ca0dd1092773e8f25994b2075ab2f2c3b6ab2d947457d362f1844c7231a"
     }
   },
   "pre_install": [

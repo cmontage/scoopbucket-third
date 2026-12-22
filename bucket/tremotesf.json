@@ -1,13 +1,13 @@
 {
-  "version": "2.10.1",
+  "version": "2.11.0",
   "description": "Remote GUI for transmission-daemon",
   "homepage": "https://github.com/equeim/tremotesf2",
   "license": "LGPL-2.1-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/equeim/tremotesf2/releases/download/2.10.1/tremotesf-2.10.1-Windows-x86_64-Release.zip",
-      "hash": "653095948cf04693da5db871a9dca08771e5461e987a8697b925235d918190fe",
-      "extract_dir": "tremotesf-2.10.1-Windows-x86_64-Release"
+      "url": "https://github.com/equeim/tremotesf2/releases/download/2.11.0/tremotesf-2.11.0-Windows-x86_64-Release.zip",
+      "hash": "a1cac82e0fc13f5f4f5a5cf1c9d0efb5a865c297502c139ec1e24bc32a58ec9a",
+      "extract_dir": "tremotesf-2.11.0-Windows-x86_64-Release"
     }
   },
   "shortcuts": [

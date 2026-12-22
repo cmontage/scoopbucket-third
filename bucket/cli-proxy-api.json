@@ -1,10 +1,10 @@
 {
-  "version": "8.1.32",
+  "version": "8.1.33",
   "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible API service",
   "homepage": "https://github.com/router-for-me/CLIProxyAPI",
   "license": "MIT",
-  "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.32/CLIProxyAPI_8.1.32_windows_amd64.zip",
-  "hash": "e79d560351f3c8dec7c6ac36e9f8a28a75e38fb25968b8e709ace6a8fd52fc60",
+  "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.33/CLIProxyAPI_8.1.33_windows_amd64.zip",
+  "hash": "d9215fb4baa2846c875f6ca26f22e6312533a19abbe09e58b59e8fbe992845d5",
   "bin": [
     [
       "cli-proxy-api.exe",

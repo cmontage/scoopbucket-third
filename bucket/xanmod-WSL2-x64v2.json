@@ -15,9 +15,9 @@
   "suggest": {
     "modules": "sniffer/xanmod-WSL2-addons-x64v2"
   },
-  "version": "7.3.10-1.2",
-  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.10-locietta-WSL2-xanmod1.2/bzImage-x64v2",
-  "hash": "c5d929e8becf8b4906ca2d36f7f8ec862a9888d95d5347ddbc97febcbadca6b8",
+  "version": "7.3.10-2.1",
+  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/7.3.10-locietta-WSL2-xanmod2.1/bzImage-x64v2",
+  "hash": "cc9690f319a70209561fb1ba7b597d7659ac9eb1e9dbc4bb6837bb15ecef74c6",
   "checkver": {
     "script": [
       "$tags = git ls-remote --tags --refs --sort=-version:refname $json.homepage",

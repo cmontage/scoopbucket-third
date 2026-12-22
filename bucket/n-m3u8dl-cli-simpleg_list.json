@@ -6,6 +6,7 @@
   "depends": "n-m3u8dl-cli",
   "url": "https://github.com/butaixianran/N_m3u8DL-CLI-SimpleG_List/releases/download/v1.3.0/N_m3u8DL-CLI-SimpleG_List_v1.3.0.zip",
   "hash": "4cd5152561064e4c323ab436ab37896068cddf9ba3a374937c9b67734600342e",
+  "extract_dir": "N_m3u8DL-CLI-SimpleG_List",
   "bin": "N_m3u8DL-CLI-SimpleG_List.exe",
   "shortcuts": [
     [

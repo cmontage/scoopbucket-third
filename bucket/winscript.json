@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts.",
   "homepage": "https://winscript.cc/",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/flick9000/winscript/releases/download/v3.1.0/winscript-installer.exe#/dl.7z",
-      "hash": "ed7ccd13307f5eef2f973db09101bd0c3470de6341f94c5fc96a3910512606c2",
+      "url": "https://github.com/flick9000/winscript/releases/download/v3.2.0/winscript-installer.exe#/dl.7z",
+      "hash": "94bfb93b8078583b2133511571670f3e064f6f6f91c30c411c19e5716a856387",
       "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse"
     }
   },

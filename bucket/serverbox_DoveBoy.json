@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2129",
+  "version": "1.0.2155",
   "description": "ServerBox - server status & toolbox",
   "homepage": "https://serverbox.lpkt.cn/",
   "license": {
     "identifier": "GPL-3.0 license",
-    "url": "https://github.com/lollipopkit/flutter_server_box#GPL-3.0-1-ov-file"
+    "url": "https://github.com/lollipopkit/ServerBox#GPL-3.0-1-ov-file"
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2129/ServerBox_v1.0.2129_windows_amd64.zip",
-      "hash": "e00652e73a65cd2ba8392de755f905661a1d666eb92737426b16b73173744cc5"
+      "url": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_windows_amd64.zip",
+      "hash": "242d7cf6e0465bc181dfd0c0db2fddb4c955bb5455a61eedd00cbbe7e291585e"
     }
   },
   "installer": {
@@ -37,15 +37,18 @@
     ]
   ],
   "checkver": {
-    "github": "https://api.github.com/repos/lollipopkit/flutter_server_box/releases",
+    "github": "https://api.github.com/repos/lollipopkit/ServerBox/releases",
     "jp": "$[*].assets[*].browser_download_url",
     "regex": "/releases/download/v([\\d.]+)/ServerBox_v([\\d.]+)_windows_amd64\\.zip"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/lollipopkit/flutter_server_box/releases/download/v$version/ServerBox_v$version_windows_amd64.zip"
+        "url": "https://github.com/lollipopkit/ServerBox/releases/download/v$version/ServerBox_v$version_windows_amd64.zip"
       }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS"
     }
   }
 }

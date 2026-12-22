@@ -1,12 +1,12 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Immich-Go GUI 是一个用于将照片和视频上传、迁移和备份到 Immich 的跨平台桌面应用程序。",
   "homepage": "https://github.com/shitan198u/immich-go-gui",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/shitan198u/immich-go-gui/releases/download/v1.6.0/Immich-Go-GUI-1.6.0-Windows-x86_64-Portable.zip",
-      "hash": "d7ef65a0a2d198443e2e32ef5e14f36ca15cd8c2168c29a91cf3cc5e8e669373"
+      "url": "https://github.com/shitan198u/immich-go-gui/releases/download/v1.7.0/Immich-Go-GUI-1.7.0-Windows-x86_64-Portable.zip",
+      "hash": "e2ca1a7cb20ef2e197172ea54a605f9bb592445cc84d5393e6c3ecd0b86f807f"
     }
   },
   "bin": "Immich-Go-GUI.exe",

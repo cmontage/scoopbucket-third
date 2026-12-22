@@ -1,0 +1,29 @@
+{
+  "version": "26.12.20",
+  "description": "Application designed to optimize and customize your Windows experience.",
+  "homepage": "https://winhance.net/",
+  "license": "CC-BY-4.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/memstechtips/Winhance/releases/download/v26.12.20/Winhance.Installer.exe",
+      "hash": "1007332698ca26afb558cf424a7c9fdb1a63acab7b75803a96ff315789d4c2e6"
+    }
+  },
+  "innosetup": true,
+  "shortcuts": [
+    [
+      "Winhance.exe",
+      "Winhance"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/memstechtips/Winhance"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/memstechtips/Winhance/releases/download/v$version/Winhance.Installer.exe"
+      }
+    }
+  }
+}

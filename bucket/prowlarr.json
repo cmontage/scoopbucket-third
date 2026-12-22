@@ -1,16 +1,16 @@
 {
-  "version": "3.1.0.5799",
+  "version": "3.2.1.5871",
   "description": "Prowlarr is an indexer manager/proxy built on the popular *arr .net/reactjs base stack.",
   "homepage": "https://prowlarr.com",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.1.0.5799/Prowlarr.master.3.1.0.5799.windows-core-x64.zip",
-      "hash": "576ae07fbd8858e3b7504dc0dc083f192dbe1b8f4fb69a1d98ff90d9db712904"
+      "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.1.5871/Prowlarr.master.3.2.1.5871.windows-core-x64.zip",
+      "hash": "4c95884a8786309ebf8205b3519810e29bc3a8d394f2e0f748f5e87d932c71d9"
     },
     "32bit": {
-      "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.1.0.5799/Prowlarr.master.3.1.0.5799.windows-core-x86.zip",
-      "hash": "79a6b895ac59227f68f94f5beb7f7c45e6348948caebeead1d2e7d5470913a21"
+      "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.1.5871/Prowlarr.master.3.2.1.5871.windows-core-x86.zip",
+      "hash": "f52623a8ddd4e7b3f0b25cea47f667be878e033675a74ccff35933ae4a10da24"
     }
   },
   "extract_dir": "Prowlarr",

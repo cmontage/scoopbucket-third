@@ -1,5 +1,5 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "description": "Another Mihomo GUI.",
   "homepage": "https://mihomo.party/",
   "license": {
@@ -8,24 +8,24 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-setup.exe#/dl.7z",
-      "hash": "f496eb22f3af1f65e99b447b25d287d3e95d31e7838c4d6e3c3475b41f79c48c",
+      "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-setup.exe#/dl.7z",
+      "hash": "6ae9dada62538ab3f0e2f71c937bc957def48f3c60d72867f500b4599bd804f1",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\" -Force -Recurse"
       ]
     },
     "32bit": {
-      "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-setup.exe#/dl.7z",
-      "hash": "1f396b5f9c1e98706c3672fefe643b083447453dbac8f636e128726f2a2bc908",
+      "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-ia32-setup.exe#/dl.7z",
+      "hash": "7632d9f3385941fc507be932defc4b6cd225fc6ce9cce85c144d39c34ac7784e",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\" -Force -Recurse"
       ]
     },
     "arm64": {
-      "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-setup.exe#/dl.7z",
-      "hash": "168fe8c774aeb850d57a57522d2e47ce56976cc671d87031a62929153f6f333c",
+      "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-arm64-setup.exe#/dl.7z",
+      "hash": "f4ee9728198a57c4103f827331cfb24ec54b8494f29a2d13a01194c34cbaebc3",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\" -Force -Recurse"

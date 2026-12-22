@@ -14,9 +14,9 @@
   "suggest": {
     "modules": "sniffer/xanmod-WSL2-addons-lts-zen3"
   },
-  "version": "6.18.69-1.2",
-  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/6.18.69-locietta-WSL2-xanmod1.2-lts/bzImage-zen3",
-  "hash": "90e5b299d0c2a6bc955e0be2682b998b48c9b045eeb94f1f29c72b3123271b29",
+  "version": "6.18.69-2.1",
+  "url": "https://github.com/Locietta/xanmod-kernel-WSL2/releases/download/6.18.69-locietta-WSL2-xanmod2.1-lts/bzImage-zen3",
+  "hash": "648f946a81398b5314174ee913cb65755a65a0cb564e1187f1f7f159f3b30523",
   "checkver": {
     "script": [
       "$tags = git ls-remote --tags --refs --sort=-version:refname $json.homepage",

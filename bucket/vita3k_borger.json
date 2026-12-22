@@ -1,0 +1,56 @@
+{
+  "version": "4710",
+  "description": "Sony PlayStation Vita emulator",
+  "homepage": "https://vita3k.org",
+  "license": "GPL-2.0-only",
+  "notes": [
+    "ATTENTION: Vita3K requires official PS Vita firmware to function.",
+    "Install the psv-system-software package.",
+    "You must still manually load PSVUPDAT.PUP and PSP2UPDAT.PUP through Vita3K",
+    "See the quickstart guide for further instructions: https://vita3k.org/quickstart"
+  ],
+  "suggest": {
+    "vcredist": "extras/vcredist2022",
+    "PS Vita Firmware": "emulators/psv-system-software"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Vita3K/Vita3K-builds/releases/download/4710/vita3k-4710-084de54bd-windows-x86_64.7z",
+      "hash": "33577adef745a81f06ad74a1c0785b7f282d5bc8892a7449f081ffdb9c70a022"
+    },
+    "arm64": {
+      "url": "https://github.com/Vita3K/Vita3K-builds/releases/download/4710/vita3k-4710-084de54bd-windows-arm64.7z",
+      "hash": "ce71f1e5decfb62773b07025de388865ac77ac74883893b723b7562f22383ba5"
+    }
+  },
+  "pre_install": [
+    "if (!(Test-Path \"$persist_dir\\config.yml\")) {",
+    "   New-Item \"$dir\\config.yml\" | Out-Null",
+    "}"
+  ],
+  "shortcuts": [
+    [
+      "Vita3K.exe",
+      "Sony PlayStation Vita [vita][vita3k]"
+    ]
+  ],
+  "persist": [
+    "cache",
+    "config.yml"
+  ],
+  "checkver": {
+    "url": "https://api.github.com/repos/Vita3K/Vita3K-builds/releases/latest",
+    "jsonpath": "$.assets[?(@.name =~ /vita3k-[\\d]+-[a-f\\d]+-windows-x86_64\\.7z$/)].browser_download_url",
+    "regex": "releases/download/(?<build>\\d+)/vita3k-(?<version>\\d+)-(?<commit>[a-f\\d]+)-windows-x86_64\\.7z"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Vita3K/Vita3K-builds/releases/download/$matchBuild/vita3k-$version-$matchCommit-windows-x86_64.7z"
+      },
+      "arm64": {
+        "url": "https://github.com/Vita3K/Vita3K-builds/releases/download/$matchBuild/vita3k-$version-$matchCommit-windows-arm64.7z"
+      }
+    }
+  }
+}

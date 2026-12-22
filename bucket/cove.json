@@ -1,18 +1,16 @@
 {
-  "version": "0.44.0",
+  "version": "0.46.1",
   "description": "Desktop workspace for running multiple AI coding agents in parallel across isolated Git worktrees",
   "homepage": "https://github.com/murongg/cove",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/murongg/cove/releases/download/v0.44.0/Cove-v0.44.0-windows-amd64.zip",
-      "hash": "02632ce46f44ff1b31ebcd0128af6b2da6712287a10ac07b78517ef7e0445969"
+      "url": "https://github.com/murongg/cove/releases/download/v0.46.1/Cove-v0.46.1-windows-amd64.zip",
+      "hash": "8453ca843cf93496fd0ca516eac1033bdb9057142a5981ed4fb039d281b13b6d"
     }
   },
   "bin": "Cove.exe",
-  "persist": [
-    "cove"
-  ],
+  "persist": "cove",
   "shortcuts": [
     [
       "Cove.exe",
