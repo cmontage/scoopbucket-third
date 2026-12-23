@@ -1,17 +1,17 @@
 {
-  "version": "1.10.6",
+  "version": "1.10.7",
   "description": "Host your business email",
   "homepage": "https://zoho.com/mail",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://downloads.zohocdn.com/zmail-desktop/windows/zoho-mail-desktop-lite-installer-x64-v1.10.6.exe#/dl.7z",
-      "hash": "fa59af4f17d9cba7af8e70485e77245010415ad385f565ead414248913f139f3",
+      "url": "https://downloads.zohocdn.com/zmail-desktop/windows/zoho-mail-desktop-lite-installer-x64-v1.10.7.exe#/dl.7z",
+      "hash": "db4149655cce0eb4035382bf94c45b4c53091b54fd8aa9b77126e3d5b7cf573d",
       "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
     },
     "32bit": {
-      "url": "https://downloads.zohocdn.com/zmail-desktop/windows/zoho-mail-desktop-lite-installer-x86-v1.10.6.exe#/dl.7z",
-      "hash": "cc320ee50281750003e7fe83df2acfeeb35ef7991e5c9fad84f95153d1784d99",
+      "url": "https://downloads.zohocdn.com/zmail-desktop/windows/zoho-mail-desktop-lite-installer-x86-v1.10.7.exe#/dl.7z",
+      "hash": "df710eb0b57306940cccdaaf5b0bbe482713621f7fea1c6723336a7472fab616",
       "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\""
     }
   },

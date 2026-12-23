@@ -1,12 +1,12 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.9",
   "description": "Pure C++ audio inference engine with Vulkan and CPU backends.",
   "homepage": "https://github.com/0xShug0/audio.cpp",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.8/audio-v0.9.8-bin-windows-x64-vulkan-portable.zip",
-      "hash": "555af5f016e8bd7a00ec1f5d804f641fe48b52e757e9273b7eecebf3a43c35d4"
+      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-windows-x64-vulkan-portable.zip",
+      "hash": "99e8a05111441e504b9c3df7a4f8c4a3d79abc3fd2c4ea14e50d09e11718295f"
     }
   },
   "bin": [

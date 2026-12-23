@@ -1,12 +1,12 @@
 {
-  "version": "162.0.1",
+  "version": "162.0.2",
   "description": "Firefox-based web browser optimized with CSIR PGO while preserving Firefox compatibility",
   "homepage": "https://tete009.pages.dev/software",
   "license": "MPL-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://downloads.sourceforge.net/project/skykakapo/162.0.1/skykakapo-162.0.1-2026121513.en-US.win64-sse3-cspgo.7z",
-      "hash": "sha1:cc76ac9dfd85b06938b17ee7c0b92a6c9792fe97"
+      "url": "https://downloads.sourceforge.net/project/skykakapo/162.0.2/skykakapo-162.0.2-2026122119.en-US.win64-sse3-cspgo.7z",
+      "hash": "sha1:9ecbabebf02a96590ef42ef5cf630ff6083374fe"
     }
   },
   "pre_install": [

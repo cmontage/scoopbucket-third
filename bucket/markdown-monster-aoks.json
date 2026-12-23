@@ -1,10 +1,10 @@
 {
   "homepage": "https://markdownmonster.west-wind.com",
   "description": "Markdown editing and weblog publishing tool",
-  "version": "5.0.0.7",
+  "version": "5.0.0.10",
   "license": "https://markdownmonster.west-wind.com/purchase.aspx#License",
   "url": "https://west-wind.com/files/MarkdownMonsterPortable.zip",
-  "hash": "93446f851f8d0730ee8a2c5dda269ccc80f36fde256f65b59717c696c8016968",
+  "hash": "c97f3ea9e23e78e41d1dd9dca78260f11bf8a71b88408aa14533b8d9aad4c760",
   "pre_install": "if (!(Test-Path \"$dir\\_IsPortable\")) { New-Item \"$dir\\_IsPortable\" -Force | Out-Null }",
   "bin": "MarkdownMonster.exe",
   "shortcuts": [

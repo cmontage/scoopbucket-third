@@ -1,16 +1,16 @@
 {
-  "version": "1.1.769",
+  "version": "1.1.772",
   "description": "A moldable development environment.",
   "homepage": "https://gtoolkit.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/feenkcom/gtoolkit/releases/download/v1.1.769/GlamorousToolkit-Windows-x86_64-v1.1.769.zip",
-      "hash": "cc92b963edc0a8783ad6d3284f650bb8d201de13e79441e8be6e804ef92e5877"
+      "url": "https://github.com/feenkcom/gtoolkit/releases/download/v1.1.772/GlamorousToolkit-Windows-x86_64-v1.1.772.zip",
+      "hash": "3f75394233803119ed136521939413e10023cc6f480d4b264d21035de1ff27ec"
     },
     "arm64": {
-      "url": "https://github.com/feenkcom/gtoolkit/releases/download/v1.1.769/GlamorousToolkit-Windows-aarch64-v1.1.769.zip",
-      "hash": "1cfb17d911030376e57c68f9d796c770460a279efe49ef8d106a850e26f66bf0"
+      "url": "https://github.com/feenkcom/gtoolkit/releases/download/v1.1.772/GlamorousToolkit-Windows-aarch64-v1.1.772.zip",
+      "hash": "87dd1dc8f8f8e084b6f5696ce5174069e6bba379fece87252d2a9cf9ea295625"
     }
   },
   "bin": "bin\\GlamorousToolkit-cli.exe",

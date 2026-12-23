@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0-preview.1",
+  "description": "研习室 · 考研真题练习、红宝书查词、批注与间隔复习。",
+  "homepage": "https://chnragdoll.github.io/yanxishi/",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://github.com/CHNragdoll/yanxishi/blob/main/LICENSE"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe",
+      "hash": "b9b59766fb37783a39661a85d1151d0281e8d795693ca459282b977afc3a0533"
+    }
+  },
+  "innosetup": true,
+  "shortcuts": [
+    [
+      "Yanxishi.exe",
+      "研习室"
+    ]
+  ],
+  "notes": "本清单收录轻量版（按需下载书库）。学习记录与账号数据保存在 %LOCALAPPDATA%\\Yanxishi，卸载时不会自动清除。",
+  "checkver": {
+    "url": "https://github.com/CHNragdoll/yanxishi/releases",
+    "regex": "releases/tag/win-v([\\d.]+(?:-[\\w.]+)?)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/CHNragdoll/yanxishi/releases/download/win-v$version/Yanxishi-Lite-$version-x64.exe",
+        "hash": {
+          "url": "$baseurl/SHA256SUMS.txt"
+        }
+      }
+    }
+  }
+}

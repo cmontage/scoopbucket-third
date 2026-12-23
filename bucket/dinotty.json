@@ -1,12 +1,12 @@
 {
-  "version": "0.33.3",
+  "version": "0.34.0",
   "description": "A terminal emulator and multiplexer built with Tauri and Rust",
   "homepage": "https://github.com/xichan96/dinotty",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/xichan96/dinotty/releases/download/v0.33.3/Dinotty_0.33.3_x64-portable.exe#/Dinotty.exe",
-      "hash": "abb41ab84652f292e64884cd491d0e369396b7f5f59138010a2668afce759692"
+      "url": "https://github.com/xichan96/dinotty/releases/download/v0.34.0/Dinotty_0.34.0_x64-portable.exe#/Dinotty.exe",
+      "hash": "6fc8d1c777ea340be3bfa531e70aacc5034ea1e007e67108bb05437fc6c5a4be"
     }
   },
   "bin": "Dinotty.exe",

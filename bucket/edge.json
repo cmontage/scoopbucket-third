@@ -1,6 +1,6 @@
 {
   "##": "Checkver URL https://docs.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel",
-  "version": "159.0.4402.72",
+  "version": "159.0.4402.78",
   "description": "Microsoft Edge. The chromium based Microsoft Edge browser.",
   "homepage": "https://www.microsoft.com/en-us/edge/business",
   "license": {
@@ -9,16 +9,16 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/9a92654b-261b-46cc-a0a1-3f7168bdf49e/MicrosoftEdgeEnterpriseX64.msi",
-      "hash": "72E4456828BF437F9976329FE8FD05D3C9B34F0F528F471DC12C4118827902D5"
+      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ebc5f4e8-0890-4f7a-9c48-c2bc1da1507f/MicrosoftEdgeEnterpriseX64.msi",
+      "hash": "6790C7B0E428DAE4900A1D140A5385F780217386EECF3AFA1F5AE34A46ADBD26"
     },
     "32bit": {
-      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f1e65ac1-635f-4ef3-99f9-bf683670be6e/MicrosoftEdgeEnterpriseX86.msi",
-      "hash": "61FCE20044B7DBC1B3266E48D704AF8E12571327F6C48E0070CF16C6086DF689"
+      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c1237ba6-5a55-4952-b8a8-95e9f7f23a3d/MicrosoftEdgeEnterpriseX86.msi",
+      "hash": "6C3C2B21B540B54BB6F8488ABD23351557B879754FD30EC3D5C6612EBA634E3C"
     },
     "arm64": {
-      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/9d2cef83-f10d-406b-9011-2defc8f79f99/MicrosoftEdgeEnterpriseARM64.msi",
-      "hash": "D7AFFF11E8FFF1EA2C15E33DD21229176459A58363C9E1D2CE0136617E20CDF9"
+      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/2b5950e4-db3b-449e-8418-e4008f9d1f32/MicrosoftEdgeEnterpriseARM64.msi",
+      "hash": "1C5ADB3C3EB96592FCE1F91474E3F99663C3413DCF35FEFF7BE1E4FAB49CEB02"
     }
   },
   "installer": {

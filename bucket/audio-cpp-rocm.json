@@ -1,12 +1,12 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.9",
   "description": "Pure C++ audio inference engine with ROCm 10.0.0 HIP and CPU backends.",
   "homepage": "https://github.com/0xShug0/audio.cpp",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.8/audio-v0.9.8-bin-windows-x64-rocm10.0.0-test.zip",
-      "hash": "3b647ae7195aa9a9d0a2493156e9f90247aeb05b4e05303b88e0736255409965"
+      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-windows-x64-rocm10.0.0-test.zip",
+      "hash": "7d2af676862e2277821a1d7a2fa6e87af2a818462330621127ff47dbf9a944a7"
     }
   },
   "bin": [

@@ -1,16 +1,16 @@
 {
-  "version": "5.6.5",
+  "version": "5.6.6",
   "description": "A lightweight Markdown and plain text editor built with Tauri 2.",
   "homepage": "https://solomd.app",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zhitongblog/solomd/releases/download/v5.6.5/SoloMD_5.6.5_x64_en-US.msi",
-      "hash": "aa10e8466f24b98361c2298b768b656c2c69a49d72883b6abb5668c63ef3d8cc"
+      "url": "https://github.com/zhitongblog/solomd/releases/download/v5.6.6/SoloMD_5.6.6_x64_en-US.msi",
+      "hash": "2ff3d2d03a40929338a5e23ee65586f83d8d9c7b294473138ceb1f7a5831688c"
     },
     "arm64": {
-      "url": "https://github.com/zhitongblog/solomd/releases/download/v5.6.5/SoloMD_5.6.5_arm64_en-US.msi",
-      "hash": "677f82cc47a36ce9df440b70450791f35ee3166344946aca9c62b69bbd620d2f"
+      "url": "https://github.com/zhitongblog/solomd/releases/download/v5.6.6/SoloMD_5.6.6_arm64_en-US.msi",
+      "hash": "a66367c74be1a816d41638764172cd80b3afbfdb08beb4fb467cb7a77d945d08"
     }
   },
   "extract_dir": "PFiles\\SoloMD",

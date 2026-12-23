@@ -1,12 +1,12 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.9",
   "description": "Pure C++ audio inference engine (portable CPU build) for TTS, ASR, and audio generation.",
   "homepage": "https://github.com/0xShug0/audio.cpp",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.8/audio-v0.9.8-bin-windows-x64-cpu-portable.zip",
-      "hash": "4dde346d0000d354b86f774dc6220f06f2fde572dea4e55e254dfb47c61e5b1f"
+      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-windows-x64-cpu-portable.zip",
+      "hash": "ff5bd6f59d5ab11b765f0b1253df74da63b4edf153845d68064ddfa2decc410f"
     }
   },
   "bin": [

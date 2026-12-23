@@ -1,16 +1,16 @@
 {
-  "version": "19.28495.1",
+  "version": "19.39161.4",
   "description": "Claude Desktop",
   "homepage": "https://claude.ai",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
       "url": "https://api.anthropic.com/api/desktop/win32/x64/msix/latest/redirect#/dl.zip",
-      "hash": "57c4a0e1ea66a8799ee028935b9b68cbb615165c48985a56844726634dfa4054"
+      "hash": "e326ee83884570e70643da1a87e19f128f3530ca4117310faaca918605d2bf10"
     },
     "arm64": {
       "url": "https://api.anthropic.com/api/desktop/win32/arm64/msix/latest/redirect#/dl.zip",
-      "hash": "ebf6623fca77293815c4503e09653538aa2c8e3f2e8a27354fe4c31235cf73d5"
+      "hash": "06fa27581f9cdb86896b15c1384f43bc25034ee8c210c9279b0d5b22bcbb20db"
     }
   },
   "shortcuts": [

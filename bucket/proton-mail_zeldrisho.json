@@ -1,12 +1,12 @@
 {
-  "version": "1.16.1",
+  "version": "1.17.0",
   "description": "Secure email that protects your privacy",
   "homepage": "https://proton.me/mail",
   "license": "GPL-3.0",
   "architecture": {
     "64bit": {
-      "url": "https://proton.me/download/mail/windows/1.16.1/proton_mail-1.16.1-full.nupkg",
-      "hash": "fd5f61e622bf78adbc84a2ee74c23c54d6266dd6e322af9e2d650f9a3c9af1df"
+      "url": "https://proton.me/download/mail/windows/1.17.0/proton_mail-1.17.0-full.nupkg",
+      "hash": "cceebddb7b6acd38522769386bb280bd144b120b4f168b78e2ae4dc732f2304b"
     }
   },
   "extract_dir": "lib\\net45",

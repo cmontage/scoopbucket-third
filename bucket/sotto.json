@@ -1,16 +1,16 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "A lightweight, unobtrusive desktop translator for Windows and macOS",
   "homepage": "https://github.com/doyuli/sotto",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/doyuli/sotto/releases/download/v0.4.2/sotto-setup-0.4.2-amd64.exe#/dl.7z",
-      "hash": "c2aa12714425a50d7c2ed8aa3e54034705d8bbb9a5239176ebc36bcd9489b46c"
+      "url": "https://github.com/doyuli/sotto/releases/download/v0.4.3/sotto-setup-0.4.3-amd64.exe#/dl.7z",
+      "hash": "366a97262f1920e2dd01e8523f0126d66c025daef7fe1425e4de900f1c907a98"
     },
     "arm64": {
-      "url": "https://github.com/doyuli/sotto/releases/download/v0.4.2/sotto-setup-0.4.2-arm64.exe#/dl.7z",
-      "hash": "d746453b43eb9065a67303bf7c447b9172de1883cd222888af8d837aeb848a62"
+      "url": "https://github.com/doyuli/sotto/releases/download/v0.4.3/sotto-setup-0.4.3-arm64.exe#/dl.7z",
+      "hash": "e6f18165caf53794513e79a3f16d3b683d91488a3532d4711698eace9569422d"
     }
   },
   "bin": "Sotto.exe",

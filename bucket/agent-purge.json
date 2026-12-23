@@ -1,12 +1,12 @@
 {
-  "version": "0.2.44",
+  "version": "0.2.45",
   "description": "One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
   "homepage": "https://github.com/ZiChuanLan/agent-purge",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ZiChuanLan/agent-purge/releases/download/v0.2.44/agent-purge.exe",
-      "hash": "0567ab9495bc41afd4790073fc4ae06722731518f6d8a4b940bf5a4b8aec8f17"
+      "url": "https://github.com/ZiChuanLan/agent-purge/releases/download/v0.2.45/agent-purge.exe",
+      "hash": "a58f9eecdfaa26e4d76dec2ea6139f1f443babb558c148a29790c1beda54afaa"
     }
   },
   "bin": "agent-purge.exe",

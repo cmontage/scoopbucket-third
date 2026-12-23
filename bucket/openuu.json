@@ -1,12 +1,12 @@
 {
-  "version": "0.12.3",
+  "version": "0.12.5",
   "description": "Remote desktop client with support for individual remote application windows.",
   "homepage": "https://github.com/onekb/OpenUU",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/onekb/OpenUU/releases/download/v0.12.3/OpenUU-v0.12.3-Windows-x64.zip",
-      "hash": "9eae0f2bd8d9ed736ac65df40889153b842d533b81ed34bbd982501e040e7219"
+      "url": "https://github.com/onekb/OpenUU/releases/download/v0.12.5/OpenUU-v0.12.5-Windows-x64.zip",
+      "hash": "09394b41dc32fe9db11539e99de1ff2178eb7b45f1144bd1133e7a4129a0c7fd"
     }
   },
   "shortcuts": [

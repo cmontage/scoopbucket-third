@@ -1,0 +1,44 @@
+{
+  "version": "0.6.14",
+  "description": "A Rust-powered download manager for HTTP, FTP, BitTorrent, and HLS/DASH.",
+  "homepage": "https://fluxdown.com/",
+  "license": "AGPL-3.0-only",
+  "notes": [
+    "Extracted from the official installer; the setup wizard is not executed.",
+    "Installed-mode data is stored in %LOCALAPPDATA%\\FluxDown.",
+    "Use Scoop to update FluxDown; the built-in updater may launch the standalone installer."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-windows-x64-setup.exe",
+      "hash": "8fdcb71bd14092060a7cb84debbf5f42b449b2d2fd8be4948371fe4e6708c913"
+    },
+    "arm64": {
+      "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-windows-arm64-setup.exe",
+      "hash": "2fa14f8eb1f3406293b97cd057e3fec03e7773e01fe2b36d3a590d72f04906af"
+    }
+  },
+  "innosetup": true,
+  "shortcuts": [
+    [
+      "fluxdown-desktop.exe",
+      "FluxDown (Installed Mode)"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/zerx-lab/FluxDown"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/zerx-lab/FluxDown/releases/download/v$version/FluxDown-$version-windows-x64-setup.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/zerx-lab/FluxDown/releases/download/v$version/FluxDown-$version-windows-arm64-setup.exe"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS-app.txt"
+    }
+  }
+}

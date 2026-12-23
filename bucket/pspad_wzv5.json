@@ -1,5 +1,5 @@
 {
-  "version": "5.5.3",
+  "version": "6.0.0",
   "description": "A text editor for developers",
   "homepage": "http://www.pspad.com",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://www.pspad.com/files/pspad/pspad553en_x64.zip",
-      "hash": "sha1:4c2a093cc8c72cd8cf50c32fc8febb14dc5bb2cf"
+      "url": "https://www.pspad.com/files/pspad/pspad600en_x64.zip",
+      "hash": "9b6bfed645ca642865931b573cc6a33be80316f7df5d080f9a1c3e39188a46c8"
     },
     "32bit": {
-      "url": "https://www.pspad.com/files/pspad/pspad553en.zip",
-      "hash": "sha1:b494926ca04281446b1ceff46cc75f876dcb0a9d"
+      "url": "https://www.pspad.com/files/pspad/pspad600en.zip",
+      "hash": "abfcd1d771db4f35aaed7d61462d71ae76e3cd768edb18a1f93de0f17605d65a"
     }
   },
   "bin": "PSPad.exe",

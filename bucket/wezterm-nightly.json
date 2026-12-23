@@ -1,15 +1,15 @@
 {
-  "version": "20261218-131945-e832d45d",
+  "version": "20261221-020340-d3ea91de",
   "description": "GPU-accelerated cross-platform terminal emulator and multiplexer (nightly build)",
   "homepage": "https://wezterm.org",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/wezterm/wezterm/releases/download/nightly/WezTerm-windows-nightly.zip",
-      "hash": "9a3b9a28b0f7c662761018d6136be0a40b77ba435ae959a10dda070b4ff3ab33"
+      "hash": "10a327326cddeec293f3d71a6cddc9631f411af0c270c66d4da1e0cd76a6a0c2"
     }
   },
-  "extract_dir": "WezTerm-windows-20261218-131945-e832d45d",
+  "extract_dir": "WezTerm-windows-20261221-020340-d3ea91de",
   "bin": [
     "wezterm.exe",
     "wezterm-gui.exe"

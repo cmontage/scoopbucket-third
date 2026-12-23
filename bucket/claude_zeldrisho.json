@@ -1,16 +1,16 @@
 {
-  "version": "19.39161.4",
+  "version": "19.39161.7",
   "description": "Next generation AI assistant built by Anthropic",
   "homepage": "https://claude.com/download",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://downloads.claude.ai/releases/win32/x64/AnthropicClaude-19.39161.4-full.nupkg",
-      "hash": "acbfe515af9ba7df8e307b8adb00b3b77140dcee5a515166188881fc468e500b"
+      "url": "https://downloads.claude.ai/releases/win32/x64/AnthropicClaude-19.39161.7-full.nupkg",
+      "hash": "5b307ea8b5f694ce0bcd0e323b6dbce01af5b709a826f2e7c0538167b733283a"
     },
     "arm64": {
-      "url": "https://downloads.claude.ai/releases/win32/arm64/AnthropicClaude-19.39161.4-full.nupkg",
-      "hash": "1ad9935c4f664e5f62eab3d1709137db2d540f5cda9e62a0b3ab378139a81b01"
+      "url": "https://downloads.claude.ai/releases/win32/arm64/AnthropicClaude-19.39161.7-full.nupkg",
+      "hash": "023d59757dbb1d7cc325c3228380c082ee0150c0ea4fe202d6453db3166633dc"
     }
   },
   "extract_dir": "lib\\net45",

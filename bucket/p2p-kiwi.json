@@ -1,12 +1,12 @@
 {
-  "version": "4.2.3",
+  "version": "4.3.0",
   "description": "Cross-Platform screen sharing made simple",
   "homepage": "https://p2p.kiwi/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dont-be-evil-company/p2p.kiwi/releases/download/v4.2.3/p2p-kiwi-setup_x64.exe#/download.7z",
-      "hash": "5b089681429d1998c70db43aa94fe4c220e00400e72ccd2ff1bcecb8910990bd",
+      "url": "https://github.com/dont-be-evil-company/p2p.kiwi/releases/download/v4.3.0/p2p-kiwi-setup_x64.exe#/download.7z",
+      "hash": "ab526f84d5d2aab0e90e6efb84a65ad9fa118bb5cbedaaaabb4999129d3994b7",
       "installer": {
         "script": "7z x $original_dir/PLUGINSDIR/app-64.7z -o\"$original_dir\""
       }

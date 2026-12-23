@@ -1,16 +1,16 @@
 {
-  "version": "2.2.9",
+  "version": "2.2.10",
   "description": "一款支持多个大语言模型（LLM）服务商的桌面客户端",
   "homepage": "https://github.com/CherryHQ/cherry-studio/",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-setup.exe#/dl.7z",
-      "hash": "e13c01db0054772747c46bb9b5872e2d3a45e8afb60d93343b1733b8b5cff980"
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-x64-setup.exe#/dl.7z",
+      "hash": "b91b8166553246f3770ec6a899ee4f5ca437db5cde9ccda72ea2cb038db54edc"
     },
     "arm64": {
-      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-arm64-setup.exe#/dl.7z",
-      "hash": "556d496e5e141c12bda9e41b6da6db62102dc2906a1fa117eb23b4599eeeabe9"
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-arm64-setup.exe#/dl.7z",
+      "hash": "d53c5a0fbd835bdf1bb1c45efc74f573fae6d97fc0643d5231403aced50983b9"
     }
   },
   "pre_install": [

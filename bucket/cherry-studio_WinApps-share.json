@@ -1,16 +1,16 @@
 {
-  "version": "2.2.9",
+  "version": "2.2.10",
   "description": "一款支持多个大语言模型（LLM）服务商的桌面客户端",
   "homepage": "https://github.com/CherryHQ/cherry-studio/",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-portable.exe",
-      "hash": "7d82ac25c02d850e2065bfb125adb1d7ed482a35e07c5966fcfa6466dfa65ee6"
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-x64-portable.exe",
+      "hash": "2986a51e7aec7963a7b478c8caba1e948aa8d989a37e24572be1233b13798d86"
     },
     "arm64": {
-      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-arm64-portable.exe",
-      "hash": "4095bfb6cab140a6d8a9918d155955780b2358bbfda5f31c71469572d1509ab5"
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-arm64-portable.exe",
+      "hash": "c4561231f55632d4485251457d013621fda2af4c0ce30743aa9882997c51cfab"
     }
   },
   "pre_install": "Get-ChildItem \"$dir\" -Filter \"Cherry-Studio*.exe\" | Rename-Item -NewName \"CherryStudio.exe\"",

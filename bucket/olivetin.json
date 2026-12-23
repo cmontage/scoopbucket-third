@@ -1,12 +1,12 @@
 {
-  "version": "3000.24.2",
+  "version": "3000.24.3",
   "description": "OliveTin gives safe and simple access to predefined shell commands from a web interface",
   "homepage": "https://github.com/OliveTin/OliveTin",
   "license": "AGPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.2/OliveTin-windows-amd64.zip",
-      "hash": "f5dfce1001dc6b1466a615a50bfb574bccda6efc023af0a236b1021392c0b438",
+      "url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.3/OliveTin-windows-amd64.zip",
+      "hash": "6c23c5bc25aa0147dbfafe63ab4317248d2d3171b761ee50c07b4eff6019959f",
       "extract_dir": "OliveTin-windows-amd64"
     }
   },

@@ -1,12 +1,12 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.2",
   "description": "Issue tracking that lives in your codebase",
   "homepage": "https://github.com/steveyegge/beads",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_windows_amd64.zip",
-      "hash": "7cef7c45c1b6fc9a9c21ab7764f1f0b95fcbc23395bcbb89bb128104b7af0277"
+      "url": "https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_windows_amd64.zip",
+      "hash": "fe4598ffe48559523331ba009cf19eb35b88867e342e9706cce393d519349b6d"
     }
   },
   "bin": "bd.exe",

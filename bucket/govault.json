@@ -1,16 +1,16 @@
 {
-  "version": "0.9.12",
+  "version": "0.10.1",
   "description": "Fast, lightweight, zero-CGO native desktop client for Vaultwarden/Bitwarden in Go and NSGo",
   "homepage": "https://github.com/txchen/govault",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/txchen/govault/releases/download/v0.9.12/govault-0.9.12-windows-x64-setup.exe#/dl.7z",
-      "hash": "80755d00c48bffcc99177eef3c05bb3fa27ff521f03c8706ed38b30901259981"
+      "url": "https://github.com/txchen/govault/releases/download/v0.10.1/govault-0.10.1-windows-x64-setup.exe#/dl.7z",
+      "hash": "0f0a12595cd11b9886fe1cb5b1924c0569159e2581cbd82adb41125142a85f7f"
     },
     "arm64": {
-      "url": "https://github.com/txchen/govault/releases/download/v0.9.12/govault-0.9.12-windows-arm64-setup.exe#/dl.7z",
-      "hash": "b22bfd24c860785bdd9fd648acd9f85abc20cb05d7c3baf49f87e4570d5dc2d9"
+      "url": "https://github.com/txchen/govault/releases/download/v0.10.1/govault-0.10.1-windows-arm64-setup.exe#/dl.7z",
+      "hash": "1c3303f92cee9d303799cd7901912d9258f29966a9af1d5c5ab7c884c28fa4c5"
     }
   },
   "bin": [
