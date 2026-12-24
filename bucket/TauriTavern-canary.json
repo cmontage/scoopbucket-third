@@ -1,5 +1,5 @@
 {
-  "version": "20261219",
+  "version": "20261223",
   "description": "Canary build of the native SillyTavern client for desktop and mobile, built with Tauri and Rust.",
   "homepage": "https://github.com/Darkatse/TauriTavern",
   "license": "AGPL-3.0-only",
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Darkatse/TauriTavern/releases/download/Canary/TauriTavern-20261219-canary-windows-x64-portable.exe#/TauriTavern.exe",
-      "hash": "88c9fca17aa2786d88c0c1ec434e49d00560f111c99405d78cec6573d03db7d1"
+      "url": "https://github.com/Darkatse/TauriTavern/releases/download/Canary/TauriTavern-20261223-canary-windows-x64-portable.exe#/TauriTavern.exe",
+      "hash": "f3d4aa2f6802ecf195c60a701ae539b67907ef082e4b074b6566b85a5d435d89"
     }
   },
   "pre_install": [

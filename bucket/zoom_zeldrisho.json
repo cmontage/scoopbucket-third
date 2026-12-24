@@ -1,16 +1,16 @@
 {
-  "version": "7.2.5.51704",
+  "version": "7.3.0.55624",
   "description": "Modernize workflows with Zoom's trusted collaboration tools",
   "homepage": "https://zoom.us",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://zoom.us/client/7.2.5.51704/ZoomInstallerFull.msi?archType=x64#/setup.msi",
-      "hash": "8e81e0d7dc401880c4cdfd14db8bed51308608b7aa67fa1e2ca31ccaa71cad93"
+      "url": "https://zoom.us/client/7.3.0.55624/ZoomInstallerFull.msi?archType=x64#/setup.msi",
+      "hash": "04b389e4f8bff57d3894878d12d380f41cdb31021e1c57e29403f2d0c5d2093b"
     },
     "arm64": {
-      "url": "https://zoom.us/client/7.2.5.51704/ZoomInstallerFull.msi?archType=winarm64#/setup.msi",
-      "hash": "7b35359606578d50f2a71e6b061bd1202dd481d2b6d0380be9ad72dcb32329c0"
+      "url": "https://zoom.us/client/7.3.0.55624/ZoomInstallerFull.msi?archType=winarm64#/setup.msi",
+      "hash": "cf4353c0528be7f3c7c98fa9f85c8f52175afe5b8afa0c33812a730eb84bba32"
     }
   },
   "extract_dir": "Program Files (64-bit) Folder\\Zoom\\bin",

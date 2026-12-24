@@ -1,15 +1,15 @@
 {
   "homepage": "https://getwacup.com/",
-  "version": "1.99.59.25734",
+  "version": "1.99.60.25892",
   "description": "The WinAmp Community Update Project (WACUP) is designed to work only with the patched Winamp 5.666 release to provide bug fixes, updates of existing features and most importantly new features with the goal to eventually become it's own highly Winamp compatible media player.",
   "architecture": {
     "32bit": {
-      "url": "https://getwacup.com/preview/WACUP_Preview_v1_99_59_25734_x86.exe",
-      "hash": "6926f2051938400e55aa071f13505380367e09dbfcb7ae90089aebaaf066fb1f"
+      "url": "https://getwacup.com/preview/WACUP_Preview_v1_99_60_25892_x86.exe",
+      "hash": "b8b7b3ae1de0aea1dec219769fe7c5dfc3eeb6acf5ee6a2a14e42f676d0ba537"
     },
     "64bit": {
-      "url": "https://getwacup.com/preview_x64/WACUP_Preview_v1_99_59_25734_x64.exe",
-      "hash": "b28620bd6f40833201c37a9ee562e3afd910ebf3d7033b5d095a31927106bcdb"
+      "url": "https://getwacup.com/preview_x64/WACUP_Preview_v1_99_60_25892_x64.exe",
+      "hash": "41a03b5c6d046cb4ba5efa8d158e81294358e07753f5c05a919f58ef01f69561"
     }
   },
   "pre_install": [

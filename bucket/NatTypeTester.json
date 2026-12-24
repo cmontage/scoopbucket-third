@@ -1,12 +1,12 @@
 {
-  "version": "11.0.0",
   "homepage": "https://github.com/HMBSbige/NatTypeTester",
+  "description": "Test tool for testing Nat network type",
+  "version": "11.0.0",
   "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/HMBSbige/NatTypeTester/releases/download/11.0.0/NatTypeTester-11.0.0-win-x64.7z",
-      "hash": "ae7e18498bd35af7ab6deccc8de033bd95622f2e5c42c3e06a6d36e284478cdd",
-      "extract_dir": "NatTypeTester.Desktop-win-x64"
+      "hash": "ae7e18498bd35af7ab6deccc8de033bd95622f2e5c42c3e06a6d36e284478cdd"
     }
   },
   "shortcuts": [

@@ -1,19 +1,19 @@
 {
-  "version": "0.15.2",
+  "version": "0.15.3",
   "description": "WYSIWYG for Typst",
   "homepage": "https://tylina.github.io/",
   "license": "unknown",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/tylina/tylina-issues/releases/download/v0.15.2/Tylina-0.15.2-win-x64.exe#/dl.7z",
-      "hash": "025481fb5252c98a2a04b9fb1a40493fdc862f3a03fe9616584d874600e158ec",
+      "url": "https://github.com/tylina/tylina-issues/releases/download/v0.15.3/Tylina-0.15.3-win-x64.exe#/dl.7z",
+      "hash": "2da89a208081734a50ce7184e341e83fa8801209435dfbe62a37ba13b3aa53d5",
       "installer": {
         "script": "7z x $original_dir/PLUGINSDIR/app-64.7z -o\"$original_dir\""
       }
     },
     "arm64": {
-      "url": "https://github.com/tylina/tylina-issues/releases/download/v0.15.2/Tylina-0.15.2-win-arm64.exe#/dl.7z",
-      "hash": "cb1961ebdecf65a15f8325672891ef1d52c180665e73ab5cd0d9b4444acaf76d",
+      "url": "https://github.com/tylina/tylina-issues/releases/download/v0.15.3/Tylina-0.15.3-win-arm64.exe#/dl.7z",
+      "hash": "b9accd39bf45aa119a8606ab4d5d6b17ae0969d19806f2210cc9ec54d821055a",
       "installer": {
         "script": "7z x $original_dir/PLUGINSDIR/app-arm64.7z -o\"$original_dir\""
       }

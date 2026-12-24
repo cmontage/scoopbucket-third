@@ -1,5 +1,5 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Open-source voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "homepage": "https://voicestudio.sh",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-win-x64.exe#/dl.7z",
-      "hash": "2c56871905b4a163a348ed244fc6dd0c3ba5fb8bdefc588f66d4260ae145ae8b"
+      "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.2/VoiceStudio-0.6.2-win-x64.exe#/dl.7z",
+      "hash": "344a8563f2d1975e05fa6e804881ad049e9ccf1e3a10269d79376c4d71d712d0"
     }
   },
   "pre_install": [

@@ -1,5 +1,5 @@
 {
-  "version": "2.26.4",
+  "version": "2.26.5",
   "description": "An advanced freeware audio player for the Windows platform.",
   "homepage": "https://www.foobar2000.org/",
   "license": {
@@ -9,8 +9,8 @@
   "suggest": {
     "Encoders": "extras/foobar2000-encoders"
   },
-  "url": "https://www.foobar2000.org/files/foobar2000_v2.26.4.exe#/dl.7z",
-  "hash": "4bd71d003dfd9d480f7e88c4c8e0dda85c89f418f6b6caf87712cbfe4da03e43",
+  "url": "https://www.foobar2000.org/files/foobar2000_v2.26.5.exe#/dl.7z",
+  "hash": "510579ab8eafc35076f8aba665081fcb32d3411bb272914b6d1badb1f0b7a236",
   "installer": {
     "script": [
       "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse",

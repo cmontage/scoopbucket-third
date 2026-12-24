@@ -1,12 +1,12 @@
 {
-  "version": "2.37.0",
+  "version": "2.38.0",
   "description": "The fast, lightweight VRCX built with Tauri and Rust",
   "homepage": "https://github.com/Map1en/VRCX-0",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Map1en/VRCX-0/releases/download/v2.37.0/VRCX-0_2.37.0_windows_x86_64_setup.exe#/dl.7z",
-      "hash": "0c2b154b9caa0b35217e0860d2459b4852f5cfcb9d2d4108e26e7f8612709323"
+      "url": "https://github.com/Map1en/VRCX-0/releases/download/v2.38.0/VRCX-0_2.38.0_windows_x86_64_setup.exe#/dl.7z",
+      "hash": "3daedcfff72b6de2553fe1e8a475106059099d80b72b27c597c132361d65a5ee"
     }
   },
   "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse",

@@ -1,10 +1,10 @@
 {
   "homepage": "https://www.wisecleaner.com/wise-disk-cleaner.html",
   "description": "Free Disk Cleaner and Defragmenter.",
-  "version": "12.0.1",
+  "version": "12.0.2",
   "license": "https://www.wisecleaner.com/eula.html",
   "url": "https://www.wisecleaner.com/index.php?r=download-product/latest-version&product=wise-disk-cleaner#/WDCFree.exe",
-  "hash": "cd317fa6f40eb91f6c6abdda878df25f3f35939f2b91e487d26ad1093c671977",
+  "hash": "404eb92d622bafe453bbe8a193e9b44a9d43ac75b06e47acae0d68b5c48b180a",
   "##": "see installer options here - https://jrsoftware.org/ishelp/index.php?topic=setupcmdline",
   "installer": {
     "script": "Invoke-ExternalCommand -FilePath \"$dir\\WDCFree.exe\" -Args @(\"/VERYSILENT\", \"/SUPPRESSMSGBOXES\", \"/LOG=${dir}\\WDCFree.log\", \"/DIR=${dir}\") -RunAs | Out-Null"

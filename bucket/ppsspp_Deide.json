@@ -1,12 +1,12 @@
 {
-  "version": "2.0",
+  "version": "2.0.1",
   "license": "GPL-2.0-only",
   "homepage": "https://www.ppsspp.org",
   "description": "PSP Emulator",
   "architecture": {
     "64bit": {
-      "url": "https://www.ppsspp.org/files/2_0/ppsspp_win.zip",
-      "hash": "e25418b269f38dc6ccc4076bba0e7409c6f4ab97164dd7dc0d6e61ae7b6bf642",
+      "url": "https://www.ppsspp.org/files/2_0_1/ppsspp_win.zip",
+      "hash": "da20dba05d5e354674c6e5275d5c9d5c5bc3a6db24dc91ff091e43fef05a3372",
       "bin": [
         [
           "PPSSPPWindows64.exe",
@@ -21,8 +21,8 @@
       ]
     },
     "32bit": {
-      "url": "https://www.ppsspp.org/files/2_0/ppsspp_win.zip",
-      "hash": "e25418b269f38dc6ccc4076bba0e7409c6f4ab97164dd7dc0d6e61ae7b6bf642",
+      "url": "https://www.ppsspp.org/files/2_0_1/ppsspp_win.zip",
+      "hash": "da20dba05d5e354674c6e5275d5c9d5c5bc3a6db24dc91ff091e43fef05a3372",
       "bin": [
         [
           "PPSSPPWindows.exe",

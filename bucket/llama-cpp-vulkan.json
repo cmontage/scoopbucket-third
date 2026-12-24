@@ -1,12 +1,12 @@
 {
-  "version": "b13595",
+  "version": "b13638",
   "description": "LLM inference in C/C++ (Vulkan-enabled)",
   "homepage": "https://github.com/ggml-org/llama.cpp",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13595/llama-b13595-bin-win-vulkan-x64.zip",
-      "hash": "90c48700f271e845940181e5ae383be1c3ccc216081f09619ab53b63b3999159"
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13638/llama-b13638-bin-win-vulkan-x64.zip",
+      "hash": "3fcf65cb3fcf67e4d8f5aef195891af0b5f789bd2da34deddda16f36cd773b05"
     }
   },
   "bin": [

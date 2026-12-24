@@ -1,16 +1,16 @@
 {
-  "version": "1.14.1",
+  "version": "1.14.2",
   "description": "A simple trash CLI tool",
   "homepage": "https://github.com/babarot/gomi",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_x86_64.zip",
-      "hash": "a391d6c509b49b02937385d0c9b7008a8cf511f5edef0c43920ecaa5482bbd5b"
+      "url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Windows_x86_64.zip",
+      "hash": "1f5c5b93d70c843798a900c75a0cf55be5c713e77c95ffa361a15cee8264aec6"
     },
     "arm64": {
-      "url": "https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_arm64.zip",
-      "hash": "d5f489b5b67044911e3b2d185c30ea155620e010aafde236688b5de5aac8ed2e"
+      "url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Windows_arm64.zip",
+      "hash": "2d99b1e3ba94ab9f46932f3d34c68b38378122538cba8be13564da719113f201"
     }
   },
   "bin": "gomi.exe",

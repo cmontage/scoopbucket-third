@@ -1,6 +1,6 @@
 {
   "homepage": "https://www.duckstation.org/",
-  "version": "0.1-13119",
+  "version": "0.1-13173",
   "description": "Sony Playstation emulator",
   "license": {
     "identifier": "CC-BY-NC-ND-4.0",
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/stenzek/duckstation/releases/download/v0.1-13119/duckstation-windows-x64-release.zip",
-      "hash": "cc2d325a21313c36addb348765ed34c8c4bf7483644f0ea3a664217294295c96",
+      "url": "https://github.com/stenzek/duckstation/releases/download/v0.1-13173/duckstation-windows-x64-release.zip",
+      "hash": "a412ad40640b2797ae8411971bbe90ea683de685bc8d2956947fe1540a768104",
       "bin": [
         [
           "duckstation-qt-x64-ReleaseLTCG.exe",
@@ -70,9 +70,9 @@
   "checkver": {
     "url": "https://api.github.com/repos/stenzek/duckstation/releases",
     "jsonpath": {
-      "version": "$.[2].name",
-      "download": "$.[2].assets[?(@.name == 'duckstation-windows-x64-release.zip')].browser_download_url",
-      "hash": "$.[2].assets[?(@.name == 'duckstation-windows-x64-release.zip')].digest"
+      "version": "$.[1].name",
+      "download": "$.[1].assets[?(@.name == 'duckstation-windows-x64-release.zip')].browser_download_url",
+      "hash": "$.[1].assets[?(@.name == 'duckstation-windows-x64-release.zip')].digest"
     },
     "regex": "v(.+)"
   },

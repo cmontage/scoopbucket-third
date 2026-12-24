@@ -1,0 +1,55 @@
+{
+  "version": "2.4.0",
+  "description": "👻 在Windows上统计软件使用时长和网站浏览时长",
+  "homepage": "https://github.com/woijfwefw/Tai",
+  "license": {
+    "identifier": "MIT license",
+    "url": "https://github.com/woijfwefw/Tai#MIT-1-ov-file"
+  },
+  "notes": ".NET Framework 4.6.1 is required.",
+  "url": "https://github.com/woijfwefw/Tai/releases/download/v2.4.0/Tai_2.4.0_x64-setup.exe#/dl.7z",
+  "hash": "e5708373e0e5ddfa67aa31c9e09cae676cc2697b01684f0741f6f9bb1b04533d",
+  "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninst*\" -Force -Recurse",
+  "installer": {
+    "script": [
+      "# handle runtime cache",
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
+      "Mount-ExternalRuntimeData -Source \"$persist_dir\\userdata\" -Target \"$env:LOCALAPPDATA\\io.github.woijfwefw.tai\"",
+      "Remove-Module -Name AppsUtils"
+    ]
+  },
+  "uninstaller": {
+    "script": [
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
+      "Dismount-ExternalRuntimeData -Target \"$env:LOCALAPPDATA\\io.github.woijfwefw.tai\"",
+      "Remove-Module -Name AppsUtils"
+    ]
+  },
+  "bin": [
+    [
+      "tai-app.exe",
+      "Tai"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "tai-app.exe",
+      "Tai"
+    ]
+  ],
+  "persist": [
+    "Data",
+    "Log"
+  ],
+  "checkver": {
+    "github": "https://api.github.com/repos/woijfwefw/Tai/releases",
+    "jp": "$[0].tag_name",
+    "regex": "v([\\d.]+)"
+  },
+  "autoupdate": {
+    "url": "https://github.com/woijfwefw/Tai/releases/download/v$version/Tai_$version_x64-setup.exe#/dl.7z",
+    "hash": {
+      "url": "$baseurl/$basename.sha256"
+    }
+  }
+}

@@ -1,12 +1,12 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Eigent desktop app for workflow reliability, connector setup, and agent work-logs.",
   "homepage": "https://github.com/eigent-ai/eigent",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/eigent-ai/eigent/releases/download/v1.0.11/Eigent.Setup.1.0.11.exe#/dl.7z",
-      "hash": "d8990c2be9b528b41a94ebd3cff41cbb32b8e66d03e9dfe124bcafa9214827ca"
+      "url": "https://github.com/eigent-ai/eigent/releases/download/v1.0.12/Eigent.Setup.1.0.12.exe#/dl.7z",
+      "hash": "e38cf1a219a752d6132c8f106d7467b187b7b779d8a5ad2465a9090d08848dcf"
     }
   },
   "installer": {

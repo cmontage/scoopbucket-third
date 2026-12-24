@@ -1,12 +1,12 @@
 {
-  "version": "0.3.54",
+  "version": "0.3.55",
   "description": "Check your agent's changes, fast. A light, native git client for macOS, Windows and Linux",
   "homepage": "https://binaryify.com/mygit",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Binaryify/MyGit/releases/download/v0.3.54/MyGit-windows-amd64.zip",
-      "hash": "5b6dbc2ba43e7659bc3ae9e4db130b40aa9d5fa3e0c668426554323f0f18363d"
+      "url": "https://github.com/Binaryify/MyGit/releases/download/v0.3.55/MyGit-windows-amd64.zip",
+      "hash": "f846512576e31c9ffdcfb0a8bb25dff9f557b1f3529b7621e333ca43facde633"
     }
   },
   "bin": "MyGit.exe",

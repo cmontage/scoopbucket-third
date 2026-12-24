@@ -1,5 +1,5 @@
 {
-  "version": "5.15.1",
+  "version": "5.15.2",
   "description": "A modern, high-performance local file search and productivity tool for Windows. A sleek, customizable alternative to Everything and Listary built with C# WPF and NT Services, featuring instant NTFS MFT parsing, real-time USN monitoring, and plugin support.",
   "homepage": "https://lertaro.github.io/",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.15.1/Lertaro-Setup.exe",
-      "hash": "44c90e43ccdd2eb678f2fcd38a6249956aee592f2c5899cef8e8413d033fa94d"
+      "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.15.2/Lertaro-Setup.exe",
+      "hash": "3287ab14af49c0a0c8be4919e02b9306eb2ae43326a637c1553dd9604f9f17e1"
     },
     "arm64": {
-      "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.15.1/Lertaro-Setup-arm64.exe",
-      "hash": "79bef6428768e2f11b3b5fbb02c913647b37888a633ce301e3b1c4a0fbd23292"
+      "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.15.2/Lertaro-Setup-arm64.exe",
+      "hash": "c4de86d62624e1ae1d3eca727679098899a9f2915bf250f16dc0727e2a88b2df"
     }
   },
   "innosetup": true,

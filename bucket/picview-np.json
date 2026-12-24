@@ -1,16 +1,16 @@
 {
-  "version": "5.3.0",
+  "version": "5.3.1",
   "description": "A fast, free and fully customizable image viewer for Windows 10 and 11",
   "homepage": "https://picview.org",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Ruben2776/PicView/releases/download/5.3.0/Setup-PicView-v5.3.0-win-x64.exe",
-      "hash": "4381473c99559e8dcf2378adc9ee857557a98c2ad36a791df523c6e191d20dee"
+      "url": "https://github.com/Ruben2776/PicView/releases/download/5.3.1/Setup-PicView-v5.3.1-win-x64.exe",
+      "hash": "6a4e4f1f739e178081db9e78b360602eb2f94217f50cf1c21d5b7bf6a10bd857"
     },
     "arm64": {
-      "url": "https://github.com/Ruben2776/PicView/releases/download/5.3.0/Setup-PicView-v5.3.0-win-arm64.exe",
-      "hash": "7f372caf30477cec3a2e6ebd18bee174a2e06ed2d95ae197e6a6105eba3b6c31"
+      "url": "https://github.com/Ruben2776/PicView/releases/download/5.3.1/Setup-PicView-v5.3.1-win-arm64.exe",
+      "hash": "5af69d0a63afc34bda3ce9c3ed0d848010ea6766b98c4ce49bf506a1ebc4ab23"
     }
   },
   "innosetup": true,

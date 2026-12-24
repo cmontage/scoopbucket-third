@@ -4,7 +4,7 @@
     "https://github.com/xrgzs/sdoog/blob/master/bucket/weixin.json",
     "https://github.com/DoveBoy/ScoopMaster/blob/master/bucket/weixin.json"
   ],
-  "version": "4.2.1.57",
+  "version": "4.2.2.8",
   "description": "微信 QT多桌面端统一版",
   "homepage": "https://pc.weixin.qq.com/",
   "license": {
@@ -15,7 +15,7 @@
     "revokemsgpatcher": "revokemsgpatcher"
   },
   "url": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin.exe#/dl.7z",
-  "hash": "ac3d723a8ca002cc042673b77981a3a3a5b902abcad202073a7060248529e158",
+  "hash": "86278f093c0dd2f9c4845fc97f896c3c56e135bece08937088235a171a742cf5",
   "extract_to": "Temp",
   "pre_install": [
     "Expand-7zipArchive \"$dir\\Temp\\install.7z\" $dir",

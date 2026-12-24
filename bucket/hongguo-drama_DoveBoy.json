@@ -1,5 +1,5 @@
 {
-  "version": "10.1",
+  "version": "10.2.3",
   "description": "红果短剧桌面版 · 支持 M 系列 Mac、Intel Mac 和 Windows · 三来源搜索、播放、下载与追剧 · GPL-3.0 开源",
   "homepage": "https://github.com/jackotom/hongguo-drama",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jackotom/hongguo-drama/releases/download/v10.1/hongguo-downloader-10.1-win-x64.exe#/dl.7z",
-      "hash": "4fe7682917edc8f4e6da891dc686e8336625ed4a6225bccdbb021d841f1ade7f",
+      "url": "https://github.com/jackotom/hongguo-drama/releases/download/v10.2.3/hongguo-downloader-10.2.3-win-x64.exe#/dl.7z",
+      "hash": "dc6210b6d1580335aaa708c15e51042633acbcad47d1eb812e440427d00bd27a",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Get-ChildItem \"$dir\\红果*.exe\" | Rename-Item -NewName 'hongguo-drama.exe'",

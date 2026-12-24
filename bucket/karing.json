@@ -1,49 +1,31 @@
 {
-  "version": "1.2.29.3208",
-  "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-  "homepage": "https://karing.app/",
+  "version": "1.2.29.3210",
+  "description": "A proxy utility with routing rule support for clash/sing-box.",
+  "homepage": "https://karing.app/en/",
   "license": {
-    "identifier": "Copyright (C) 2024 by nebula",
-    "url": "https://github.com/KaringX/karing?tab=License-1-ov-file#License-1-ov-file"
+    "identifier": "GPL-3.0-or-later",
+    "url": "https://github.com/KaringX/karing/blob/main/LICENSE.md"
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_windows_x64.exe",
-      "hash": "f10e151a2e6888831238a3b2f25112a82999f6fc009d4bfc38ac51267f802b3a"
+      "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_windows_x64.zip",
+      "hash": "4cf4f3a0c24557d804192da214294465d3f138fd25c611490692100c80a364fe"
     }
   },
-  "innosetup": true,
-  "installer": {
-    "script": [
-      "# handle runtime cache",
-      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
-      "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:APPDATA\\karing\"",
-      "Remove-Module -Name AppsUtils"
-    ]
-  },
-  "uninstaller": {
-    "script": [
-      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
-      "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\karing\"",
-      "Remove-Module -Name AppsUtils"
-    ]
-  },
-  "bin": "karing.exe",
   "shortcuts": [
     [
       "karing.exe",
       "karing"
     ]
   ],
+  "persist": "profiles",
   "checkver": {
-    "github": "https://api.github.com/repos/KaringX/karing/releases",
-    "jp": "$[0].assets[*].browser_download_url",
-    "regex": "/releases/download/v([\\d.]+)/karing_([\\d.]+)_windows"
+    "github": "https://github.com/KaringX/karing"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/KaringX/karing/releases/download/v$version/karing_$version_windows_x64.exe"
+        "url": "https://github.com/KaringX/karing/releases/download/v$version/karing_$version_windows_x64.zip"
       }
     }
   }

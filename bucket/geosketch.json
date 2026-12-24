@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.2",
   "description": "Dynamic geometry sketchpad for math teaching with LaTeX labels and TikZ export",
   "homepage": "https://github.com/Allen-Lofy/GeoSketch",
   "license": "AGPL-3.0-only",
   "notes": "Requires 64-bit Windows 10 or 11; you may need the Edge WebView2 Runtime.",
-  "url": "https://github.com/Allen-Lofy/GeoSketch/releases/download/v0.4.0/GeoSketch-Windows-0.4.0.zip",
-  "hash": "238623641396678ebf62d6e15c48105535265aa4050c912b3e6a88cb360bb371",
+  "url": "https://github.com/Allen-Lofy/GeoSketch/releases/download/v0.4.2/GeoSketch-Windows-0.4.2.zip",
+  "hash": "7594889b9841dd8237cb81e0537af6fa15899a439fdb528187d961bf6eff7814",
   "extract_dir": "GeoSketch",
   "shortcuts": [
     [

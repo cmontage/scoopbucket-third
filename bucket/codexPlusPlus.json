@@ -1,5 +1,5 @@
 {
-  "version": "2.9.14",
+  "version": "2.9.17",
   "description": "A unified AI coding agent manager with a local API gateway and Codex enhancements.",
   "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
   "license": "AGPL-3.0-only",
@@ -9,8 +9,8 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.14/CodexPlusPlus-2.9.14-windows-x64.zip",
-      "hash": "eaf24bc76fcf3701a19eea3882a51e557097643fa3618337814051fe5d05cb80"
+      "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-windows-x64.zip",
+      "hash": "7c861b9008d346694fff43e1cb948506382d9e8d21856f6a1962ddf8301d6f82"
     }
   },
   "shortcuts": [

@@ -1,17 +1,17 @@
 {
-  "version": "26.11.9",
+  "version": "26.12.22",
   "description": "Project X originates from XTLS protocol, providing a set of network tools such as Xray-core and REALITY.",
   "homepage": "https://github.com/XTLS/Xray-core",
   "license": "MPL-2.0",
   "notes": "",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-64.zip",
-      "hash": "1262522266337b824f07beb8e1375786b437683b3890105469088f8e17e0a69d"
+      "url": "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-windows-64.zip",
+      "hash": "911102b2e68f91e38c44a54081657c25c586a1f4119a809b68e24c2e382a369d"
     },
     "arm64": {
-      "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-arm64-v8a.zip",
-      "hash": "9fdd48ff890e54ffdc37f92df9037c940fe4d4f914755b70cc644b97e9678a83"
+      "url": "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-windows-arm64-v8a.zip",
+      "hash": "7617ed02a0cbe8c1257d042b3adc0ce480df148fbd60dce72259341e606811db"
     }
   },
   "checkver": {

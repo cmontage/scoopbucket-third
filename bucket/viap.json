@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Windows 应用程序管理与数据迁移工具",
   "homepage": "https://github.com/Chunyu33/viap",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Chunyu33/viap/releases/download/v1.4.1/viap_v1.4.1_x64-portable.zip",
-      "hash": "216c2b938b99bc3a2284e63a5e91c1f1861d6885223c2497b65a88bac3d58767"
+      "url": "https://github.com/Chunyu33/viap/releases/download/v1.4.2/viap_v1.4.2_x64-portable.zip",
+      "hash": "c6d103dbef26a897a68d26048c90e50c90eda0256fc39c5370b28739c1bb78f1"
     }
   },
   "pre_install": [

@@ -1,10 +1,10 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "专为中文写作优化的 Markdown 编辑器",
   "homepage": "https://github.com/yakoye/Shazao-markdown",
   "license": "Freeware",
-  "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v0.8.2/Shazao-v0.8.2-win64.zip",
-  "hash": "8c16c7c411c0475fdaebcd189208588eb0645d15a02921b725453565db2eec2f",
+  "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v0.8.3/Shazao-v0.8.3-win64.zip",
+  "hash": "a8171a09f6611f4cae307725d348934909f4f6398fdd41dd82058df173f6796e",
   "pre_install": "if (!(Test-Path \"$persist_dir\\Shazao-data\")) { New-Item -ItemType Directory -Path \"$persist_dir\\Shazao-data\" -Force | Out-Null }",
   "bin": "Shazao-markdown.exe",
   "shortcuts": [

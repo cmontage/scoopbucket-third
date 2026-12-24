@@ -1,12 +1,12 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "Fast, open-source database client for PostgreSQL, MySQL, ClickHouse, SQLite, DuckDB and Redis",
   "homepage": "https://github.com/saanuregh/dgopher",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/saanuregh/dgopher/releases/download/v0.11.0/DGopher-Setup-0.11.0-amd64.exe#/dl.7z",
-      "hash": "d1c155ec951bc5265d48f37c2817c3f93d7c67920a681da2de2b0f4ab2736cc8"
+      "url": "https://github.com/saanuregh/dgopher/releases/download/v0.12.0/DGopher-Setup-0.12.0-amd64.exe#/dl.7z",
+      "hash": "853d02a30734e2e0919d31a9c91b9ff912fd446137c7f4a5212b1eec057ce8f5"
     }
   },
   "bin": "DGopher.exe",

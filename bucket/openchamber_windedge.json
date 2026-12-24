@@ -1,12 +1,12 @@
 {
-  "version": "2.11.1",
+  "version": "2.11.2",
   "description": "Open-source workspace for running, supervising, and reviewing AI coding agent work across desktop, web, VS Code, and mobile",
   "homepage": "https://github.com/openchamber/openchamber",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/openchamber/openchamber/releases/download/v2.11.1/OpenChamber-2.11.1-win-x64.exe#/dl.7z",
-      "hash": "5337f5f0cc3cae4a065bd74124782736dedc374ec5fc95887a2954294621d742",
+      "url": "https://github.com/openchamber/openchamber/releases/download/v2.11.2/OpenChamber-2.11.2-win-x64.exe#/dl.7z",
+      "hash": "4b33d7e77d623c268af95c382b68556e31cefcc2e2db9ee1a6d5420a7d734756",
       "installer": {
         "script": [
           "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Switches \"-t7z\"",
@@ -15,8 +15,8 @@
       }
     },
     "arm64": {
-      "url": "https://github.com/openchamber/openchamber/releases/download/v2.11.1/OpenChamber-2.11.1-win-arm64.exe#/dl.7z",
-      "hash": "a21c7d97d886bf54da9ece951eee3cedf4451379caf1c92b2bf589530a2ccd10",
+      "url": "https://github.com/openchamber/openchamber/releases/download/v2.11.2/OpenChamber-2.11.2-win-arm64.exe#/dl.7z",
+      "hash": "4ea3ff3efcbb76e4e777899d18616300e973ed9e95871f8b62df51ab4f1756d6",
       "installer": {
         "script": [
           "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\" -Switches \"-t7z\"",

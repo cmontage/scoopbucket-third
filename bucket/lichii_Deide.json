@@ -1,6 +1,6 @@
 {
   "homepage": "https://github.com/zortos293/Lichii",
-  "version": "650",
+  "version": "731",
   "description": "VERY experimental Nintendo Switch 2 emulator.",
   "license": {
     "identifier": "BSL-1.1",
@@ -9,8 +9,8 @@
   "persist": "user",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zortos293/Lichii/releases/download/build-650/lichii-windows-x86_64.zip",
-      "hash": "87ae2f2aaae294a5b2dda3a5eacdc5df49281f6997f497b4fbdbc448cf6177d6",
+      "url": "https://github.com/zortos293/Lichii/releases/download/build-731/lichii-windows-x86_64.zip",
+      "hash": "a771350d65e4b2f70980cdc8a2dda393001059c726ea420dc1fa8d9cd0d99ba3",
       "bin": "lichii.exe",
       "shortcuts": [
         [

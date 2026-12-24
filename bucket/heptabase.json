@@ -1,5 +1,5 @@
 {
-  "version": "1.120.0",
+  "version": "1.120.1",
   "description": "Heptabase is a visual note-taking app that helps you learn complex topics",
   "homepage": "https://heptabase.com/",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/heptameta/project-meta/releases/download/v1.120.0/Heptabase-Setup-1.120.0.exe#/dl.7z",
-      "hash": "sha512:7620ccb2830228d4d7f1bd34da6658024917938929e56a82dfe4d380fa3f5473bc9f9ed034ef01cf91313d6709bfed679efeddf9dbcc9be371ae642fde6b5265",
+      "url": "https://github.com/heptameta/project-meta/releases/download/v1.120.1/Heptabase-Setup-1.120.1.exe#/dl.7z",
+      "hash": "sha512:509f0220d1bc09bc146129bcd389cafbd180a0796096ee1874404c7f8d41fae0b357e6a74a192dd1008b6a23710d37e72f30401c6b99b54688d67eedb9631f44",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
         "Remove-Item \"$dir\\`$*\" -Recurse"

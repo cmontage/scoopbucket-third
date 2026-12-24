@@ -1,16 +1,12 @@
 {
   "homepage": "https://github.com/Anuken/Mindustry",
-  "version": "160.8",
+  "version": "160.9",
   "description": "A sandbox tower defense game.",
   "license": {
     "identifier": "GPL-3.0-only",
     "url": "https://github.com/Anuken/Mindustry/blob/master/LICENSE"
   },
-  "url": [
-    "https://github.com/Anuken/Mindustry/releases/download/v160.8/Mindustry.jar",
-    "https://github.com/Anuken/Mindustry/releases/download/v142/server-release.jar",
-    "https://i.imgur.com/Y4Q1ECd.png"
-  ],
+  "url": "https://github.com/Anuken/Mindustry/releases/download/v160.9/Mindustry.jar",
   "pre_install": [
     "function create($path, $type, $content) {",
     "   if (-not (Test-Path \"$path\")) {",
@@ -34,11 +30,7 @@
       "-jar $dir\\server-release.jar"
     ]
   ],
-  "hash": [
-    "6dd6da921d5021a84823456e05b477ee8de8511990d40de850b37dd0905152f2",
-    "29c17b7e8de631542c46cc04ae7c62e70f98c3c5ba1536c2ec84af8fc851b039",
-    "c5cdeb2e27cb2d9cc88ebeaab4c374bd68b21daa620f791f68c4a8a9184e9dbb"
-  ],
+  "hash": "6ba1e7d9464d212eba7b1aa1808a1812b9924c0be766faa4a54a2f1511fb31a1",
   "notes": "Java 17 is recommended",
   "suggest": {
     "JRE17": [

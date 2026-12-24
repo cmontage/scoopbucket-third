@@ -1,16 +1,16 @@
 {
-  "version": "0.22.3",
+  "version": "0.22.4",
   "description": "One interface for Claude Code, Codex, Copilot, OpenCode, and Pi agents.",
   "homepage": "https://github.com/getpaseo/paseo",
   "license": "AGPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/getpaseo/paseo/releases/download/v0.22.3/Paseo-Setup-0.22.3-x64.zip",
-      "hash": "59e5820f914339c19ce87924beb5dffdca95e59c37a93ed32e7d702b508c35af"
+      "url": "https://github.com/getpaseo/paseo/releases/download/v0.22.4/Paseo-Setup-0.22.4-x64.zip",
+      "hash": "e8518bbe5ceba76f2557f41c0a4ed35f0c3647933a90c591c2aa925215c1d139"
     },
     "arm64": {
-      "url": "https://github.com/getpaseo/paseo/releases/download/v0.22.3/Paseo-Setup-0.22.3-arm64.zip",
-      "hash": "3921c32c2e7c832b9ebaeb423b579abb9ab35399379c3cbe3737682abac5d207"
+      "url": "https://github.com/getpaseo/paseo/releases/download/v0.22.4/Paseo-Setup-0.22.4-arm64.zip",
+      "hash": "2c2c8b70143b65c8e4b258d5f074e268fa9efcab3a9d705f5f3a309616b75426"
     }
   },
   "installer": {

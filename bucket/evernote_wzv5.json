@@ -1,0 +1,35 @@
+{
+  "version": "11.46.6",
+  "homepage": "https://evernote.com/",
+  "license": "Freeware",
+  "url": "https://win.desktop.evernote.com/builds/Evernote-11.46.6-win-ddl-stage-20261209171045-5a6802601306becbc245d979f834b57ae8c37d12-setup.exe#/dl.7z",
+  "hash": "sha512:30aa2d152fc1996c45106dc5400af4ae738849c7688b71ceee9dc0186a45420e9523166fe84ee5ec717ce28a9311e52b3b6f89cd740a19df5adbcec34f537094",
+  "installer": {
+    "script": [
+      "Remove-Item \"$dir\\`$R0\", \"$dir\\resources\" -Force -Recurse",
+      "if ($architecture -eq '64bit') {",
+      "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+      "} elseif ($architecture -eq '32bit') {",
+      "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\"",
+      "}",
+      "Remove-Item \"$dir\\`$PLUGINSDIR\" -Force -Recurse"
+    ]
+  },
+  "shortcuts": [
+    [
+      "Evernote.exe",
+      "Evernote"
+    ]
+  ],
+  "checkver": {
+    "url": "https://public.evernote.com/ddl-updater/updater/win/public/latest.yml",
+    "regex": "Evernote-([\\d.]+)-(?<build>.+).exe"
+  },
+  "autoupdate": {
+    "url": "https://win.desktop.evernote.com/builds/Evernote-$version-$matchBuild.exe#/dl.7z",
+    "hash": {
+      "url": "https://public.evernote.com/ddl-updater/updater/win/public/latest.yml",
+      "regex": "sha512: $base64"
+    }
+  }
+}
