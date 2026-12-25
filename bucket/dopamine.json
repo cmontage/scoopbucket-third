@@ -1,12 +1,12 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "description": "The audio player that keeps it simple, written using Electron, Angular and Typescript.",
   "homepage": "https://github.com/digimezzo/dopamine",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13.exe#/dl.7z",
-      "hash": "2eebd143cf284cecd90b41031bf35e09bbaecb434c4d0699da04974570f1e764"
+      "url": "https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.exe#/dl.7z",
+      "hash": "d9e2933062d51b28bb2da9de48de139b281b0e36c75f421f039d5b425c33d8ff"
     }
   },
   "pre_install": [

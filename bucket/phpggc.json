@@ -1,5 +1,5 @@
 {
-  "version": "f92cc406a5d7219b0d2eded0ad50e8a10e08a654",
+  "version": "ee0637cdd9c9637a47a88fdd2c063af752528627",
   "description": "PHPGGC is a library of PHP unserialize() payloads along with a tool to generate them, from command line or programmatically.",
   "homepage": "https://github.com/ambionics/phpggc",
   "license": "Apache-2.0",
@@ -10,9 +10,9 @@
   "suggest": {
     "php": "php"
   },
-  "url": "https://github.com/ambionics/phpggc/archive/f92cc406a5d7219b0d2eded0ad50e8a10e08a654.zip",
-  "hash": "63e5c1991a0f2daa01995786464cf0ee0ed043418b913de94588baf2016023a3",
-  "extract_dir": "phpggc-f92cc406a5d7219b0d2eded0ad50e8a10e08a654",
+  "url": "https://github.com/ambionics/phpggc/archive/ee0637cdd9c9637a47a88fdd2c063af752528627.zip",
+  "hash": "610611a368d5454430757fca16a36147916957a1496e234cd17aec2ddf6bcca7",
+  "extract_dir": "phpggc-ee0637cdd9c9637a47a88fdd2c063af752528627",
   "autoupdate": {
     "url": "https://github.com/ambionics/phpggc/archive/$version.zip",
     "extract_dir": "phpggc-$version"

@@ -1,12 +1,12 @@
 {
-  "version": "0.49.0",
+  "version": "0.50.0",
   "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",
   "homepage": "https://www.comfy.org",
   "license": "GPL-3.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_intel.7z",
-      "hash": "93844b395fbb93b2c13473634c15ebcffcbc29302cc4fb217543922c355ff68c"
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_intel.7z",
+      "hash": "85404bb9242ed73f56c0eef7eb67f766433632744ecd93bfbb4789f6a146bbc7"
     }
   },
   "extract_dir": "ComfyUI_windows_portable",

@@ -1,13 +1,13 @@
 {
-  "version": "2.1.26",
+  "version": "2.1.27",
   "description": "Real-time tray battery monitor for 2.4G & Bluetooth mice, keyboards, headsets & controllers (100+ brands). Native C, 0% CPU, <5 MB RAM — no bloated drivers.",
   "homepage": "https://github.com/s0ng1v/Octans",
   "license": "GPL-3.0-only",
   "innosetup": true,
   "architecture": {
     "64bit": {
-      "url": "https://github.com/s0ng1v/Octans/releases/download/v2.1.26/Octans-Setup-v2.1.26.exe",
-      "hash": "cef4bf85aeeaa94bd93126958a85d81e67bdc96b9846e5880cee7d636f34a6e7"
+      "url": "https://github.com/s0ng1v/Octans/releases/download/v2.1.27/Octans-Setup-v2.1.27.exe",
+      "hash": "84436b3f69cc9bd10f13b2b974eeea1bd3e4bb9565f155611a5e090882d37788"
     }
   },
   "bin": "octans-cli.exe",

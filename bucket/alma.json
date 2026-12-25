@@ -1,5 +1,5 @@
 {
-  "version": "0.4.2994",
+  "version": "0.4.3014",
   "description": "A powerful harness of its own, and the best herdr GUI.",
   "homepage": "https://alma.now",
   "license": "Proprietary",
@@ -9,8 +9,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.2994/alma-0.4.2994-win-x64.exe#/dl.7z",
-      "hash": "sha512:a61e9b82b885a212cf078be6bc6bbf88f6976c42a468a0506d1a5a60b2fbcb2042904c9481574a4da920461c92ea702662cebc8d41c013dd6b490cbd1e883fb6"
+      "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.3014/alma-0.4.3014-win-x64.exe#/dl.7z",
+      "hash": "sha512:401bfcd1c631a729e0efa90b7fc4e93af6eaff5ba7899c4dd33e80ff8f49d524142d6200fd2e549ed511cb6544606e235751a6f74dc0b931a4481786dc7435b1"
     }
   },
   "pre_install": [

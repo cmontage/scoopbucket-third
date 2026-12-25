@@ -1,5 +1,5 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "一个基于java的网页版红果播放器，支持多平台",
   "homepage": "https://github.com/sunnysky123/hongguo-web",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sunnysky123/hongguo-web/releases/download/v1.4.2/hongguo-web-1.4.2-Windows-x64.zip",
-      "hash": "583708c860de272cea5bf240d4bfeda5e7b168141cbad654b87b9a93acc6d901"
+      "url": "https://github.com/sunnysky123/hongguo-web/releases/download/v1.4.3/hongguo-web-1.4.3-Windows-x64.zip",
+      "hash": "3a9ae3b9a44d08d857a3de88571b53f1b1fdeeef736e74013ab273be1a8086ad"
     },
     "arm64": {
-      "url": "https://github.com/sunnysky123/hongguo-web/releases/download/v1.4.2/hongguo-web-1.4.2-Windows-arm.zip",
-      "hash": "39e78e15aed65ec771a85b70003754a36c3dd8a343b68cdbe4ab36d44374063d"
+      "url": "https://github.com/sunnysky123/hongguo-web/releases/download/v1.4.3/hongguo-web-1.4.3-Windows-arm.zip",
+      "hash": "fb22b7119a09a370c5d1a2482242419ab60e5585894ec6cceefdb00bccf7cc6d"
     }
   },
   "bin": [

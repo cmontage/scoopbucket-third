@@ -1,12 +1,12 @@
 {
-  "version": "1.14.9",
+  "version": "1.15.0",
   "description": "talosctl is a CLI tool which interfaces with the Talos API in an easy manner.",
   "homepage": "https://www.talos.dev",
   "license": "MPL-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-windows-amd64.exe#/talosctl.exe",
-      "hash": "sha512:bdb9f4818de114432ec26ca925374137465a77e60dc0570aa230ad063e79b4d39491db174c8bc722b1f708f05d4408a7b8fc967ed6021b8d921f80014734007d"
+      "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-windows-amd64.exe#/talosctl.exe",
+      "hash": "sha512:0d8c70f388db0a2531cccaf7f1671c788d3dd69b94b4446ceedc05fce7c09d002a52f5d7bb386030ea3f595a78b6908b9671ab86ca7f7fbfb613596eaf3950bf"
     }
   },
   "bin": "talosctl.exe",

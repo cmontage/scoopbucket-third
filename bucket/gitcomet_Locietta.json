@@ -1,17 +1,17 @@
 {
-  "version": "0.3.6",
+  "version": "0.4.0",
   "description": "A fast, open-source Git GUI for large repositories",
   "homepage": "https://github.com/Auto-Explore/GitComet",
   "license": "AGPL-3.0-only",
   "depends": "git",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Auto-Explore/GitComet/releases/download/v0.3.6/gitcomet-v0.3.6-windows-x86_64-portable.zip",
-      "hash": "94770624b72c7fc693a87ca3c04540ccbac874a02caecbdf8ef99d7951a66efc"
+      "url": "https://github.com/Auto-Explore/GitComet/releases/download/v0.4.0/gitcomet-v0.4.0-windows-x86_64-portable.zip",
+      "hash": "648dab3fcb4e7f051d9ad366987946be34c8e4a7b0e40aa615cd89f7d44a9288"
     },
     "arm64": {
-      "url": "https://github.com/Auto-Explore/GitComet/releases/download/v0.3.6/gitcomet-v0.3.6-windows-arm64-portable.zip",
-      "hash": "d8f6ca68c1ec5607b4c24a2dabc8d0b8ce0d10b53cce8e795c68c9a830787734"
+      "url": "https://github.com/Auto-Explore/GitComet/releases/download/v0.4.0/gitcomet-v0.4.0-windows-arm64-portable.zip",
+      "hash": "a8f29403146c7396c48e3afccd0a7e456a2286cacca58286a10d7a833b69afba"
     }
   },
   "bin": "gitcomet.exe",

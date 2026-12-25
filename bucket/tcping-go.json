@@ -1,12 +1,23 @@
 {
-  "version": "0.1.1",
+  "version": "0.3.1",
   "description": "Ping over a TCP connection, written in Go",
   "homepage": "https://github.com/cloverstd/tcping",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/cloverstd/tcping/releases/download/v0.1.1/tcping-windows-amd64-v0.1.1.tar.gz",
-      "hash": "5a7066670bbc00a9d1c74af8b7e34179f8770e5aeda3eec71b5413554c79209c"
+      "url": "https://github.com/cloverstd/tcping/releases/download/v0.3.1/tcping-windows-amd64-v0.3.1.zip",
+      "hash": "269d5b6dba5172fad591e9ebc0703031aecc774b7fe552df788e16cf5ce8dd22",
+      "extract_dir": "windows-amd64"
+    },
+    "32bit": {
+      "url": "https://github.com/cloverstd/tcping/releases/download/v0.3.1/tcping-windows-386-v0.3.1.zip",
+      "hash": "e8758bf6df7632c2e89d19531089fa40cf609a0b47bf6b508655cc69787e772c",
+      "extract_dir": "windows-386"
+    },
+    "arm64": {
+      "url": "https://github.com/cloverstd/tcping/releases/download/v0.3.1/tcping-windows-arm64-v0.3.1.zip",
+      "hash": "7c700b816d2cf78a9c353b84d1c5a003f832a372c2052c5fe18d27997a4094b7",
+      "extract_dir": "windows-arm64"
     }
   },
   "bin": "tcping.exe",
@@ -14,7 +25,13 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/cloverstd/tcping/releases/download/v$version/tcping-windows-amd64-v$version.tar.gz"
+        "url": "https://github.com/cloverstd/tcping/releases/download/v$version/tcping-windows-amd64-v$version.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/cloverstd/tcping/releases/download/v$version/tcping-windows-386-v$version.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/cloverstd/tcping/releases/download/v$version/tcping-windows-arm64-v$version.zip"
       }
     }
   }

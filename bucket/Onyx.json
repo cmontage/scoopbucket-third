@@ -1,10 +1,10 @@
 {
-  "version": "6.0.0",
+  "version": "6.0.1",
   "description": "开源 AI 平台（LLM 应用层）：Agentic RAG、深度研究、自定义 Agent、联网搜索、代码执行、50+ 连接器",
   "homepage": "https://onyx.app",
   "license": "MIT",
-  "url": "https://github.com/onyx-dot-app/onyx/releases/download/v6.0.0/Onyx_x64.exe",
-  "hash": "176cd5f3f87a99d9e50899727fb50dc7f556ac35ed0b090ec308b174adade057",
+  "url": "https://github.com/onyx-dot-app/onyx/releases/download/v6.0.1/Onyx_x64.exe",
+  "hash": "95f0f8c1c3e6579d79b9bbf7c0fc813863dbb35887105bcab9db7b17d2c9d6a4",
   "bin": [
     [
       "onyx_x64.exe",

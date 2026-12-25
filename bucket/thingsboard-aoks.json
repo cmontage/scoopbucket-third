@@ -1,10 +1,10 @@
 {
-  "version": "4.4.2",
+  "version": "4.4.2.1",
   "homepage": "https://thingsboard.io/",
   "description": "Open-source IoT Platform.Device management, data collection, processing and visualization for your IoT solution.",
   "license": "Apache-2.0",
-  "url": "https://github.com/thingsboard/thingsboard/releases/download/v4.4.2/thingsboard-windows-4.4.2.zip",
-  "hash": "d4b8f63a2d898a03e6d566d099473628e7fa46bcb4cf890991ed20c92d9c0a40",
+  "url": "https://github.com/thingsboard/thingsboard/releases/download/v4.4.2.1/thingsboard-windows-4.4.2.1.zip",
+  "hash": "3305edc69d96bcb8c46457e1deae4a593b81e68b2ea0bdfe5ebcd3539f943a64",
   "depends": "java/temurin17-jre",
   "extract_dir": "thingsboard",
   "installer": {

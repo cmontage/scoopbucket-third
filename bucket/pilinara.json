@@ -1,34 +1,11 @@
 {
-  "version": "2.2.1.6286",
-  "description": "基于PiliPlus做了一些自用修改",
-  "homepage": "https://karing.app/",
-  "license": {
-    "identifier": "GPL-3.0 license",
-    "url": "https://github.com/Starfallan/PiliNara#GPL-3.0-1-ov-file"
-  },
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_windows_2.2.1+6286_x64_setup.exe",
-      "hash": "15f6b5ebcfb17c7870699581ecc3493eedc8bb8b27ee47f505ae6bce40080ffc"
-    }
-  },
-  "innosetup": true,
-  "installer": {
-    "script": [
-      "# handle runtime cache",
-      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
-      "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:APPDATA\\com.example\"",
-      "Remove-Module -Name AppsUtils"
-    ]
-  },
-  "uninstaller": {
-    "script": [
-      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
-      "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\com.example\"",
-      "Remove-Module -Name AppsUtils"
-    ]
-  },
-  "bin": "pilinara.exe",
+  "version": "2.2.2",
+  "description": "An open-source, cross-platform Bilibili client featuring video playback, live streaming, and danmaku support.",
+  "homepage": "https://github.com/Starfallan/PiliNara",
+  "license": "GPL-3.0-only",
+  "url": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_windows_2.2.2%2B6344_x64_NewLibmpv_portable.zip",
+  "hash": "572b87d9b0542942d3cdeba9aa74b0229a2614846946a33b804430c655070e44",
+  "extract_dir": "PiliNara-Win",
   "shortcuts": [
     [
       "pilinara.exe",
@@ -36,16 +13,16 @@
     ]
   ],
   "checkver": {
-    "github": "https://api.github.com/repos/Starfallan/PiliNara/releases",
-    "jp": "$[0].assets[*].browser_download_url",
-    "regex": "/releases/download/(?<tag>[0-9A-Za-z.-]+)/PiliNara_windows_([\\d.]+)%2B([\\d]+)_x64",
-    "replace": "${1}.${2}"
+    "script": [
+      "$releases = Invoke-RestMethod -Headers @{ 'User-Agent' = 'Scoop' } -Uri 'https://api.github.com/repos/Starfallan/PiliNara/releases'",
+      "$release = ($releases | Where-Object { -not $_.prerelease })[0]",
+      "$asset = ($release.assets | Where-Object { $_.name -like '*windows*portable.zip' })[0]",
+      "Write-Output \"$($release.tag_name) $($asset.browser_download_url) $($asset.digest.Replace('sha256:', ''))\""
+    ],
+    "regex": "(?<version>[^\\s]+)\\s(?<url>[^\\s]+)\\s(?<hash>[^\\s]+)"
   },
   "autoupdate": {
-    "architecture": {
-      "64bit": {
-        "url": "https://github.com/Starfallan/PiliNara/releases/download/$matchTag/PiliNara_windows_$match1+$match2_x64_setup.exe"
-      }
-    }
+    "url": "$matchUrl",
+    "hash": "$matchHash"
   }
 }

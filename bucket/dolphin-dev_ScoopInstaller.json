@@ -1,0 +1,64 @@
+{
+  "version": "2609-436",
+  "description": "A Nintendo GameCube and Wii emulator, with enhancements and Netplay. (development version)",
+  "homepage": "https://dolphin-emu.org/",
+  "license": {
+    "identifier": "GPL-2.0-or-later",
+    "url": "https://github.com/dolphin-emu/dolphin/blob/master/COPYING"
+  },
+  "suggest": {
+    "Microsoft Visual C++ Runtime 2022": "extras/vcredist2022"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://dl.dolphin-emu.org/builds/93/38/dolphin-master-2609-436-x64.7z",
+      "hash": "153c8f30f250833d5c43ae8595a7fdc7ca3789e7b99e4ba6c51d7e0262ba96a9",
+      "extract_dir": "Dolphin-x64"
+    },
+    "arm64": {
+      "url": "https://dl.dolphin-emu.org/builds/04/69/dolphin-master-2609-436-arm64.7z",
+      "hash": "e5dafa8accb9dba76f27a41b53e0635cc293566d1ef7ec1aa06e8469de4a9f46",
+      "extract_dir": "Dolphin-ARM64"
+    }
+  },
+  "pre_install": [
+    "$appdataPath = \"$Env:AppData\\Dolphin Emulator\"",
+    "if ((Test-Path -Path $appdataPath\\*) -and (!(Test-Path -Path $persist_dir\\*))) {",
+    "   Write-Warning \"Migrating AppData...\"",
+    "   New-Item -Type Directory -Path $persist_dir\\User -Force | Out-Null",
+    "   Copy-Item -Recurse -Force $appdataPath\\* -Destination $persist_dir\\User\\",
+    "}"
+  ],
+  "post_install": "Set-Content -Value $null -Path \"$dir\\portable.txt\"",
+  "bin": [
+    [
+      "Dolphin.exe",
+      "dolphin-dev"
+    ],
+    [
+      "DolphinTool.exe",
+      "dolphintool-dev"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "Dolphin.exe",
+      "Dolphin (Development)"
+    ]
+  ],
+  "persist": "User",
+  "checkver": {
+    "url": "https://dolphin-emu.org/update/latest/dev",
+    "regex": "\"shortrev\":\\s*\"(?<version>[\\w-]+)\"(?=[\\s\\S]*builds/(?<prefix1>[a-f0-9]{2}/[a-f0-9]{2})/dolphin-master-\\k<version>-x64\\.7z)(?=[\\s\\S]*builds/(?<prefix2>[a-f0-9]{2}/[a-f0-9]{2})/dolphin-master-\\k<version>-arm64\\.7z)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://dl.dolphin-emu.org/builds/$matchPrefix1/dolphin-master-$version-x64.7z"
+      },
+      "arm64": {
+        "url": "https://dl.dolphin-emu.org/builds/$matchPrefix2/dolphin-master-$version-arm64.7z"
+      }
+    }
+  }
+}

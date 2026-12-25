@@ -1,12 +1,12 @@
 {
-  "version": "0.1.20261207",
+  "version": "0.1.20261218",
   "description": "MoonBit 语言的官方 CLI 工具链（moon 编译器、构建系统、包管理器及 MoonPilot 等）。",
   "homepage": "https://www.moonbitlang.com/",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": "https://cli.moonbitlang.com/binaries/latest/moonbit-windows-x86_64.zip",
-      "hash": "013bff21cc02fe9e88136a7fdc0411bdbe5955e40f6a0cb093643fd3d3d849ae"
+      "hash": "185e2d51d0e8f64fbd08b78927f5f3ef10c88b7207adcb3771ecd3222edae1b2"
     }
   },
   "env_set": {

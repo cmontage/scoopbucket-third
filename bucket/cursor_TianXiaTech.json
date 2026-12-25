@@ -1,6 +1,6 @@
 {
   "##": "cursor 编辑器",
-  "version": "3.35.19",
+  "version": "3.36.4",
   "description": "Cursor 旨在让您获得非凡的生产力，它是使用 AI 进行编码的最佳方式",
   "license": {
     "identifier": "Proprietary",
@@ -11,8 +11,8 @@
     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
     "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse"
   ],
-  "url": "https://downloads.cursor.com/production/ce2cef4f36f84f4b6763c85bedfaa51fca51ce9c/win32/x64/user-setup/GrokBuildUserSetup-x64-3.35.19.exe#/dl.7z",
-  "hash": "9228bb8284108c94dbd0aee7614fd017245602941deea24c0929ce1e1777f010",
+  "url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/win32/x64/user-setup/GrokBuildUserSetup-x64-3.36.4.exe#/dl.7z",
+  "hash": "358bfa0992d0e9e1a7ae93104bf9b71db448ea0a2c4d0aacb4e47dff4099745a",
   "shortcuts": [
     [
       "Cursor.exe",

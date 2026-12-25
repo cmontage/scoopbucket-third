@@ -1,0 +1,26 @@
+{
+  "version": "1.4.2",
+  "description": "Install Quest games, Android apps, Linux apps and PC VR games on the Valve Steam Frame",
+  "homepage": "https://github.com/spoopyghosty0/frameport",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/spoopyghosty0/frameport/releases/download/v1.4.2/FramePort-windows-x64.zip",
+      "hash": "42d9658fe4d02ec95e98d243a536cff7275373cb222ab4458c3aaa07dd4102c9"
+    }
+  },
+  "shortcuts": [
+    [
+      "FramePort.exe",
+      "FramePort"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/spoopyghosty0/frameport/releases/download/v$version/FramePort-windows-x64.zip"
+      }
+    }
+  }
+}

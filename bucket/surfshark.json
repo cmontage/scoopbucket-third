@@ -1,17 +1,17 @@
 {
-  "version": "7.0.1",
+  "version": "7.1.0",
   "description": "VPN & all-in-one cybersecurity suites",
   "homepage": "https://surfshark.com",
   "license": "Proprietary",
   "notes": "Register service by running: $dir\\service.ps1",
   "architecture": {
     "64bit": {
-      "url": "https://downloads.surfshark.com/windows/stable64/7.0.1.999/SurfsharkSetup.exe",
-      "hash": "c92d668bf71522f42ac5d11b7764c81236d35267efc4f10023b9265bc640bac2"
+      "url": "https://downloads.surfshark.com/windows/stable64/7.1.0.999/SurfsharkSetup.exe",
+      "hash": "55d5975fffb62632eb835b2924ab3e58e3774c98d951371c7a5cab8e421bace0"
     },
     "arm64": {
-      "url": "https://downloads.surfshark.com/windows/stable64/7.0.1.999/arm64/SurfsharkSetup.exe",
-      "hash": "fe67b972c60efcd9deec900351725778a0d0e3dcf75388f41861d9e1e14f15d7"
+      "url": "https://downloads.surfshark.com/windows/stable64/7.1.0.999/arm64/SurfsharkSetup.exe",
+      "hash": "024b9188f87c9fdae86d24763907e63867af68c14f2d6ea369783afc416dbf77"
     }
   },
   "pre_install": [

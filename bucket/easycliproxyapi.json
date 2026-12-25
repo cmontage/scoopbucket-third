@@ -1,5 +1,5 @@
 {
-  "version": "0.3.158",
+  "version": "0.3.160",
   "description": "Cross-platform GUI desktop management client for CLIProxyAPI",
   "homepage": "https://github.com/router-for-me/EasyCLIProxyAPI",
   "license": "MIT",
@@ -8,14 +8,14 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.158/EasyCLIProxyAPI-v0.3.158-Windows-amd64.zip",
-      "hash": "33e5254e1283eb5e9916575866579a67a1fb143c1988b0e7b3cb31f7854d08e0",
-      "extract_dir": "EasyCLIProxyAPI-v0.3.158-Windows-amd64"
+      "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.160/EasyCLIProxyAPI-v0.3.160-Windows-amd64.zip",
+      "hash": "1b5d13f3337508f637cd4415bd4baa8a38bf1886adf1a3b42fd19a762caf47c5",
+      "extract_dir": "EasyCLIProxyAPI-v0.3.160-Windows-amd64"
     },
     "arm64": {
-      "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.158/EasyCLIProxyAPI-v0.3.158-Windows-aarch64.zip",
-      "hash": "695e35afc3545cf9d679fbba30d25fd88bd6890f193b581f1a7cb4f8599cae23",
-      "extract_dir": "EasyCLIProxyAPI-v0.3.158-Windows-aarch64"
+      "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.160/EasyCLIProxyAPI-v0.3.160-Windows-aarch64.zip",
+      "hash": "05a171d92636867aa87ce1bbfc6fa90db82ba5fc2690fb5ed4ef1d44f77511f0",
+      "extract_dir": "EasyCLIProxyAPI-v0.3.160-Windows-aarch64"
     }
   },
   "pre_install": [

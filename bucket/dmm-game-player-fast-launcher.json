@@ -1,12 +1,12 @@
 {
-  "version": "6.4.0",
+  "version": "6.5.0",
   "description": "DMM Game Player Fast Launcher for secure and fast start-up",
   "homepage": "https://github.com/fa0311/DMMGamePlayerFastLauncher",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/fa0311/DMMGamePlayerFastLauncher/releases/download/v6.4.0/DMMGamePlayerFastLauncher.zip",
-      "hash": "13cc87e7e6554ce9509be15b33e905cf844bcf8b14c5eef05527d73c23dabb71"
+      "url": "https://github.com/fa0311/DMMGamePlayerFastLauncher/releases/download/v6.5.0/DMMGamePlayerFastLauncher.zip",
+      "hash": "a1050af4d7377eb79f84a8255fd7b7c904c01095f1b696020494ddc501615ece"
     }
   },
   "pre_install": "if (!(Test-Path \"$persist_dir\\data\")) { New-Item \"$persist_dir\\data\" -ItemType Directory -Force | Out-Null }",

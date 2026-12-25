@@ -1,12 +1,12 @@
 {
-  "version": "0.2.31",
+  "version": "0.2.32",
   "description": "Native desktop workbench for the pi coding agent",
   "homepage": "https://github.com/imrj05/orbit",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/imrj05/orbit/releases/download/v0.2.31/orbit-pi-0.2.31-x86_64-pc-windows-msvc.zip",
-      "hash": "99e2987ba0c4d66b04001bfd11de8a4ba731316d87d1619a50a59128566d47c7"
+      "url": "https://github.com/imrj05/orbit/releases/download/v0.2.32/orbit-pi-0.2.32-x86_64-pc-windows-msvc.zip",
+      "hash": "52b1e55394ed6bb1f60a4005b53dbfb730f28460085c352ba8c8f012de7c1561"
     }
   },
   "bin": "orbit-pi.exe",

@@ -1,5 +1,5 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "description": "在 Windows 上统计软件使用时长和网站浏览时长",
   "homepage": "https://github.com/woijfwefw/Tai",
   "license": "MIT",
@@ -13,8 +13,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/woijfwefw/Tai/releases/download/v2.5.0/Tai_2.5.0_x64-setup.exe#/dl.7z",
-      "hash": "53f38ce162c7e698ebf5bed72dd231a542c1c205ca1275ebb4e4d23d0ed1a283"
+      "url": "https://github.com/woijfwefw/Tai/releases/download/v2.6.0/Tai_2.6.0_x64-setup.exe#/dl.7z",
+      "hash": "182e426070a84f855315ab5736ae718790b6ea27687d3d3ae6686063739d444b"
     }
   },
   "post_install": "Remove-Item -LiteralPath (Join-Path $dir '$PLUGINSDIR'), (Join-Path $dir 'uninstall.exe') -Recurse -Force -ErrorAction SilentlyContinue",

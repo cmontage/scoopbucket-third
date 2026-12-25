@@ -1,10 +1,10 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "description": "A CLI tool to browse, play, and download anime in pt-br (Portuguese)",
   "homepage": "https://github.com/alvarorichard/GoAnime",
   "license": "MIT",
-  "url": "https://github.com/alvarorichard/GoAnime/releases/download/v2.0.6/goanime-windows-amd64.zip",
-  "hash": "5712de48845bc3a2c65807ec7aef038d8dc2e3fa05c90c68159cb346b85e0155",
+  "url": "https://github.com/alvarorichard/GoAnime/releases/download/v2.0.7/goanime-windows-amd64.zip",
+  "hash": "3ca1a360514755677551cfabb64aab887798b10c9f287359a8758ff8fea40428",
   "suggest": {
     "mpv": "extras/mpv",
     "yt-dlp": "main/yt-dlp"

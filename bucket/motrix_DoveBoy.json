@@ -1,5 +1,5 @@
 {
-  "version": "2.7.1",
+  "version": "2.7.2",
   "description": "A full-featured download manager.",
   "homepage": "https://motrix.app",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Setup-2.7.1.exe#/dl.7z",
-      "hash": "sha512:95bc1f7b7c02eee2ce683b3fe7ab5af0531d2f7beb4d19f55eea7cb6a3f0e2235fdcbe7320d647b312b9944d826e0bde8295f2f6ceb620aa92ec3b5753dbb8c9",
+      "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix-Setup-2.7.2.exe#/dl.7z",
+      "hash": "sha512:bcb6e359c5438a7a1d1f0f9538aa7f554f1e7ef9041dd4c992c5eaeda65caecb4a70cd26d3646f36abe1df377a703db007bd118bd2cc818189e6bfb94e239874",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\", \"$dir\\resources\" -Force -Recurse"

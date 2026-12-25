@@ -1,0 +1,26 @@
+{
+  "version": "1.1.1",
+  "description": "Turns capacitive input from the standard Steam Frame controllers into continuous finger curl",
+  "homepage": "https://github.com/WhitefoxQAQ/frame-finger-tuning",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/WhitefoxQAQ/frame-finger-tuning/releases/download/v1.1.1/FrameFingerTuning-1.1.1.exe#/FrameFingerTuning.exe",
+      "hash": "bfb6648cedf7d5fae1f23468e3fd5d45c30abc45ff654bb6fd9b89d495889c12"
+    }
+  },
+  "shortcuts": [
+    [
+      "FrameFingerTuning.exe",
+      "Frame Finger Tuning"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/WhitefoxQAQ/frame-finger-tuning/releases/download/v$version/FrameFingerTuning-$version.exe"
+      }
+    }
+  }
+}

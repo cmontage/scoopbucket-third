@@ -1,12 +1,12 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "Media control and minor beautification software for Windows 10/11 desktops",
   "homepage": "https://github.com/Fervent-Tempo/AF-Media-Bar",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Fervent-Tempo/AF-Media-Bar/releases/download/v1.8.0/AFMediaBar-v1.8.0-win-x64.zip",
-      "hash": "581c849225d80b39fe7e2ce014976b630da9831b832e732b8ec385e1b51e388f"
+      "url": "https://github.com/Fervent-Tempo/AF-Media-Bar/releases/download/v1.8.1/AFMediaBar-v1.8.1-win-x64.zip",
+      "hash": "74b0bca40a6cc51f074be79e5f742bd6e387585d7593f1272edfb271f38327f9"
     }
   },
   "shortcuts": [

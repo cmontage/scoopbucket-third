@@ -1,16 +1,16 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "CloudDrive 是一个强大的多云盘管理工具，为用户提供包含云盘本地挂载的一站式的多云盘解决方案",
   "homepage": "https://www.clouddrive2.com",
   "license": "Freeware",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.4/CloudDrive2Setup-X64-1.2.4.exe",
-      "hash": "03b1e075e8428af9b8aba0e124c25754711aeb6db89682d41eec0f7e95dc76eb"
+      "url": "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.5/CloudDrive2Setup-X64-1.2.5.exe",
+      "hash": "c6a78ce239ee15169eb18e49f75120b63d62b0de59911b0c161d4f1ecc06f006"
     },
     "arm64": {
-      "url": "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.4/CloudDrive2Setup-Arm64-1.2.4.exe",
-      "hash": "8716d83f947846987fd1f5dab0671b8a7a66b67f7b028ee9a1f7454982a143f7"
+      "url": "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.5/CloudDrive2Setup-Arm64-1.2.5.exe",
+      "hash": "81e113cc2c396e08bf994b1ced5153048ad3d700623c2ca1afe82d6d150906d5"
     }
   },
   "innosetup": true,

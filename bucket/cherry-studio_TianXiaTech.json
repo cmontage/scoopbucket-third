@@ -1,6 +1,6 @@
 {
   "##": "CherryStudio",
-  "version": "2.2.10",
+  "version": "2.2.11",
   "description": "Cherry Studio 是一款支持多个大语言模型（LLM）服务商的桌面客户端，兼容 Windows、Mac 和 Linux 系统",
   "homepage": "https://github.com/CherryHQ/cherry-studio",
   "license": {
@@ -9,12 +9,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-x64-setup.exe#/dl.7z",
-      "hash": "b91b8166553246f3770ec6a899ee4f5ca437db5cde9ccda72ea2cb038db54edc"
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-x64-setup.exe#/dl.7z",
+      "hash": "b749422a1b7897372a15dd14702f97de73652bc87f67e52835d01358210ac88a"
     },
     "arm64": {
-      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-arm64-setup.exe#/dl.7z",
-      "hash": "d53c5a0fbd835bdf1bb1c45efc74f573fae6d97fc0643d5231403aced50983b9"
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-arm64-setup.exe#/dl.7z",
+      "hash": "ae37ef66ca2848a1cbc8cebacb39d7e21a2e958f9a6853e68083a18290c2acf8"
     }
   },
   "checkver": "github",

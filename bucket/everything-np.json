@@ -1,20 +1,20 @@
 {
-  "version": "1.5.0.1424b",
+  "version": "1.5.0.1427b",
   "description": "Locate files and folders by name instantly.",
   "homepage": "https://www.voidtools.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://www.voidtools.com/Everything-1.5.0.1424b.x64-Setup.exe#/dl.7z",
-      "hash": "ca2b380da56fbbe4a52332ec451a5c88c36d98c795be01f6f43730bb6db86652"
+      "url": "https://www.voidtools.com/Everything-1.5.0.1427b.x64-Setup.exe#/dl.7z",
+      "hash": "6e0ebf4c8da277032f879b47a6d0e3c24abceec6e05121b2b552ab190da783a7"
     },
     "32bit": {
-      "url": "https://www.voidtools.com/Everything-1.5.0.1424b.x86-Setup.exe#/dl.7z",
-      "hash": "4d4e951775fb35db25d23eeea11184a5eed72c76099bf555bddcd76592877cb2"
+      "url": "https://www.voidtools.com/Everything-1.5.0.1427b.x86-Setup.exe#/dl.7z",
+      "hash": "09f84f5d228f34565c6f10ecd63944b76e058421b614e816a5e881cfd3055f6b"
     },
     "arm64": {
-      "url": "https://www.voidtools.com/Everything-1.5.0.1424b.ARM64-Setup.exe#/dl.7z",
-      "hash": "39227257c9fe92cc3ff71fb5dcf0dfb15bc14bbe00d5f4e09cdcbccc136ca933"
+      "url": "https://www.voidtools.com/Everything-1.5.0.1427b.ARM64-Setup.exe#/dl.7z",
+      "hash": "753652f43b62c8223fa2fd5da479ebeaef5c4c3d234e731d982ad5c50bc6ca9c"
     }
   },
   "extract_dir": "$PLUGINSDIR//Everything",

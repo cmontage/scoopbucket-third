@@ -1,5 +1,5 @@
 {
-  "version": "12.42.2",
+  "version": "12.42.3",
   "description": "Postman中文版 - API开发环境（中文包9.12.2，部分新功能界面可能未翻译）",
   "homepage": "https://github.com/hlmd/postman-cn",
   "license": {
@@ -9,11 +9,11 @@
   "architecture": {
     "64bit": {
       "url": [
-        "https://dl.pstmn.io/download/12.42.2/Postman%20v12.42.2%20(x64).exe#/dl.7z",
+        "https://dl.pstmn.io/download/12.42.3/Postman%20v12.42.3%20(x64).exe#/dl.7z",
         "https://github.com/hlmd/Postman-cn/releases/download/9.12.2/app.zip"
       ],
       "hash": [
-        "sha1:f004876127e6a1f43a8db2574f7b670ebfba713e",
+        "sha1:4ab4b24b6baff47f563a7a6d3c0a6ade2654d06a",
         "bb6e561a40b94bbef75ae5835a0b184847c4ead7f74e2fe5f12df810f7440496"
       ]
     }

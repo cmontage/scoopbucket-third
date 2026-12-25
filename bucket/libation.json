@@ -1,12 +1,12 @@
 {
-  "version": "14.3.3",
+  "version": "14.3.4",
   "description": "Audible audiobook manager",
   "homepage": "https://github.com/rmcrackan/Libation/",
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/rmcrackan/Libation/releases/download/v14.3.3/Libation.14.3.3-windows-chardonnay-x64.zip",
-      "hash": "27f1a5dd8444cd585b694d8cd7c1b9a1064d8f0a97d307a21e1a45123c167f97"
+      "url": "https://github.com/rmcrackan/Libation/releases/download/v14.3.4/Libation.14.3.4-windows-chardonnay-x64.zip",
+      "hash": "097d3a603e63bb85eb83a7ac5ec0cd7e9ed6ee5dde04e7483d39558f3c834993"
     }
   },
   "pre_install": [

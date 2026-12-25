@@ -1,16 +1,16 @@
 {
-  "version": "0.11.2",
+  "version": "0.11.4",
   "description": "All your AI agent sessions in one place - browse, search, resume. Rust + GPUI",
   "homepage": "https://github.com/iAmCorey/Wake",
   "license": "MIT",
   "notes": "Wake's own index lives at %LOCALAPPDATA%\\wake by default.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/iAmCorey/Wake/releases/download/v0.11.2/wake-0.11.2-windows-x86_64.zip",
-      "hash": "791d1728832476c74f4523e216df62c1e814ddee174c5a1cce17dc5c2214e38e"
+      "url": "https://github.com/iAmCorey/Wake/releases/download/v0.11.4/wake-0.11.4-windows-x86_64.zip",
+      "hash": "a9915d0b4effbcca0e64e9954f96824d66bdf2710f8d0824a900c33ec9a9e6f1"
     }
   },
-  "extract_dir": "wake-0.11.2-windows-x86_64",
+  "extract_dir": "wake-0.11.4-windows-x86_64",
   "bin": "Wake.exe",
   "shortcuts": [
     [

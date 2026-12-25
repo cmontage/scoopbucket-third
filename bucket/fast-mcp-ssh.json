@@ -1,12 +1,12 @@
 {
-  "version": "0.5.2",
+  "version": "0.6.0",
   "description": "MCP server giving AI agents SSH, SFTP, PTY shells and remote screenshots",
   "homepage": "https://github.com/klNuno/fast-mcp-ssh",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/klNuno/fast-mcp-ssh/releases/download/v0.5.2/fast-mcp-ssh-x86_64-pc-windows-msvc.zip",
-      "hash": "c920551c44a67df70cc6552e7db12422d992e250260d56f2b7a082379cc8b260"
+      "url": "https://github.com/klNuno/fast-mcp-ssh/releases/download/v0.6.0/fast-mcp-ssh-x86_64-pc-windows-msvc.zip",
+      "hash": "2f11e21e62a0ca0984c7f7efc839b8b6cfa83a78241880e1c63a231914e18530"
     }
   },
   "bin": "fast-mcp-ssh.exe",

@@ -1,17 +1,17 @@
 {
-  "version": "0.1.940-beta",
+  "version": "0.1.941-beta",
   "description": "Local UI to run and train LLMs and diffusion models",
   "homepage": "https://unsloth.ai/",
   "license": "AGPL-3.0-only",
   "notes": "First launch sets up the Unsloth environment (Python, uv, PyTorch, models) under $env:USERPROFILE\\.unsloth\\studio and may download several GB.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.940-beta/Unsloth-Desktop-Windows-x64.exe#/dl.7z",
-      "hash": "d7c9009192e66ca7c17283dca76de3e955d017ae6beef4c44410ad45998fe562"
+      "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.941-beta/Unsloth-Desktop-Windows-x64.exe#/dl.7z",
+      "hash": "6b370e9686ab0899d2c4de7f54e586660dc0846b553324ec7532b963fdc8a273"
     },
     "arm64": {
-      "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.940-beta/Unsloth-Desktop-Windows-ARM64.exe#/dl.7z",
-      "hash": "67ce873296449ac0e9c8785e82d7db2e3b7ad72ab82c1f483685430968725150"
+      "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.941-beta/Unsloth-Desktop-Windows-ARM64.exe#/dl.7z",
+      "hash": "585bb568fa1ca49bd8a22aa0b3834860908b623341cf28fd3aaebf19af46bfda"
     }
   },
   "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$TEMP\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",

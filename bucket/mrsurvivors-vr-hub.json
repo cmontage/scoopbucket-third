@@ -1,12 +1,12 @@
 {
-  "version": "0.9.99.5",
+  "version": "0.9.99.6",
   "description": "A tool for installing and managing VR mods",
   "homepage": "https://mrsurvivor-installers.com/",
   "license": "Unknown",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/MrSurviv0r/MRSURVIV0R-S-VR-HUB/releases/download/0.9.99.5/MRSURVIV0RS-VR-HUB-0.9.99.5.zip",
-      "hash": "901f970d21c70ebe54fbf4349850d169098ea9368ccb1e6b53c7519b6ec52710"
+      "url": "https://github.com/MrSurviv0r/MRSURVIV0R-S-VR-HUB/releases/download/0.9.99.6/MRSURVIV0RS-VR-HUB-0.9.99.6.zip",
+      "hash": "376f050e845703e766c3b5a832e5daf894301f52c4d09b436aa05fdde9135622"
     }
   },
   "shortcuts": [

@@ -1,10 +1,10 @@
 {
-  "version": "3.3.7",
+  "version": "3.3.8",
   "description": "Open-source AI workspace for creators powered by Codex",
   "homepage": "https://www.open-creator.ai/",
   "license": "Apache-2.0",
-  "url": "https://github.com/krillinai/OpenCreator/releases/download/v3.3.7/OpenCreator-3.3.7-win-x64.exe#/dl.7z",
-  "hash": "fe7e65c326d7be2aef615497fab949b6b0a8c3cc9e769596df211cb65e724d33",
+  "url": "https://github.com/krillinai/OpenCreator/releases/download/v3.3.8/OpenCreator-3.3.8-win-x64.exe#/dl.7z",
+  "hash": "a2e79c4fbfa655a3167e13eda56f39a2c8dadd2d38538f6d42f06c159902c103",
   "installer": {
     "script": "7z x $original_dir/PLUGINSDIR/app-64.zip -o\"$original_dir\""
   },
