@@ -1,6 +1,6 @@
 {
   "license": "GPL-3.0-only",
-  "version": "b26790a9831ac0590c8af87986ace514967455c7",
+  "version": "7622708c2d26a0fb16dad3e1ea95e1229ccdfcea",
   "description": "RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data",
   "homepage": "https://github.com/RsaCtfTool/RsaCtfTool",
   "checkver": {
@@ -10,9 +10,9 @@
   "suggest": {
     "python": "python"
   },
-  "extract_dir": "RsaCtfTool-b26790a9831ac0590c8af87986ace514967455c7",
-  "url": "https://github.com/RsaCtfTool/RsaCtfTool/archive/b26790a9831ac0590c8af87986ace514967455c7.zip",
-  "hash": "db6fc748b584ec8ab90f4590a4f40773737e2ce20fc7162f4c05d92ddd6eb545",
+  "extract_dir": "RsaCtfTool-7622708c2d26a0fb16dad3e1ea95e1229ccdfcea",
+  "url": "https://github.com/RsaCtfTool/RsaCtfTool/archive/7622708c2d26a0fb16dad3e1ea95e1229ccdfcea.zip",
+  "hash": "893207bad8d7ab0fa51cbe0cb868ec62b4102889a8a7beec87c551c7611323d4",
   "autoupdate": {
     "url": "https://github.com/RsaCtfTool/RsaCtfTool/archive/$version.zip",
     "extract_dir": "RsaCtfTool-$version"

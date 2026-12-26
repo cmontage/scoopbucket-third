@@ -1,0 +1,39 @@
+{
+  "version": "0.45.0",
+  "description": "Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC responsive.",
+  "homepage": "https://rustwtm.com",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/RustWTM/RustWTM/releases/download/v0.45.0/rustwtm-x86_64-pc-windows-msvc.zip",
+      "hash": "14cd099690bf067352da69be9510f31eeb6b487f446cc52805ee46a4f5b28045"
+    },
+    "arm64": {
+      "url": "https://github.com/RustWTM/RustWTM/releases/download/v0.45.0/rustwtm-aarch64-pc-windows-msvc.zip",
+      "hash": "be0c95f57e6b14df47edae28162da803b0a3a6c507ed85256638b71f34f26311"
+    }
+  },
+  "bin": "wtm.exe",
+  "shortcuts": [
+    [
+      "rustwtm.exe",
+      "RustWTM"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/RustWTM/RustWTM"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/RustWTM/RustWTM/releases/download/v$version/rustwtm-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/RustWTM/RustWTM/releases/download/v$version/rustwtm-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}

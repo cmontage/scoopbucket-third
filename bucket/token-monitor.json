@@ -1,12 +1,12 @@
 {
-  "version": "0.113.0",
+  "version": "0.114.0",
   "description": "Real-time token, cost, and AI limits widget with multi-device sync for Claude Code, Codex, OpenCode and more.",
   "homepage": "https://github.com/Javis603/token-monitor",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Javis603/token-monitor/releases/download/v0.113.0/Token-Monitor-Setup-0.113.0.exe#/dl.7z",
-      "hash": "d9bf1a787c2cf474657a468e61f79ded40e9b6d9629d5d1936fddde46d5ba695",
+      "url": "https://github.com/Javis603/token-monitor/releases/download/v0.114.0/Token-Monitor-Setup-0.114.0.exe#/dl.7z",
+      "hash": "e08a9eb7a47ed1f892fa6f20939bff77057e028bec5d78a8010d2bf3ea6800bc",
       "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
     }
   },

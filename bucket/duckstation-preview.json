@@ -1,34 +1,55 @@
 {
-  "version": "20261224-gabd5594",
-  "description": "Sony PlayStation 1 emulator",
-  "homepage": "https://github.com/stenzek/duckstation/",
+  "version": "20261225-g323a0dc",
+  "description": "Fast PlayStation 1 emulator (preview build)",
+  "homepage": "https://www.duckstation.org/",
   "license": {
     "identifier": "CC-BY-NC-ND-4.0",
     "url": "https://github.com/stenzek/duckstation/blob/master/LICENSE"
   },
   "notes": [
     "ATTENTION: Duckstation requires a PSX BIOS to function.",
-    "Place the BIOS file in $persist_dir\\bios"
+    "Place the BIOS file in $persist_dir\\bios",
+    "Learn more at: https://web.archive.org/web/20210620033009/https://www.duckstation.org/wiki/BIOS"
   ],
   "suggest": {
     "Microsoft Visual C++ Runtime 2022": "extras/vcredist2022"
   },
-  "shortcuts": [
-    [
-      "duckstation-qt-x64-ReleaseLTCG.exe",
-      "Sony PlayStation [ps1][duckstation] (preview)"
-    ]
-  ],
   "architecture": {
     "64bit": {
       "url": "https://github.com/stenzek/duckstation/releases/download/preview/duckstation-windows-x64-release.zip",
-      "hash": "9591c58caa9d1e70733e204ab12b7663b78d462a8245599d92e97e1ce3a065b3",
-      "post_install": "New-item \"$dir\\portable.txt\" -ItemType File | Out-Null"
+      "hash": "347af04c9972a33f54f3279251d535396aa25d53c5e14d1490399bf638dd8546",
+      "post_install": [
+        "New-item \"$dir\\portable.txt\" -ItemType File | Out-Null",
+        "echo \"update bin/shortcuts\"",
+        "$shell = New-Object -COM WScript.Shell",
+        "$shortcut = $shell.CreateShortCut(\"$env:APPDATA\\Microsoft\\Windows\\Start Menu\\Programs\\Scoop Apps\\DuckStation (preview).lnk\")",
+        "$shortcut.TargetPath = \"$original_dir\\duckstation-qt-x64-ReleaseLTCG.exe\"",
+        "$shortcut.Save()"
+      ],
+      "bin": [
+        [
+          "duckstation-qt-x64-ReleaseLTCG.exe",
+          "duckstation"
+        ]
+      ]
     },
     "arm64": {
       "url": "https://github.com/stenzek/duckstation/releases/download/preview/duckstation-windows-arm64-release.zip",
-      "hash": "25bd5dd5d50b00e342dd456a8bd889556d3369223d00a6619eedb4d343908755",
-      "post_install": "New-item \"$dir\\portable.txt\" -ItemType File | Out-Null"
+      "hash": "da102cef9038819bfc85d86864b0dc5bdf71fc39071ea66311dfeb33d136f3a6",
+      "post_install": [
+        "New-item \"$dir\\portable.txt\" -ItemType File | Out-Null",
+        "echo \"update bin/shortcuts\"",
+        "$shell = New-Object -COM WScript.Shell",
+        "$shortcut = $shell.CreateShortCut(\"$env:APPDATA\\Microsoft\\Windows\\Start Menu\\Programs\\Scoop Apps\\DuckStation (preview).lnk\")",
+        "$shortcut.TargetPath = \"$original_dir\\duckstation-qt-ARM64-ReleaseLTCG.exe\"",
+        "$shortcut.Save()"
+      ],
+      "bin": [
+        [
+          "duckstation-qt-ARM64-ReleaseLTCG.exe",
+          "duckstation"
+        ]
+      ]
     }
   },
   "pre_install": [
@@ -57,6 +78,11 @@
     "shaders",
     "textures",
     "settings.ini"
+  ],
+  "pre_uninstall": "Copy-Item \"$dir\\settings.ini\" \"$persist_dir\" -ErrorAction SilentlyContinue -Force",
+  "post_uninstall": [
+    "echo \"update bin/shortcuts\"",
+    "Remove-Item \"$env:APPDATA\\Microsoft\\Windows\\Start Menu\\Programs\\Scoop Apps\\DuckStation (preview).lnk\""
   ],
   "checkver": {
     "url": "https://github.com/stenzek/duckstation/releases/tag/preview",

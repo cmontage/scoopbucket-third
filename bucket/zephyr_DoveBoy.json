@@ -1,5 +1,5 @@
 {
-  "version": "2.6.4",
+  "version": "2.6.5",
   "description": "Zephyr: A modern, lightweight, and secure Mihomo / Clash Meta GUI client built with Tauri and Rust.",
   "homepage": "https://juwan-hwang.github.io/Zephyr/",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.4/Zephyr_2.6.4_windows-x86_64-setup-full.exe#/dl.7z",
-      "hash": "f09d28ac352e8f6fc8f4454895c52f06beb819f8fe9ccf712e3f078b0e55fffc"
+      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.5/Zephyr_2.6.5_windows-x86_64-setup-full.exe#/dl.7z",
+      "hash": "305a9a6415f4f523e738b8839e84f74612d09dffac4e53c4ce9a1c58e28e8430"
     },
     "arm64": {
-      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.4/Zephyr_2.6.4_windows-aarch64-setup-full.exe#/dl.7z",
-      "hash": "d4572e366082b60aea4fd8a24fd31c7746f426bbb155f5bc70f75964b7c3b560"
+      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.5/Zephyr_2.6.5_windows-aarch64-setup-full.exe#/dl.7z",
+      "hash": "f6347adfa150775421da493f974f8bdbb81a70a5d10f707e5b9746cdf867a10e"
     }
   },
   "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse",

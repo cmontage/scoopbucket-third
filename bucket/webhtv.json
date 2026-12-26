@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-beta-202612181130",
+  "version": "0.1.0-beta-202612241502",
   "description": "WebHTV PC 是一个桌面播放器，支持 WebHTV / TVBox / 猫源配置协议和 Spider 运行时。",
   "homepage": "https://github.com/Silent1566/webhtv-pc",
   "license": {
@@ -7,8 +7,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Silent1566/webhtv-pc/releases/download/v0.1.0-beta-202612181130/webhtv-pc-0.1.0-beta-windows-x64.zip",
-      "hash": "2a8a9f50fb3751da1701b4ecd029e9fefca22220873bee49bf6eedfdb9ccfbc0",
+      "url": "https://github.com/Silent1566/webhtv-pc/releases/download/v0.1.0-beta-202612241502/webhtv-pc-0.1.0-beta-windows-x64.zip",
+      "hash": "7a347f0b97cdd34a3e20c13306ebe9d40723de3eee9b95a085592c82651ad76d",
       "extract_dir": "WebHTV-PC-0.1.0-beta-windows-x64"
     }
   },

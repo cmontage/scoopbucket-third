@@ -1,16 +1,16 @@
 {
-  "version": "2.9",
+  "version": "3.0",
   "homepage": "https://github.com/nkanaev/yarr",
   "description": "yet another rss reader",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nkanaev/yarr/releases/download/v2.9/yarr_windows_amd64.zip",
-      "hash": "7320fdfe53f31cbc15efd35f97214bdc994c924d8d63cd5eb1b1cc53dbf5a1ab"
+      "url": "https://github.com/nkanaev/yarr/releases/download/v3.0/yarr_windows_amd64.zip",
+      "hash": "6ca03479cc23b2900199170883ba1249149303943d5c536b0dd35fd67906b1e8"
     },
     "arm64": {
-      "url": "https://github.com/nkanaev/yarr/releases/download/v2.9/yarr_windows_arm64.zip",
-      "hash": "e0eb01a4e2831d2714bfa03e6d2310b33f59ea7b09e963e04f0e39a06ce638b1"
+      "url": "https://github.com/nkanaev/yarr/releases/download/v3.0/yarr_windows_arm64.zip",
+      "hash": "66d115fa9cc67e590d07dcff7c843c11314d2d59e08ce4b8acb608290c6dcd0c"
     }
   },
   "bin": "yarr.exe",

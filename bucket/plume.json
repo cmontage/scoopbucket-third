@@ -1,0 +1,42 @@
+{
+  "version": "0.1.20",
+  "description": "轻盈如羽，信达瞬息 — 基于 MyGo 纯 Go 零 CGO 打造的现代原生桌面邮件客户端",
+  "homepage": "https://kevinxc5.github.io/plume-site",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/KevinXC5/plume/releases/download/v0.1.20/plume-0.1.20-windows-amd64.tar.gz",
+      "hash": "db2cb4c089f541434ffcddee98bd256bfe332adebebe7a061cbb877d15cfbb6a"
+    }
+  },
+  "bin": "Plume.exe",
+  "persist": [
+    "data"
+  ],
+  "shortcuts": [
+    [
+      "Plume.exe",
+      "Plume"
+    ]
+  ],
+  "pre_install": [
+    "if (!(Test-Path \"$dir\\data\")) { New-Item -ItemType Directory -Path \"$dir\\data\" | Out-Null }"
+  ],
+  "env_set": {
+    "PLUME_DATA_DIR": "$persist_dir\\data"
+  },
+  "checkver": {
+    "github": "https://github.com/KevinXC5/plume"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/KevinXC5/plume/releases/download/v$version/plume-$version-windows-amd64.tar.gz"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/checksums.txt",
+      "regex": "([a-f0-9]{64})\\s+\\*?$basename"
+    }
+  }
+}

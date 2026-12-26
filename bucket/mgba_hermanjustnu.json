@@ -1,0 +1,67 @@
+{
+  "version": "0.11.0",
+  "description": "Nintendo Game Boy Advance emulator",
+  "homepage": "https://mgba.io/",
+  "license": {
+    "url": "https://github.com/mgba-emu/mgba/blob/master/LICENSE",
+    "identifier": "MPL-2.0"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/mgba-emu/mgba/releases/download/0.11.0/mGBA-0.11.0-win64.7z",
+      "hash": "a8843824ae7bb27ad91f34319e4b7eda1968d3ced6b5ab00d744c20644db033a",
+      "extract_dir": "mGBA-0.11.0-win64"
+    },
+    "32bit": {
+      "url": "https://github.com/mgba-emu/mgba/releases/download/0.11.0/mGBA-0.11.0-win32.7z",
+      "hash": "20f99105a4d64680cd58323f22bdfeb4bb96d7f7ae1178eda5e79a5e88fe5f6a",
+      "extract_dir": "mGBA-0.11.0-win32"
+    }
+  },
+  "pre_install": [
+    "if (!(Test-Path \"$persist_dir\\qt.ini\")) {",
+    "   New-Item \"$dir\\qt.ini\" -Type File | Out-Null",
+    "}",
+    "if (!(Test-Path \"$persist_dir\\config.ini\")) {",
+    "   New-Item \"$dir\\config.ini\" -Type File | Out-Null",
+    "}"
+  ],
+  "bin": [
+    [
+      "mGBA.exe",
+      "mgba-sdl.exe"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "mGBA.exe",
+      "mGBA"
+    ]
+  ],
+  "persist": [
+    "cheats",
+    "patch",
+    "savegame",
+    "savestate",
+    "screenshot",
+    "shaders",
+    "qt.ini",
+    "config.ini",
+    "portable.ini"
+  ],
+  "checkver": {
+    "github": "https://github.com/mgba-emu/mgba"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/mgba-emu/mgba/releases/download/$version/mGBA-$version-win64.7z",
+        "extract_dir": "mGBA-$version-win64"
+      },
+      "32bit": {
+        "url": "https://github.com/mgba-emu/mgba/releases/download/$version/mGBA-$version-win32.7z",
+        "extract_dir": "mGBA-$version-win32"
+      }
+    }
+  }
+}

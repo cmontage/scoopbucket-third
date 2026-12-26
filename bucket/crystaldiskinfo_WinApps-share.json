@@ -1,12 +1,12 @@
 {
-  "version": "9.9.5",
+  "version": "9.9.6",
   "description": "HDD and SSD health, temperature and SMART monitoring",
   "homepage": "https://crystalmark.info/en/software/crystaldiskinfo/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.zip",
-      "hash": "1a4cb60b54f721acd878046fd248e911718662450ec843c717d2608a7b5ce4d7",
+      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.6/CrystalDiskInfo9_9_6.zip",
+      "hash": "sha1:5fb7185e760c6797a38e95fc5b0b68f1d34d22f0",
       "bin": [
         [
           "DiskInfo64.exe",
@@ -21,8 +21,8 @@
       ]
     },
     "32bit": {
-      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.zip",
-      "hash": "1a4cb60b54f721acd878046fd248e911718662450ec843c717d2608a7b5ce4d7",
+      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.6/CrystalDiskInfo9_9_6.zip",
+      "hash": "sha1:5fb7185e760c6797a38e95fc5b0b68f1d34d22f0",
       "bin": [
         [
           "DiskInfo32.exe",
@@ -37,8 +37,8 @@
       ]
     },
     "arm64": {
-      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.zip",
-      "hash": "1a4cb60b54f721acd878046fd248e911718662450ec843c717d2608a7b5ce4d7",
+      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.6/CrystalDiskInfo9_9_6.zip",
+      "hash": "sha1:5fb7185e760c6797a38e95fc5b0b68f1d34d22f0",
       "bin": [
         [
           "DiskInfoA64.exe",

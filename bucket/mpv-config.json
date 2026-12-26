@@ -1,5 +1,5 @@
 {
-  "version": "2026.08.12",
+  "version": "2026.12.24",
   "description": "The configuration for MPV player",
   "homepage": "https://github.com/dyphire/mpv-config",
   "license": "LGPL-2.1-or-later,GPL-2.0-or-later",
@@ -9,9 +9,9 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dyphire/mpv-config/releases/download/mpv_config-2026.08.12/mpv_config-2026.08.12.7z",
-      "hash": "303111aae3438e37f3c21f32b32bd28c542b09b91a8d4484842574862d6923ea",
-      "extract_dir": "mpv_config-2026.08.12"
+      "url": "https://github.com/dyphire/mpv-config/releases/download/mpv_config-2026.12.24/mpv_config-2026.12.24.7z",
+      "hash": "2c6ff4531cc0d7ad2a294a0ff72298aebfcfc14e2cfd8570c137172acf0ffcbf",
+      "extract_dir": "mpv_config-2026.12.24"
     }
   },
   "env_add_path": ".",

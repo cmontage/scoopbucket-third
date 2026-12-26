@@ -2,9 +2,9 @@
   "homepage": "https://www.foxmail.com/",
   "license": "Proprietary",
   "description": "Foxmail like you've never seen it before.",
-  "version": "7.2.25.621",
+  "version": "7.2.25.625",
   "url": "https://www.foxmail.com/win/download#/dl.7z",
-  "hash": "5f8e1b7d326877f69331148600d9faa7b112e13eeeef792c7fb5d94ab9f6e64d",
+  "hash": "da89cd42f81e8f6548ad459bd6516735949f490524e7621e406757846187aa16",
   "pre_install": [
     "$file = 'FMStorage.list'",
     "if (!(Test-Path \"$persist_dir\\$file\")) {",

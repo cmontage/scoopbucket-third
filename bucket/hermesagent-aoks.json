@@ -1,17 +1,17 @@
 {
   "##": "Unpacked install of the official signed Hermes Agent desktop bundle (MSIX), mirroring Scoop's other MSIX manifests: the package is extracted into the app directory instead of being registered with Windows.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "The self-improving AI agent from Nous Research, with the native desktop app and CLI.",
   "homepage": "https://hermesagent.com/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-1.1.0-win-x64.msix#/dl.zip",
-      "hash": "f84d995a0faab20e5049925ff5d285e9aab5c588270272ec1774a270a54d1c3b"
+      "url": "https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-1.1.1-win-x64.msix#/dl.zip",
+      "hash": "7b1f3852a5e3b28b3558a78781316fa3816ecee9a735c61ca610d19092383b3c"
     },
     "arm64": {
-      "url": "https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-1.1.0-win-arm64.msix#/dl.zip",
-      "hash": "a46b36d33293450fc0857a041f77756b7bb228baca158b8c041e069348bbb8aa"
+      "url": "https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-1.1.1-win-arm64.msix#/dl.zip",
+      "hash": "a30f742b5de6b96904aee3c80c7da42f086bbba8abc7e4d18c4d8c27af607be3"
     }
   },
   "extract_dir": "app",

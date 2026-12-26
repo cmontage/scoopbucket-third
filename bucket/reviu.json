@@ -1,17 +1,17 @@
 {
-  "version": "1.7.3",
+  "version": "1.8.0",
   "description": "Keyboard-first desktop Git client in Rust + GPUI. Review your AI agent's code before you push",
   "homepage": "https://reviu.dev",
   "license": "FSL-1.1-ALv2",
   "innosetup": true,
   "architecture": {
     "64bit": {
-      "url": "https://github.com/reviu-dev/reviu/releases/download/v1.7.3/Reviu-1.7.3-windows-x86_64.exe",
-      "hash": "666df4c469d32ace46bb88f92c5ce0e57ccf310c6dc04bdce334a8916a91f766"
+      "url": "https://github.com/reviu-dev/reviu/releases/download/v1.8.0/Reviu-1.8.0-windows-x86_64.exe",
+      "hash": "1c713cbd6dc541b10002694b734f4b2776fafc224656a59bbfe4f343fc0a3e76"
     },
     "arm64": {
-      "url": "https://github.com/reviu-dev/reviu/releases/download/v1.7.3/Reviu-1.7.3-windows-aarch64.exe",
-      "hash": "96a77f9a63ad676bf0289b7e6297f46822f33ce8716ad8226b178e17c1fe9ea2"
+      "url": "https://github.com/reviu-dev/reviu/releases/download/v1.8.0/Reviu-1.8.0-windows-aarch64.exe",
+      "hash": "1932cdddeb01bbceb6e9937f4823c9d73ae7d17b2a48fd89a953b2df284ef957"
     }
   },
   "bin": "reviu.exe",

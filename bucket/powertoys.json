@@ -1,5 +1,5 @@
 {
-  "version": "0.103.3551.0",
+  "version": "0.104.3571.0",
   "description": "A set of utilities for power users to tune and streamline their Windows experience for greater productivity.",
   "homepage": "https://github.com/microsoft/PowerToys",
   "license": "MIT",
@@ -12,12 +12,12 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe",
-      "hash": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60"
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.104.3571/PowerToysUserSetup-0.104.3571.0-x64.exe",
+      "hash": "ff340a284ad2bec952d4a222c991f8333474f75633e6c6cf2da9a05649bd74e7"
     },
     "arm64": {
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe",
-      "hash": "976045de8646a46bb04c61320288c0a6b5097618fe8254f06d480321c822ce6a"
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.104.3571/PowerToysUserSetup-0.104.3571.0-arm64.exe",
+      "hash": "22b0fc663560f8cd08b0d7ffe127417e6a16649e59283ebbb033d685d5ee62ae"
     }
   },
   "installer": {
@@ -59,12 +59,6 @@
     "    Invoke-Expression -Command \"& `\"$dir\\install-context.ps1`\"\"",
     "}"
   ],
-  "shortcuts": [
-    [
-      "PowerToys.exe",
-      "PowerToys"
-    ]
-  ],
   "uninstaller": {
     "script": [
       "$regpath = 'HKCU:\\Software\\Classes\\powertoys'",
@@ -79,19 +73,29 @@
       "}"
     ]
   },
+  "shortcuts": [
+    [
+      "PowerToys.exe",
+      "PowerToys"
+    ]
+  ],
   "checkver": {
-    "github": "https://api.github.com/repos/microsoft/PowerToys/releases/latest",
-    "jsonpath": "$.assets[?(@.name =~ /PowerToysUserSetup/i)].browser_download_url",
-    "regex": "(?i)/PowerToysUserSetup-(\\d+(?:\\.\\d+)+)-"
+    "github": "https://api.github.com/repos/microsoft/PowerToys/releases",
+    "jsonpath": "$[0].assets[*].browser_download_url",
+    "regex": "/releases/download/(?<tag>[^/]+)/PowerToysUserSetup-([\\d.]+)-x64\\.exe"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/microsoft/PowerToys/releases/download/v$matchHead/PowerToysUserSetup-$version-x64.exe"
+        "url": "https://github.com/microsoft/PowerToys/releases/download/$matchTag/PowerToysUserSetup-$version-x64.exe"
       },
       "arm64": {
-        "url": "https://github.com/microsoft/PowerToys/releases/download/v$matchHead/PowerToysUserSetup-$version-arm64.exe"
+        "url": "https://github.com/microsoft/PowerToys/releases/download/$matchTag/PowerToysUserSetup-$version-arm64.exe"
       }
+    },
+    "hash": {
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/$matchTag",
+      "regex": "(?sm)$basename.*?>$sha256<"
     }
   }
 }

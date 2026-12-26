@@ -1,0 +1,41 @@
+{
+  "version": "0.0.3.6",
+  "description": "Local-first multi-platform content aggregation, reading and note-taking tool",
+  "homepage": "https://github.com/mu-zi-lee/Tangentry",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/mu-zi-lee/Tangentry/releases/download/v0.0.3.6/Tangentry-0.0.3.6-windows-amd64.zip",
+      "hash": "bed49df3fbb065af72d9465cf74b2068d09fa7fc898c09f9f18c9a06d9c7a474"
+    },
+    "arm64": {
+      "url": "https://github.com/mu-zi-lee/Tangentry/releases/download/v0.0.3.6/Tangentry-0.0.3.6-windows-arm64.zip",
+      "hash": "a7270a77f1a7f59697524b62fd16a556caf07f86996c66cc2f204147b42577c9"
+    }
+  },
+  "bin": "Tangentry.exe",
+  "shortcuts": [
+    [
+      "Tangentry.exe",
+      "Tangentry"
+    ]
+  ],
+  "notes": [
+    "User data (library database, settings, credentials, notes) is stored in %APPDATA%\\Tangentry. Back up that folder to migrate or preserve your data.",
+    "Environment variables TANGENTRY_DATA, TANGENTRY_DOWNLOAD_DIR and TANGENTRY_TOOLS_DIR only apply to the Docker/headless server mode and are not needed for this desktop build.",
+    "Optionally, yt-dlp, Deno and Whisper models are downloaded and verified on first use; the bundled runtime/ folder ships FFmpeg and whisper helpers."
+  ],
+  "checkver": {
+    "github": "https://github.com/mu-zi-lee/Tangentry"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/mu-zi-lee/Tangentry/releases/download/v$version/Tangentry-$version-windows-amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/mu-zi-lee/Tangentry/releases/download/v$version/Tangentry-$version-windows-arm64.zip"
+      }
+    }
+  }
+}

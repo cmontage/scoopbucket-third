@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2155",
+  "version": "1.0.2209",
   "description": "ServerBox - server status & toolbox",
   "homepage": "https://serverbox.lpkt.cn/",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_windows_amd64.zip",
-      "hash": "242d7cf6e0465bc181dfd0c0db2fddb4c955bb5455a61eedd00cbbe7e291585e"
+      "url": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_windows_amd64.zip",
+      "hash": "518ed67e6869032da2fdcb06ba8ab66c890f65a39194a24d22435e5a63d79111"
     }
   },
   "installer": {

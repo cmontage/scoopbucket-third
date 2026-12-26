@@ -1,20 +1,20 @@
 {
-  "version": "33.0.6",
+  "version": "33.0.9",
   "description": "Professional diagramming",
   "homepage": "https://www.diagrams.net",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-33.0.6-windows-installer.exe#/dl.7z",
-      "hash": "5bdcaec03759929c3bc2cf89bebe62e189db1b05669dc347f4464647d503fd41",
+      "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows-installer.exe#/dl.7z",
+      "hash": "21167711b7d495db00a0f2864e0ef2aa9907672127dbd581ee16aec3dc2414ae",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse"
       ]
     },
     "arm64": {
-      "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-arm64-33.0.6-windows-arm64-installer.exe#/dl.7z",
-      "hash": "a71264a2770456a0297ffb2a0a8a8cbf773d81d51648ddd7daff22c8c27d3c65",
+      "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-arm64-33.0.9-windows-arm64-installer.exe#/dl.7z",
+      "hash": "7e971fd6bf7894980144f30ee8007b83d7ee681145763babdaa640ecc7d6726b",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse"

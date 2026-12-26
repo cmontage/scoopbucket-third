@@ -1,12 +1,12 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.1",
   "description": "A fast local diff viewer.",
   "homepage": "https://github.com/nkzw-tech/codiff",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nkzw-tech/codiff/releases/download/v2.3.0/Codiff-win32-x64-2.3.0.zip",
-      "hash": "6fce74c1336243e93aae49378e2bdcdf48ae1e7f1605f3ddbe57cb4ce6693acd"
+      "url": "https://github.com/nkzw-tech/codiff/releases/download/v2.4.1/Codiff-win32-x64-2.4.1.zip",
+      "hash": "ddcadf7d65ce30b131e06fa077ee9aab88af722c8b2b5ba55f07b11a9462e869"
     }
   },
   "bin": "codiff.exe",

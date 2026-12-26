@@ -21,7 +21,7 @@
   "homepage": "https://meeting.tencent.com",
   "installer": {
     "script": [
-      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name ox) scripts/DoradoUtils.psm1)",
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Name $bucket -Root) scripts/DoradoUtils.psm1)",
       "Mount-ExternalRuntimeData -Source \"$persist_dir\" -Target \"$env:APPDATA\\Tencent\\WeMeet\"",
       "Remove-Module -Name DoradoUtils",
       "Rename-Item -Path \"$dir\\`$_*\" -NewName \"$version\" -Force",
@@ -43,7 +43,7 @@
   ],
   "uninstaller": {
     "script": [
-      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name ox) scripts/DoradoUtils.psm1)",
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Name $bucket -Root) scripts/DoradoUtils.psm1)",
       "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\Tencent\\WeMeet\"",
       "Remove-Module -Name DoradoUtils"
     ]

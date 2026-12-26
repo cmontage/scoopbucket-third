@@ -1,0 +1,28 @@
+{
+  "version": "2.2.2",
+  "description": "An open-source, cross-platform Bilibili client featuring video playback, live streaming, and danmaku support.",
+  "homepage": "https://github.com/Starfallan/PiliNara",
+  "license": "GPL-3.0-only",
+  "url": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_windows_2.2.2%2B6344_x64_NewLibmpv_portable.zip",
+  "hash": "572b87d9b0542942d3cdeba9aa74b0229a2614846946a33b804430c655070e44",
+  "extract_dir": "PiliNara-Win",
+  "shortcuts": [
+    [
+      "pilinara.exe",
+      "PiliNara"
+    ]
+  ],
+  "checkver": {
+    "script": [
+      "$releases = Invoke-RestMethod -Headers @{ 'User-Agent' = 'Scoop' } -Uri 'https://api.github.com/repos/Starfallan/PiliNara/releases'",
+      "$release = ($releases | Where-Object { -not $_.prerelease })[0]",
+      "$asset = ($release.assets | Where-Object { $_.name -like '*windows*portable.zip' })[0]",
+      "Write-Output \"$($release.tag_name) $($asset.browser_download_url) $($asset.digest.Replace('sha256:', ''))\""
+    ],
+    "regex": "(?<version>[^\\s]+)\\s(?<url>[^\\s]+)\\s(?<hash>[^\\s]+)"
+  },
+  "autoupdate": {
+    "url": "$matchUrl",
+    "hash": "$matchHash"
+  }
+}

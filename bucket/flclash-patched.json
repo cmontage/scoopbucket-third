@@ -1,6 +1,6 @@
 {
   "##": "Extract to subfolder to avoid overwriting existing manifest.json.",
-  "version": "0.9.15",
+  "version": "0.9.16",
   "description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free (Patched version).",
   "homepage": "https://github.com/chenx-dust/FlClash-Patched",
   "license": "GPL-3.0-only",
@@ -12,12 +12,12 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.15/FlClash-0.9.15-windows-x64.zip",
-      "hash": "605ddc07894e9d99d26c53d4e53fc3c084ae764020a1d740d7fb5b32f577928e"
+      "url": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.16/FlClash-0.9.16-windows-x64.zip",
+      "hash": "f522585f90da52537c1c0af4b28ae5b24c9417cff185cfdd0247760bf0241455"
     },
     "arm64": {
-      "url": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.15/FlClash-0.9.15-windows-arm64.zip",
-      "hash": "9d4ff9a52e396c970ac2763a6e7cdebad763fea3b23b49c38d1da2ee7d210071"
+      "url": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.16/FlClash-0.9.16-windows-arm64.zip",
+      "hash": "1cad1d952e624047536930edcb201588bb390d02d8452b53f10696b0b1785cbe"
     }
   },
   "extract_to": "app",

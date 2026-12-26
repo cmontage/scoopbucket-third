@@ -1,12 +1,12 @@
 {
-  "version": "3.5.1",
+  "version": "3.5.2",
   "description": "LoL Champion Builds and Player Stats",
   "homepage": "https://op.gg",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://desktop-patch.op.gg/update/general/OP.GG%20Setup%203.5.1.exe#/dl.7z",
-      "hash": "fd9f51f95fc8078e66b68f53e33c76228d76283f9ce5aedaed46c104b58fe819"
+      "url": "https://desktop-patch.op.gg/update/general/OP.GG%20Setup%203.5.2.exe#/dl.7z",
+      "hash": "599b883762b163db4a81219718027e3c97ad2b17570a0c4f671c24aa12004b67"
     }
   },
   "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",

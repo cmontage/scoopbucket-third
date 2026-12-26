@@ -1,0 +1,71 @@
+{
+  "version": "6.0.3",
+  "description": "AI-powered local vocal and instrumental separation (NVIDIA RTX 50 series).",
+  "homepage": "https://ultimatevocalremover.com/",
+  "license": "MIT",
+  "notes": [
+    "Choose this build for NVIDIA GeForce RTX 50 series.",
+    "Extracted from the official unsigned installer; the setup wizard is not executed.",
+    "Models are persisted by Scoop; any newly bundled model files are copied only when absent. Settings are shared in %APPDATA%\\UVR across builds.",
+    "Use Scoop to update UVR; the in-app updater may launch the standalone installer."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": [
+        "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_RTX50_setup.exe",
+        "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_RTX50_setup-1.bin"
+      ],
+      "hash": [
+        "6411cfaa95af0fe75daecbff9bb527a51a78620568f271adecf9ecd2abdc1ae1",
+        "3149a5c44e5811da4b08e45d7834d9fe244068290bec1faf75627a9fae63ef25"
+      ]
+    }
+  },
+  "innosetup": true,
+  "pre_install": [
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'UVR.exe') -PathType Leaf) -or !(Test-Path -LiteralPath (Join-Path $dir 'UVR_CLI.exe') -PathType Leaf)) { throw 'Unexpected UVR executable layout' }",
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'models') -PathType Container)) { throw 'Unexpected UVR models layout' }",
+    "$source = Join-Path $dir 'models'",
+    "$target = Join-Path $persist_dir 'models'",
+    "if (Test-Path -LiteralPath $target -PathType Container) {",
+    "    Get-ChildItem -LiteralPath $source -File -Recurse -Force | ForEach-Object {",
+    "        $relative = $_.FullName.Substring($source.Length + 1)",
+    "        $destination = Join-Path $target $relative",
+    "        if (!(Test-Path -LiteralPath $destination)) {",
+    "            New-Item -ItemType Directory -Path (Split-Path -Parent $destination) -Force | Out-Null",
+    "            Copy-Item -LiteralPath $_.FullName -Destination $destination",
+    "        }",
+    "    }",
+    "}"
+  ],
+  "bin": [
+    [
+      "UVR_CLI.exe",
+      "uvr-rtx50-cli"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "UVR.exe",
+      "Ultimate Vocal Remover 6 (RTX 50)"
+    ]
+  ],
+  "persist": "models",
+  "checkver": {
+    "github": "https://github.com/Anjok07/ultimatevocalremovergui"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": [
+          "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v$version/UVR_v$version_RTX50_setup.exe",
+          "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v$version/UVR_v$version_RTX50_setup-1.bin"
+        ]
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  },
+  "post_install": "Remove-Item -LiteralPath (Join-Path $dir \"UVR_v${version}_RTX50_setup-1.bin\") -Force -ErrorAction SilentlyContinue"
+}

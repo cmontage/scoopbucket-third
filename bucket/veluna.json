@@ -1,12 +1,12 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Veluna music player and client",
   "homepage": "https://github.com/rry0ku/veluna",
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/rry0ku/veluna/releases/download/v0.1.8/veluna_0.1.8_x64-setup.exe#/dl.7z",
-      "hash": "75bfccbcd3db3e533016bbc8e9f96030487e0dc6684f2db8ef0a363599b2fab2"
+      "url": "https://github.com/rry0ku/veluna/releases/download/v0.1.9/veluna_0.1.9_x64-setup.exe#/dl.7z",
+      "hash": "58678d082e1bcddf482beebfffc38f511736a4813fa858c5700f6f8280f8bebb"
     }
   },
   "bin": "veluna.exe",

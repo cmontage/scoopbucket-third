@@ -1,12 +1,12 @@
 {
-  "version": "9.0.3",
+  "version": "9.0.4",
   "description": "Sequential and random read/write benchmarks for drives",
   "homepage": "https://crystalmark.info/en/software/crystaldiskmark/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3.zip",
-      "hash": "e0c1e76a8ca5df524ffb83b4553cc8f27e539feb3c2a692cc41189783c494b78",
+      "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.zip",
+      "hash": "sha1:b73b37caa780b660dc19ed7e9e39c0bc2c29a2bc",
       "bin": [
         [
           "DiskMark64.exe",
@@ -21,8 +21,8 @@
       ]
     },
     "32bit": {
-      "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3.zip",
-      "hash": "e0c1e76a8ca5df524ffb83b4553cc8f27e539feb3c2a692cc41189783c494b78",
+      "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.zip",
+      "hash": "sha1:b73b37caa780b660dc19ed7e9e39c0bc2c29a2bc",
       "bin": [
         [
           "DiskMark32.exe",
@@ -37,8 +37,8 @@
       ]
     },
     "arm64": {
-      "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3.zip",
-      "hash": "e0c1e76a8ca5df524ffb83b4553cc8f27e539feb3c2a692cc41189783c494b78",
+      "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.zip",
+      "hash": "sha1:b73b37caa780b660dc19ed7e9e39c0bc2c29a2bc",
       "bin": [
         [
           "DiskMarkA64.exe",

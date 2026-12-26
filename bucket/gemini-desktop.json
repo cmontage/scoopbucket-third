@@ -12,7 +12,11 @@
       "hash": "abab907a32266c5f38076a5b552638310a63d1905ee2c90ea4a8be0ae18cc926"
     }
   },
-  "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall Gemini.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+  "post_install": [
+    "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall Gemini.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "$lnk = Join-Path (shortcut_folder $global) 'Gemini.lnk'",
+    "if (Test-Path -LiteralPath $lnk) { $ws = New-Object -ComObject WScript.Shell; $s = $ws.CreateShortcut($lnk); $s.TargetPath = \"$original_dir\\Gemini.exe\"; $s.WorkingDirectory = $original_dir; $s.Save() }"
+  ],
   "shortcuts": [
     [
       "Gemini.exe",

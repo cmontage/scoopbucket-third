@@ -1,0 +1,59 @@
+{
+  "version": "9.9.38.261216",
+  "description": "An instant messaging software service developed by Tencent",
+  "homepage": "https://im.qq.com/index/#/windows",
+  "license": {
+    "identifier": "Freeware",
+    "url": "https://rule.tencent.com/rule/46a15f24-e42c-4cb6-a308-2347139b1201"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://qq-web.cdn-go.cn/im.qq.com_new/latest/rainbow/pcConfig.json#/download.json"
+    },
+    "32bit": {
+      "url": "https://qq-web.cdn-go.cn/im.qq.com_new/latest/rainbow/pcConfig.json#/download.json"
+    },
+    "arm64": {
+      "url": "https://qq-web.cdn-go.cn/im.qq.com_new/latest/rainbow/pcConfig.json#/download.json"
+    }
+  },
+  "shortcuts": [
+    [
+      "QQ.exe",
+      "QQ"
+    ]
+  ],
+  "checkver": {
+    "url": "https://qq-web.cdn-go.cn/im.qq.com_new/latest/rainbow/pcConfig.json",
+    "script": [
+      "$bucketDir = Split-Path (Split-Path $file -Parent) -Parent",
+      "$result = & (Join-Path $bucketDir 'scripts\\qq-nt\\checkver.ps1')",
+      "$script:ver = $result.Version",
+      "$script:matchesHashtable = $result.Matches",
+      "$script:regexp = $null",
+      "$script:ver"
+    ]
+  },
+  "autoupdate": {
+    "notes": [
+      "$matchUrl64",
+      "$matchUrl32",
+      "$matchUrlarm64",
+      "64-bit SHA-256: $matchHash64",
+      "32-bit SHA-256: $matchHash32",
+      "ARM64 SHA-256: $matchHasharm64"
+    ]
+  },
+  "notes": [
+    "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/4bf75e37/QQ_9.9.38_261216_x64_01.exe",
+    "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/4bf75e37/QQ_9.9.38_261216_x86_01.exe",
+    "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/4bf75e37/QQ_9.9.38_261216_arm64_01.exe",
+    "64-bit SHA-256: bc4d2872c1deddb0473869f789d6a214bfb44ca5c8a9f51864370e5196cebbc6",
+    "32-bit SHA-256: 2c0d541661179582dbf0f595cab9fae099e4bbfac792060c1caacda367dd2b54",
+    "ARM64 SHA-256: 6a698273a312a42b07402ba7250115ae206745f5c7cc18a91dd4525a98a8cef4"
+  ],
+  "pre_install": [
+    "& (Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\qq-nt\\pre_install.ps1')",
+    "# Expand-7zipArchive (extracted in script)"
+  ]
+}

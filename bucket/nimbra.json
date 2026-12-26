@@ -1,0 +1,53 @@
+{
+  "version": "0.1.84",
+  "description": "A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with GPUI.",
+  "homepage": "https://nimbra.me",
+  "license": "GPL-3.0-or-later",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/nimbra-mail/desktop/releases/download/v0.1.84/Nimbra-Portable-0.1.84.zip",
+      "hash": "fd6e76105198eb170d6053e37367cc069506c855f449abfb4e35921f6de98f0b"
+    }
+  },
+  "bin": [
+    "nimbra.exe",
+    "nimbra-mcp.exe"
+  ],
+  "shortcuts": [
+    [
+      "nimbra.exe",
+      "Nimbra"
+    ]
+  ],
+  "persist": [
+    "Data",
+    "Cache",
+    "portable"
+  ],
+  "pre_install": [
+    "if (!(Test-Path \"$dir\\Data\")) { New-Item -ItemType Directory -Path \"$dir\\Data\" -Force | Out-Null }",
+    "if (!(Test-Path \"$dir\\Cache\")) { New-Item -ItemType Directory -Path \"$dir\\Cache\" -Force | Out-Null }"
+  ],
+  "env_set": {
+    "NIMBRA_HOME": "$persist_dir\\Data"
+  },
+  "notes": [
+    "The bundled 'portable' marker file puts Nimbra into portable mode, so settings, mail store and cache stay in Data\\ and Cache\\ inside this folder (NIMBRA_HOME points the data directory there). Without the marker, Nimbra would use %APPDATA%\\Nimbra and %LOCALAPPDATA%\\Nimbra\\Cache instead.",
+    "Generated credentials and the encrypted key are stored in Data\\; back up this directory before upgrading.",
+    "Nimbra also ships its own Windows updater feed (latest-windows.json, Ed25519 signed); this manifest updates via Scoop autoupdate."
+  ],
+  "checkver": {
+    "github": "https://github.com/nimbra-mail/desktop"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/nimbra-mail/desktop/releases/download/v$version/Nimbra-Portable-$version.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt",
+      "find": "$basename"
+    }
+  }
+}

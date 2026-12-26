@@ -1,12 +1,12 @@
 {
-  "version": "1.20.0",
+  "version": "1.21.0",
   "description": "支持 OpenClaw 一键安装、飞书集成与本地执行的桌面 AI 助手。",
   "homepage": "https://autoglm.zhipuai.cn/autoclaw/",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://autoglm.aminer.cn/autoclaw/updates/autoclaw-1.20.0-setup.exe#/dl.7z",
-      "hash": "sha512:583e3098bb73a537eea1562f529bc70381fb60cdf439c5040b5aff54d152620fd3249253a72a01f49a50185f418f88cb869dd4758559d744a794e8ea0d3d72fc",
+      "url": "https://autoglm.aminer.cn/autoclaw/updates/autoclaw-1.21.0-setup.exe#/dl.7z",
+      "hash": "sha512:cd31a21f2a7fa8a417ad3da399492f9f349b45b270572132d7dffd19ec2ff8ff0a1243e77b65976c1b556c3e86679e977c534a30037f578ef878937203127ebc",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -ErrorAction SilentlyContinue"

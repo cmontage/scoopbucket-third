@@ -1,0 +1,61 @@
+{
+  "version": "6.0.3",
+  "description": "AI-powered local vocal and instrumental separation (NVIDIA GTX 900 to RTX 40 series or CPU).",
+  "homepage": "https://ultimatevocalremover.com/",
+  "license": "MIT",
+  "notes": [
+    "Choose this build for NVIDIA GeForce GTX 900 through RTX 40 series, or CPU-only processing.",
+    "Extracted from the official unsigned installer; the setup wizard is not executed.",
+    "Models are persisted by Scoop; any newly bundled model files are copied only when absent. Settings are shared in %APPDATA%\\UVR across builds.",
+    "Use Scoop to update UVR; the in-app updater may launch the standalone installer."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_setup.exe",
+      "hash": "ea9e14d0a37d78834c62d4513d54c37d968feca02b1ee87504fc324aaa505bc6"
+    }
+  },
+  "innosetup": true,
+  "pre_install": [
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'UVR.exe') -PathType Leaf) -or !(Test-Path -LiteralPath (Join-Path $dir 'UVR_CLI.exe') -PathType Leaf)) { throw 'Unexpected UVR executable layout' }",
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'models') -PathType Container)) { throw 'Unexpected UVR models layout' }",
+    "$source = Join-Path $dir 'models'",
+    "$target = Join-Path $persist_dir 'models'",
+    "if (Test-Path -LiteralPath $target -PathType Container) {",
+    "    Get-ChildItem -LiteralPath $source -File -Recurse -Force | ForEach-Object {",
+    "        $relative = $_.FullName.Substring($source.Length + 1)",
+    "        $destination = Join-Path $target $relative",
+    "        if (!(Test-Path -LiteralPath $destination)) {",
+    "            New-Item -ItemType Directory -Path (Split-Path -Parent $destination) -Force | Out-Null",
+    "            Copy-Item -LiteralPath $_.FullName -Destination $destination",
+    "        }",
+    "    }",
+    "}"
+  ],
+  "bin": [
+    [
+      "UVR_CLI.exe",
+      "uvr-cli"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "UVR.exe",
+      "Ultimate Vocal Remover 6"
+    ]
+  ],
+  "persist": "models",
+  "checkver": {
+    "github": "https://github.com/Anjok07/ultimatevocalremovergui"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v$version/UVR_v$version_setup.exe"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}

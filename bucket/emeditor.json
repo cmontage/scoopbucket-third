@@ -1,12 +1,12 @@
 {
-  "version": "26.5.2",
+  "version": "26.5.3",
   "description": "A fast, lightweight and extensible text editor for Windows. Useful for opening very large files.",
   "homepage": "https://www.emeditor.com/",
   "license": "Shareware",
   "architecture": {
     "64bit": {
-      "url": "https://download.emeditor.com/emed64_26.5.2_portable.zip",
-      "hash": "e5ba91d0be4bfa719fb0abac8d039bc036aecd0e816fa6a58cbb77db1cbcb266"
+      "url": "https://download.emeditor.com/emed64_26.5.3_portable.zip",
+      "hash": "27869dd7dc6c3d0fc2e4d5accca86fed5419129fe1a600047da21a58602d177e"
     }
   },
   "pre_install": [
@@ -31,17 +31,41 @@
   ],
   "checkver": {
     "script": [
-      ". $Dir\\..\\scripts\\Get-TrueUrl.ps1",
-      "$dl_url = 'https://support.emeditor.com/en/downloads/latest/portable/64'",
-      "$true_url = Get-TrueUrl $dl_url",
-      "$true_url"
+      "$url = 'https://support.emeditor.com/en/downloads/latest/portable'",
+      "$version = '0.0.0'",
+      "try {",
+      "    $req = [System.Net.HttpWebRequest]::Create($url)",
+      "    $req.AllowAutoRedirect = $true",
+      "    $req.MaximumAutomaticRedirections = 10",
+      "    $req.UserAgent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'",
+      "    $resp = $req.GetResponse()",
+      "    $finalUri = $resp.ResponseUri.AbsoluteUri",
+      "    $contentType = $resp.ContentType",
+      "    if ($finalUri -match 'emed64_([\\d.]+)_portable\\.zip') {",
+      "        $version = $matches[1]",
+      "        $resp.Close()",
+      "    } elseif ($contentType -match 'text/html') {",
+      "        $stream = $resp.GetResponseStream()",
+      "        $buffer = New-Object byte[] 51200",
+      "        $read = $stream.Read($buffer, 0, 51200)",
+      "        $content = [System.Text.Encoding]::UTF8.GetString($buffer, 0, $read)",
+      "        $stream.Close()",
+      "        $resp.Close()",
+      "        if ($content -match 'emed64_([\\d.]+)_portable\\.zip') {",
+      "            $version = $matches[1]",
+      "        }",
+      "    } else {",
+      "        $resp.Close()",
+      "    }",
+      "} catch {}",
+      "Write-Output $version"
     ],
-    "regex": "https://(?<site>[^\\s]+)/emed64_(?<version>[\\d.]+)_portable.zip"
+    "regex": "([\\d.]+)"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://$matchSite/emed64_$version_portable.zip"
+        "url": "https://download.emeditor.com/emed64_$version_portable.zip"
       }
     }
   }

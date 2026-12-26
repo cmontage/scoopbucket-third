@@ -1,12 +1,12 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "Qoder CLI - A powerful command-line interface for Qoder AI services.",
   "homepage": "https://qoder.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.2.4/qodercli-windows-x64-legacy.zip",
-      "hash": "ef989fc70125fda35c05153b1c7f0c9476cae7914114257b58b75a793511522a"
+      "url": "https://qoder-ide.oss-accelerate.aliyuncs.com/qodercli/releases/1.2.5/qodercli-windows-x64-legacy.zip",
+      "hash": "25f1e70753df301cc93e65ad0f0765c19d385f42ce0435fe2a63141e328c5b7a"
     }
   },
   "bin": "qodercli.exe",

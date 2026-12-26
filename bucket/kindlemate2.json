@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.20",
+  "version": "2026.12.21",
   "description": "A program for managing Kindle's clippings, notes and vocabulary list.",
   "homepage": "https://github.com/lzcapp/KindleMate2",
   "license": "AGPL-3.0-only",
@@ -8,16 +8,16 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lzcapp/KindleMate2/releases/download/2026.12.20/KindleMate2_x64.zip",
-      "hash": "aa6f40aeea66081cb655a553358f88c44fb51335201dc448be685b71ac0fe578"
+      "url": "https://github.com/lzcapp/KindleMate2/releases/download/2026.12.21/KindleMate2_x64.zip",
+      "hash": "6be6d4c1122aabf9ee74c19ffb7bdaeff24979609df4e4022f1e6171cb6fb349"
     },
     "32bit": {
-      "url": "https://github.com/lzcapp/KindleMate2/releases/download/2026.12.20/KindleMate2_x86.zip",
-      "hash": "050ce63cde0bcc9e745f611f93ec452517d8a6f22f9a341b83d914ffc7632df4"
+      "url": "https://github.com/lzcapp/KindleMate2/releases/download/2026.12.21/KindleMate2_x86.zip",
+      "hash": "3a9edd19c9cf0af6cf091d949cdbb8339803c8e9cad084429afad38cc271f9ca"
     },
     "arm64": {
-      "url": "https://github.com/lzcapp/KindleMate2/releases/download/2026.12.20/KindleMate2_arm64.zip",
-      "hash": "b035dae8863155aa8fefc87784ddbacfb8c97b97458997919fbe31f5ae27a8af"
+      "url": "https://github.com/lzcapp/KindleMate2/releases/download/2026.12.21/KindleMate2_arm64.zip",
+      "hash": "92f0a8a97e84d78db7c53b5344420ae62b7e3b1d966a8703aca6132513f3cb6d"
     }
   },
   "shortcuts": [

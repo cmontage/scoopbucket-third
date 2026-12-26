@@ -1,12 +1,12 @@
 {
   "homepage": "https://github.com/mvdctop/Movie_Data_Capture",
   "description": "Movie Metadata Crawler | Scraper",
-  "version": "8.3.6",
+  "version": "8.3.7",
   "license": "GNU General Public License v3.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mvdctop/Movie_Data_Capture/releases/download/8.3.6/MDC-8.3.6-Windows-x86_64.exe#/MDC.exe",
-      "hash": "4665d159712f7019f6d23acfc1fc00932a2bc89bc5cbab01784b0fc7a349ed9c"
+      "url": "https://github.com/mvdctop/Movie_Data_Capture/releases/download/8.3.7/MDC-8.3.7-Windows-x86_64.exe#/MDC.exe",
+      "hash": "4391595ab10d95a1a386f9980baa252ab1a736ddfd6b43bc80a2b1abf50e1a1e"
     }
   },
   "bin": "MDC.exe",

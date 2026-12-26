@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
+  "version": "2.7.1",
   "description": "参考Spotify UI构建的现代化、轻量级第三方网易云音乐客户端。",
   "homepage": "https://github.com/ShuiGongYU/Melodia",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ShuiGongYU/Melodia/releases/download/v2.7.0/Melodia-v2.7.0-windows-x64.zip",
-      "hash": "c228ac16a2e0faef5abb480e2eda1d46bb272a0474eb7e74b5a68e80c1e6c0e8"
+      "url": "https://github.com/ShuiGongYU/Melodia/releases/download/v2.7.1/Melodia-v2.7.1-windows-x64.zip",
+      "hash": "46bab4289bc97340073d2237910afcf4b6ae6d13cfda5ad971e8ac4f8b337ebc"
     }
   },
   "extract_dir": "Melodia",

@@ -1,12 +1,12 @@
 {
-  "version": "3.6.0",
+  "version": "3.6.5",
   "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902）",
   "homepage": "https://github.com/zheznanohana/nekodrop",
   "license": "GPL-2.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zheznanohana/nekodrop/releases/download/v3.6.0/nekodrop-3.6.0-setup.exe",
-      "hash": "c39508fd94f5729cd441404588de46e0bf08ba5798bc847396500d843a97a717"
+      "url": "https://github.com/zheznanohana/nekodrop/releases/download/v3.6.5/nekodrop-3.6.5-setup.exe",
+      "hash": "ef189addc16479a93e9b767980e9f7a6f593d9e406b2db5f3537a0ec423ee942"
     }
   },
   "innosetup": true,

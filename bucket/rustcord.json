@@ -1,10 +1,10 @@
 {
-  "version": "0.4.55",
+  "version": "0.4.58",
   "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust, with no Electron or browser engine",
   "homepage": "https://github.com/VRonGitHub/RustCord",
   "license": "PolyForm-Noncommercial-1.0.0",
-  "url": "https://github.com/VRonGitHub/RustCord/releases/download/v0.4.55/RustCordSetup-0.4.55.exe",
-  "hash": "aa554cae47893713b5f185c1bc329cbfb6f80e390c8d5a2e9c8e9f38634b92f0",
+  "url": "https://github.com/VRonGitHub/RustCord/releases/download/v0.4.58/RustCordSetup-0.4.58.exe",
+  "hash": "234b28165345e8a8df62bdcff8acfea2acdaa3a17b56d61faec941ad40bc48cc",
   "installer": {
     "script": "& \"$dir\\$fname\" /S --dir \"$dir\" --no-desktop --no-launch --no-auto-update | Out-Null"
   },

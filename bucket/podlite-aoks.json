@@ -1,10 +1,10 @@
 {
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "The desktop version of pod6 markup language editor.",
   "homepage": "https://github.com/zag/podlite-desktop",
   "license": "MIT",
-  "url": "https://github.com/zag/podlite-desktop/releases/download/v0.10.0/podlite_0.10.0_x64-setup.exe#/dl.7z",
-  "hash": "9be08bd423ba5845880623bddd688262721caef1536401625c3999fc2454d216",
+  "url": "https://github.com/zag/podlite-desktop/releases/download/v0.10.1/podlite_0.10.1_x64-setup.exe#/dl.7z",
+  "hash": "c851a4b3b60cb08de25913c685b5965648f92221ee50e50d4f762b8dedeb881d",
   "bin": "podlite.exe",
   "shortcuts": [
     [

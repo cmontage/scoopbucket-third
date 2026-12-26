@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
+  "version": "2.8.0",
   "description": "Free, open-source file converter. Convert 255 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
   "homepage": "https://filee.sh/",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.7.0/Filee-2.7.0-win-Setup.exe",
-      "hash": "73633c6ef3f00d235ac1b6840a00624bcec527ae663496ff34b83abbff631103"
+      "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.8.0/Filee-2.8.0-win-Setup.exe",
+      "hash": "b78aafd6fe2b232486690c9372e4f68b7efca78071e972021462e771b4b63953"
     },
     "arm64": {
-      "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.7.0/Filee-2.7.0-win-arm64-Setup.exe",
-      "hash": "ad9ceb25543a6ec82f26db9f67f6eeeb839216f390b0a29846a2fc78daf2658b"
+      "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.8.0/Filee-2.8.0-win-arm64-Setup.exe",
+      "hash": "a9eb46d7ec3e52559c123c0937c0f3af524f11e7cf0c5560707143e3e84b1d7e"
     }
   },
   "innosetup": true,

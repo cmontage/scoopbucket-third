@@ -1,12 +1,12 @@
 {
-  "version": "1.66.0",
+  "version": "1.67.0",
   "description": "A reliable, flexible, and fast synchronization tool for S3.",
   "homepage": "https://github.com/nidor1998/s3sync",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nidor1998/s3sync/releases/download/v1.66.0/s3sync-1.66.0-windows-x86_64.tar.gz",
-      "hash": "4b2636e010f42b28043160f7bda40d9225ac091b794c13619f2664af3fe8fda7"
+      "url": "https://github.com/nidor1998/s3sync/releases/download/v1.67.0/s3sync-1.67.0-windows-x86_64.tar.gz",
+      "hash": "747d4a0db0473b3798ce191ea53bf4db3e8eed26fc0a8ddd391a294d1b2d1788"
     }
   },
   "bin": "s3sync.exe",

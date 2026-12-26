@@ -1,16 +1,16 @@
 {
-  "version": "0.14.2",
+  "version": "0.15.0",
   "description": "A fast file explorer for Windows (extracted from the official setup).",
   "homepage": "https://github.com/Koimsurai/Arke",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.2/arke-0.14.2-setup.exe",
-      "hash": "883a5479a5796bb40a453e24005b54c29ea5af594fd982f54116c1ac32fb2cb6"
+      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.15.0/arke-0.15.0-setup.exe",
+      "hash": "e93282e011ddbef8bbc5b4eb6ddf79a6b458d4b7b5764b4a39ece886e48fc64e"
     },
     "arm64": {
-      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.2/arke-0.14.2-arm64-setup.exe",
-      "hash": "3bd77b333f95d151c3b42929f2dad3c2811b9142605e48e466a4e962cde912a8"
+      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.15.0/arke-0.15.0-arm64-setup.exe",
+      "hash": "13ecf0ed4a004fe1f3bca71946e502aedd423d3204c825a590aaf7be112c08f8"
     }
   },
   "innosetup": true,

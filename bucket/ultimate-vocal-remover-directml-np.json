@@ -1,0 +1,61 @@
+{
+  "version": "6.0.3",
+  "description": "AI-powered local vocal and instrumental separation (older AMD Radeon or Intel Arc, DirectML).",
+  "homepage": "https://ultimatevocalremover.com/",
+  "license": "MIT",
+  "notes": [
+    "Choose this build for AMD Radeon RX 400 through RX 6000 series or Intel Arc. Requires Windows 10 version 2004 or newer.",
+    "Extracted from the official unsigned installer; the setup wizard is not executed.",
+    "Models are persisted by Scoop; any newly bundled model files are copied only when absent. Settings are shared in %APPDATA%\\UVR across builds.",
+    "Use Scoop to update UVR; the in-app updater may launch the standalone installer."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_DirectML_setup.exe",
+      "hash": "e9e306af9de741db091b12f7e1b1b6d3817823e21ee10f004558a0395ac4adfa"
+    }
+  },
+  "innosetup": true,
+  "pre_install": [
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'UVR.exe') -PathType Leaf) -or !(Test-Path -LiteralPath (Join-Path $dir 'UVR_CLI.exe') -PathType Leaf)) { throw 'Unexpected UVR executable layout' }",
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'models') -PathType Container)) { throw 'Unexpected UVR models layout' }",
+    "$source = Join-Path $dir 'models'",
+    "$target = Join-Path $persist_dir 'models'",
+    "if (Test-Path -LiteralPath $target -PathType Container) {",
+    "    Get-ChildItem -LiteralPath $source -File -Recurse -Force | ForEach-Object {",
+    "        $relative = $_.FullName.Substring($source.Length + 1)",
+    "        $destination = Join-Path $target $relative",
+    "        if (!(Test-Path -LiteralPath $destination)) {",
+    "            New-Item -ItemType Directory -Path (Split-Path -Parent $destination) -Force | Out-Null",
+    "            Copy-Item -LiteralPath $_.FullName -Destination $destination",
+    "        }",
+    "    }",
+    "}"
+  ],
+  "bin": [
+    [
+      "UVR_CLI.exe",
+      "uvr-directml-cli"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "UVR.exe",
+      "Ultimate Vocal Remover 6 (DirectML)"
+    ]
+  ],
+  "persist": "models",
+  "checkver": {
+    "github": "https://github.com/Anjok07/ultimatevocalremovergui"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v$version/UVR_v$version_DirectML_setup.exe"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}

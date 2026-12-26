@@ -1,0 +1,74 @@
+{
+  "version": "6.0.3",
+  "description": "AI-powered local vocal and instrumental separation (AMD Radeon RX 7000 and RX 9000 series).",
+  "homepage": "https://ultimatevocalremover.com/",
+  "license": "MIT",
+  "notes": [
+    "Choose this build for AMD Radeon RX 7000 and RX 9000 series. Older RX 5000/6000 series support is experimental; use DirectML for those cards.",
+    "Extracted from the official unsigned installer; the setup wizard is not executed.",
+    "Models are persisted by Scoop; any newly bundled model files are copied only when absent. Settings are shared in %APPDATA%\\UVR across builds.",
+    "Use Scoop to update UVR; the in-app updater may launch the standalone installer."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": [
+        "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_AMD_setup.exe",
+        "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_AMD_setup-1.bin",
+        "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_AMD_setup-2.bin"
+      ],
+      "hash": [
+        "21c0d8e3c8b50a16129bfcf3ffba7b5485fb1021f44a93058faa11edb67dd0d6",
+        "7a7ff46a4c757a700e7c3c2b13973c2d2f4ad6550ee8fbd4da6a924c43fbed68",
+        "06130f32d0280981c17d3e9402025b288b8e2e2cc51dd60201a07027932fa3f0"
+      ]
+    }
+  },
+  "innosetup": true,
+  "pre_install": [
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'UVR.exe') -PathType Leaf) -or !(Test-Path -LiteralPath (Join-Path $dir 'UVR_CLI.exe') -PathType Leaf)) { throw 'Unexpected UVR executable layout' }",
+    "if (!(Test-Path -LiteralPath (Join-Path $dir 'models') -PathType Container)) { throw 'Unexpected UVR models layout' }",
+    "$source = Join-Path $dir 'models'",
+    "$target = Join-Path $persist_dir 'models'",
+    "if (Test-Path -LiteralPath $target -PathType Container) {",
+    "    Get-ChildItem -LiteralPath $source -File -Recurse -Force | ForEach-Object {",
+    "        $relative = $_.FullName.Substring($source.Length + 1)",
+    "        $destination = Join-Path $target $relative",
+    "        if (!(Test-Path -LiteralPath $destination)) {",
+    "            New-Item -ItemType Directory -Path (Split-Path -Parent $destination) -Force | Out-Null",
+    "            Copy-Item -LiteralPath $_.FullName -Destination $destination",
+    "        }",
+    "    }",
+    "}"
+  ],
+  "bin": [
+    [
+      "UVR_CLI.exe",
+      "uvr-amd-cli"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "UVR.exe",
+      "Ultimate Vocal Remover 6 (AMD Radeon)"
+    ]
+  ],
+  "persist": "models",
+  "checkver": {
+    "github": "https://github.com/Anjok07/ultimatevocalremovergui"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": [
+          "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v$version/UVR_v$version_AMD_setup.exe",
+          "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v$version/UVR_v$version_AMD_setup-1.bin",
+          "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v$version/UVR_v$version_AMD_setup-2.bin"
+        ]
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  },
+  "post_install": "Remove-Item -LiteralPath (Join-Path $dir \"UVR_v${version}_AMD_setup-1.bin\"), (Join-Path $dir \"UVR_v${version}_AMD_setup-2.bin\") -Force -ErrorAction SilentlyContinue"
+}

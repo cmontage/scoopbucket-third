@@ -1,16 +1,16 @@
 {
-  "version": "0.12.0",
+  "version": "0.14.0",
   "description": "A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and terminal.",
   "homepage": "https://huncrow.com",
   "license": "AGPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Licoy/huncrow/releases/download/v0.12.0/huncrow-0.12.0-windows-amd64-portable.zip",
-      "hash": "8103d9e1d3f66931793051465ef741158d8064cd6252efc7d9362281b72bc08f"
+      "url": "https://github.com/Licoy/huncrow/releases/download/v0.14.0/huncrow-0.14.0-windows-amd64-portable.zip",
+      "hash": "f76e8a3fb8232a94e2c22ba41477cc7a7cd6a0908daa8793a1326917ea889185"
     },
     "arm64": {
-      "url": "https://github.com/Licoy/huncrow/releases/download/v0.12.0/huncrow-0.12.0-windows-arm64-portable.zip",
-      "hash": "37cde22cbd3b88f22c5f3b27ebe86b594d2307b004efbe9a49cef3b9da055e65"
+      "url": "https://github.com/Licoy/huncrow/releases/download/v0.14.0/huncrow-0.14.0-windows-arm64-portable.zip",
+      "hash": "96adb98b4aa6171e51abe6970117ad50140cebcc3cbe960a923d61d04452675a"
     }
   },
   "bin": "Huncrow.exe",

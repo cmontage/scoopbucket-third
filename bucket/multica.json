@@ -1,5 +1,5 @@
 {
-  "version": "0.17.2",
+  "version": "0.17.3",
   "description": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
   "homepage": "https://github.com/multica-ai/multica",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/multica-ai/multica/releases/download/v0.17.2/multica_windows_amd64.zip",
-      "hash": "3ee6f47508a26646bba82a4f133311cb7dd961ed6470153b6be3ae89b2bc4e46"
+      "url": "https://github.com/multica-ai/multica/releases/download/v0.17.3/multica_windows_amd64.zip",
+      "hash": "0695797c914dba48c4f509b8dbfd415fc65cba22aada9afb5654cf1e8d59f189"
     }
   },
   "bin": "multica.exe",

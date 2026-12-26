@@ -1,0 +1,65 @@
+{
+  "version": "0.124.0",
+  "description": "A shared workspace for the coding agents your team already uses",
+  "homepage": "https://lody.ai",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://updates.lody.ai/production/Lody-0.124.0-x64-setup.exe#/dl.7z",
+      "hash": "sha512:b45dad287504c024f790f6373f877b35366339342bd1d3809fc3eca2e5e7564177ebee8af37255ca38f1f8470cf7d972de052c1a56df06f89d1820ade12b64bc",
+      "pre_install": [
+        "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+        "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -ErrorAction SilentlyContinue"
+      ]
+    }
+  },
+  "shortcuts": [
+    [
+      "lody.exe",
+      "Lody"
+    ]
+  ],
+  "persist_external": [
+    [
+      "$env:AppData\\Lody",
+      "data",
+      "directory"
+    ],
+    [
+      "$env:USERPROFILE\\.lody",
+      "cli-data",
+      "directory"
+    ]
+  ],
+  "post_install": [
+    "$helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path",
+    "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
+    ". $helper",
+    "Invoke-PersistExternalInstall"
+  ],
+  "pre_uninstall": [
+    "$helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path",
+    "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
+    ". $helper",
+    "Invoke-PersistExternalUninstall"
+  ],
+  "notes": [
+    "The CLI daemon installed by `https://api.lody.ai/install.ps1` keeps its service in '~/.lody', which this manifest persists as a link",
+    "`scoop uninstall lody` removes that link and stops the daemon from starting: rerun install.ps1 after reinstalling"
+  ],
+  "checkver": {
+    "url": "https://updates.lody.ai/production/latest.yml",
+    "regex": "(?m)^version:\\s*([\\d.]+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://updates.lody.ai/production/Lody-$version-x64-setup.exe#/dl.7z",
+        "hash": {
+          "url": "https://updates.lody.ai/production/latest.yml",
+          "regex": "x64-setup.exe\\s+sha512:\\s+$base64"
+        }
+      }
+    }
+  }
+}
