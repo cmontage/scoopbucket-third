@@ -56,7 +56,7 @@
     "identifier": "Freeware",
     "url": "https://m.ds.163.com/p/builtin/policy/privacy/"
   },
-  "notes": "Installer SHA-256: 7f00fcf23b86b9d97389be3b16a02b7e8b8c841c86609e77097930aa48b1b203",
+  "notes": "Installer SHA-256: 2282f127bcfe4be666ac2ff6fc340f30eb0e791f82f99d88d104178e966d6256",
   "pre_install": [
     "if ($manifest.notes -notmatch '^Installer SHA-256: ([a-f0-9]{64})$') {",
     "    throw 'NetEase DS installer SHA-256 is missing from the manifest.'",
@@ -112,9 +112,7 @@
     "New-Item \"$targetPath\" -ItemType Junction -Target \"$persist_dir\" | Out-Null"
   ],
   "uninstaller": {
-    "script": [
-      "Remove-Item -Path \"$env:LocalAppData\\ds_client\" -Force -Recurse -ErrorAction SilentlyContinue"
-    ]
+    "script": "Remove-Item -Path \"$env:LocalAppData\\ds_client\" -Force -Recurse -ErrorAction SilentlyContinue"
   },
   "shortcuts": [
     [
@@ -122,5 +120,5 @@
       "网易大神"
     ]
   ],
-  "version": "1.0.21"
+  "version": "1.0.22"
 }

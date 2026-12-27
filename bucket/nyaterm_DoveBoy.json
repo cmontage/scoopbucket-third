@@ -1,5 +1,5 @@
 {
-  "version": "2.1.8",
+  "version": "2.1.9",
   "description": "A modern remote terminal workspace",
   "homepage": "https://nyaterm.app/",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.8/NyaTerm_2.1.8_windows_x64-setup.exe#/dl.7z",
-      "hash": "c349947c47b0ec8129bf91df7322384d4099f28e1896e18548606e71b999c03e"
+      "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.9/NyaTerm_2.1.9_windows_x64-setup.exe#/dl.7z",
+      "hash": "9cb3d9c67cbbc20a62f16415b4f983da6b980f1cb0f2190c7781c4d52ceb3d6d"
     },
     "arm64": {
-      "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.8/NyaTerm_2.1.8_windows_arm64-setup.exe#/dl.7z",
-      "hash": "8a90fa7d8ab2806e4896cee8e17d21558e53dc8828a1623cf98079ec2c5548c1"
+      "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.9/NyaTerm_2.1.9_windows_arm64-setup.exe#/dl.7z",
+      "hash": "c32e702f9cdc22e9a18ea9501b040454da2319a2872134933fe45118b159ff0f"
     }
   },
   "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse",

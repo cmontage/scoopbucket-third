@@ -1,12 +1,12 @@
 {
-  "version": "7.5.0",
+  "version": "7.5.1",
   "description": "Manage Vietnamese localization patches for games",
   "homepage": "https://facebook.com/CanhCutTeamVN",
   "license": "Freeware",
   "architecture": {
     "64bit": {
       "url": "https://pub-cc298c2ae5d24b51864a139a31b6a3b3.r2.dev/Launcher/CanhCutTeam_Portable.zip",
-      "hash": "21da0b3b91e6e0950264b852d94e022bffdddd3de4421d82289f7ff0503992fc"
+      "hash": "4e2f745a78686ecc53c7f47f66c07f3294f9b4d611b334143d59aa7335ce8684"
     }
   },
   "extract_dir": "CanhCutTeam_Portable",

@@ -1,10 +1,10 @@
 {
-  "version": "8.0.18",
+  "version": "8.0.18+348",
   "description": "An E-Hentai app for Android & iOS & Windows & MacOS & Linux.",
   "homepage": "https://github.com/jiangtian616/JHenTai",
   "license": "Apache-2.0",
-  "url": "https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18/JHenTai_8.0.18+341_Windows.zip",
-  "hash": "ae198f069aa0d40438e4e62c2cd5922a80547677d1e06452eece9799b22191fd",
+  "url": "https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18+348/JHenTai_8.0.18+348_Windows.zip",
+  "hash": "e297bc4896f1db893f0ee35df70e2a732520f3a112761979c7132e0560be13fa",
   "bin": "jhentai.exe",
   "pre_install": [
     "Move-Item -Path \"$dir\\JHenTai_*\\*\" -Destination \"$dir\"",

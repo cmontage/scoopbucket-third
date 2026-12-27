@@ -1,5 +1,5 @@
 {
-  "version": "2.4.5",
+  "version": "2.4.6",
   "description": "Sideloading application for iOS and iPadOS.",
   "homepage": "https://github.com/nab138/iloader",
   "license": "MIT",
@@ -9,8 +9,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nab138/iloader/releases/download/v2.4.5/iloader-windows-x64.msi",
-      "hash": "362226d37094548adffcba5e986281cdc67b3a535e80e8e5a0c615f3e5b45ec9"
+      "url": "https://github.com/nab138/iloader/releases/download/v2.4.6/iloader-windows-x64.msi",
+      "hash": "92bdf0a8f0a4195148914f09a7373608e3cc53ac5602bdffee00fba8fd20bec6"
     }
   },
   "extract_dir": "PFiles\\iloader",

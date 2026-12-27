@@ -1,15 +1,15 @@
 {
-  "version": "0.15.2",
+  "version": "0.16.0",
   "description": "Git version control add-in for Microsoft Word and WPS Writer",
   "homepage": "https://github.com/QTH1225/WordGit",
   "license": "GPL-3.0-only",
   "notes": "Requires desktop Microsoft Word and .NET Framework 4.8",
-  "url": "https://github.com/QTH1225/WordGit/releases/download/v0.15.2/WordGit-0.15.2-windows.zip",
-  "hash": "24930e39f1ed3db16816853253137975224c45f42482d21ea9dfd2125c5aed02",
+  "url": "https://github.com/QTH1225/WordGit/releases/download/v0.16.0/WordGit-0.16.0-windows.zip",
+  "hash": "fc349f792f65254928deb1eaa49d91734814016034e900907c195744cd52a208",
   "installer": {
     "script": "$i = Join-Path $dir \"install.ps1\"; & $i -Language en"
   },
-  "extract_dir": "WordGit-0.15.2",
+  "extract_dir": "WordGit-0.16.0",
   "uninstaller": {
     "script": "$i = Join-Path $dir \"install.ps1\"; & $i -Uninstall"
   },

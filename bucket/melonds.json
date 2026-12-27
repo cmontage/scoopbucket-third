@@ -1,32 +1,25 @@
 {
+  "homepage": "http://melonds.kuribo64.net",
+  "description": "DS emulator, sorta. melonDS aims at providing fast and accurate Nintendo DS emulation",
   "version": "1.1",
-  "description": "Nintendo DS emulator aiming for fast and accurate emulation",
-  "homepage": "https://melonds.kuribo64.net/",
-  "license": {
-    "identifier": "GPL-3.0-or-later",
-    "url": "https://github.com/melonDS-emu/melonDS/blob/master/LICENSE"
-  },
+  "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/melonDS-emu/melonDS/releases/download/1.1/melonDS-1.1-windows-x86_64.zip",
+      "url": "https://github.com/Arisotura/melonDS/releases/download/1.1/melonDS-1.1-windows-x86_64.zip",
       "hash": "9f3f8a244103be20b5b657af5b0ed1b2a66bb20a7181476a6d294c9a53d4f8c8"
-    },
-    "arm64": {
-      "url": "https://github.com/melonDS-emu/melonDS/releases/download/1.1/melonDS-1.1-windows-aarch64.zip",
-      "hash": "9bd4c3efb529540f7577e905439ca6acd372d16b5fbbff31cca8ae3fd60026ce"
     }
   },
   "pre_install": [
     "if (!(Test-Path \"$persist_dir\\portable\")) {",
-    "   New-Item \"$persist_dir\\portable\" -ItemType Directory | Out-Null",
-    "   foreach ($file in 'melonDS.toml', 'melonDS.ini') {",
-    "       $old = \"$persist_dir\\$file\"",
-    "       if ((Test-Path $old -PathType Leaf) -and ((Get-Content $old -Raw) -match '\\S')) {",
-    "           Move-Item $old \"$persist_dir\\portable\"",
-    "       } elseif (Test-Path $old) {",
-    "           Remove-Item $old -Recurse -Force",
-    "       }",
-    "   }",
+    "    New-Item \"$persist_dir\\portable\" -ItemType Directory | Out-Null",
+    "    foreach ($file in 'melonDS.toml', 'melonDS.ini') {",
+    "        $old = \"$persist_dir\\$file\"",
+    "        if ((Test-Path $old -PathType Leaf) -and ((Get-Content $old -Raw) -match '\\S')) {",
+    "            Move-Item $old \"$persist_dir\\portable\"",
+    "        } elseif (Test-Path $old) {",
+    "            Remove-Item $old -Recurse -Force",
+    "        }",
+    "    }",
     "}"
   ],
   "bin": "melonDS.exe",
@@ -38,15 +31,12 @@
   ],
   "persist": "portable",
   "checkver": {
-    "github": "https://github.com/melonDS-emu/melonDS"
+    "github": "https://github.com/Arisotura/melonDS"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/melonDS-emu/melonDS/releases/download/$version/melonDS-$version-windows-x86_64.zip"
-      },
-      "arm64": {
-        "url": "https://github.com/melonDS-emu/melonDS/releases/download/$version/melonDS-$version-windows-aarch64.zip"
+        "url": "https://github.com/Arisotura/melonDS/releases/download/$version/melonDS-$version-windows-x86_64.zip"
       }
     }
   }

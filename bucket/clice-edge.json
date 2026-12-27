@@ -1,10 +1,10 @@
 {
-  "version": "1.1.2026112511",
+  "version": "1.1.2026112710",
   "description": "A fast C/C++ language server (latest prerelease)",
   "homepage": "https://github.com/clice-io/clice",
   "license": "Apache-2.0",
-  "url": "https://github.com/clice-io/clice/releases/download/v1.1.2026112511/clice-1.1.2026112511.x86_64-w64-mingw32.zip",
-  "hash": "73877f78ae6526bf963ed1a6faecd65779be8115ca579669013f45fb9a3de39e",
+  "url": "https://github.com/clice-io/clice/releases/download/v1.1.2026112710/clice-1.1.2026112710.x86_64-w64-mingw32.zip",
+  "hash": "84e9552591f555c10bded2df51425844080076b9e274489384e7b55b67df7ead",
   "bin": [
     [
       "clice\\bin\\clice.exe",

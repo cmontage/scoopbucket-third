@@ -1,10 +1,10 @@
 {
-  "version": "4.53.2",
+  "version": "4.61.0",
   "description": "Antidetect browser",
   "homepage": "https://gologin.com",
   "license": "Proprietary",
-  "url": "https://releases.gologin.com/Gologin%20Setup%204.53.2.exe#/dl.7z",
-  "hash": "a300a9a05cbe621c2b602aa93dc779389acebbafaf9c91bc58707c8cf47af393",
+  "url": "https://releases.gologin.com/Gologin%20Setup%204.61.0.exe#/dl.7z",
+  "hash": "cc8cfda42bc941c562431ef03ba208d6394bd44ffb7b6fa311f9d4292ede9b97",
   "architecture": {
     "64bit": {
       "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""

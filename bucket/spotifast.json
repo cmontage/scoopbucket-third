@@ -1,18 +1,18 @@
 {
-  "version": "0.18.0",
+  "version": "0.19.0",
   "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
   "homepage": "https://spotifast.rocks/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/crmne/spotifast/releases/download/v0.18.0/spotifast-v0.18.0-x86_64-pc-windows-msvc.zip",
-      "hash": "d0481dd01cb77f89d3333fb94074ce6237ab5c8af3c1574af462fd3a9f24f4d2",
-      "extract_dir": "spotifast-v0.18.0-x86_64-pc-windows-msvc"
+      "url": "https://github.com/crmne/spotifast/releases/download/v0.19.0/spotifast-v0.19.0-x86_64-pc-windows-msvc.zip",
+      "hash": "1dacb4d29346edd44ce2650008677d7d333695e129d6e8e5374a071699a73693",
+      "extract_dir": "spotifast-v0.19.0-x86_64-pc-windows-msvc"
     },
     "arm64": {
-      "url": "https://github.com/crmne/spotifast/releases/download/v0.18.0/spotifast-v0.18.0-aarch64-pc-windows-msvc.zip",
-      "hash": "0d41801a507368a9b2449eb3702a04729c6a8530c83ce7affd2df3649eb171c6",
-      "extract_dir": "spotifast-v0.18.0-aarch64-pc-windows-msvc"
+      "url": "https://github.com/crmne/spotifast/releases/download/v0.19.0/spotifast-v0.19.0-aarch64-pc-windows-msvc.zip",
+      "hash": "d8e4b931616ee80edcb8f3531b7399e8b1cdf7a8d69f625848597e4b92b0e322",
+      "extract_dir": "spotifast-v0.19.0-aarch64-pc-windows-msvc"
     }
   },
   "bin": [

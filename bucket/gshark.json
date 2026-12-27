@@ -1,10 +1,10 @@
 {
-  "version": "2.1.35",
+  "version": "2.1.40",
   "description": "GShark - 简单高效地扫描敏感信息",
   "homepage": "https://github.com/madneal/gshark",
   "license": "Apache-2.0",
-  "url": "https://github.com/madneal/gshark/releases/download/v2.1.35/gshark_windows_amd64.zip",
-  "hash": "432217e13ab37ec2fff35f3b9ac51b3ed07eb99a7004eb4013eb24fca892b468",
+  "url": "https://github.com/madneal/gshark/releases/download/v2.1.40/gshark_windows_amd64.zip",
+  "hash": "ebf98759e62acf44ae274f4b3db642d662ccc66e00dc48c43432b57860c47d38",
   "bin": "gshark.exe",
   "checkver": "github",
   "autoupdate": {

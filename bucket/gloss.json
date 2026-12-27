@@ -1,12 +1,12 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Git client with AI-assisted commits and change audits",
   "homepage": "https://carlopenlab.github.io/Gloss",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/CarlOpenLab/Gloss/releases/download/v0.4.2/gloss-0.4.2-windows-amd64-portable.zip",
-      "hash": "2e0b10de426ae7c8ebfceb7ca262277ae3ae7305f92135700070a4e507a46e93"
+      "url": "https://github.com/CarlOpenLab/Gloss/releases/download/v0.4.3/gloss-0.4.3-windows-amd64-portable.zip",
+      "hash": "9c6bab3ee607014e31a578b99d0770923f550ec9d436c85d797526ce1591d0bb"
     }
   },
   "bin": "Gloss.exe",

@@ -1,15 +1,15 @@
 {
-  "version": "9.2.0.3931",
+  "version": "10.1.0.4336",
   "description": "All-in-one video editor & graphic design tool driven by AI",
   "homepage": "https://capcut.com",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/packages/CapCut_9_2_0_3931_capcutpc_0_creatortool.exe#/dl.7z",
-      "hash": "31919ecd4369b5bcdc5b253859582910ab689fa2e9d27c2b6fe4a8f73be188dd"
+      "url": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/packages/CapCut_10_1_0_4336_capcutpc_0_creatortool.exe#/dl.7z",
+      "hash": "533880d5f2298f04f83180372b83eb8babf2fc2530332d444a6bee482f32e1a0"
     }
   },
-  "extract_dir": "JYPacket/9.2.0.3931",
+  "extract_dir": "JYPacket/10.1.0.4336",
   "shortcuts": [
     [
       "CapCut.exe",

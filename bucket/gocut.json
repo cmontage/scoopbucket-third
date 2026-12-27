@@ -1,16 +1,16 @@
 {
-  "version": "0.2.7",
+  "version": "0.2.8",
   "description": "GoCut, a cross-platform screen recording and video editing app",
   "homepage": "https://github.com/egoist/gocut-support",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/egoist/gocut-support/releases/download/v0.2.7/gocut-0.2.7-windows-amd64.tar.gz",
-      "hash": "4233cba3b7643bd2332ca76b1221e7c2a1666a4c4b5e5e6a5c86bd82672e2563"
+      "url": "https://github.com/egoist/gocut-support/releases/download/v0.2.8/gocut-0.2.8-windows-amd64.tar.gz",
+      "hash": "a2966aa0d93fb6ceb8d4d123ae17b3c0afdc5cc071f9225ffd78f3edbcc54647"
     },
     "arm64": {
-      "url": "https://github.com/egoist/gocut-support/releases/download/v0.2.7/gocut-0.2.7-windows-arm64.tar.gz",
-      "hash": "30ee8b6a14a6567c39cad436eef85713577ede03642c556653e34b479cffcdaa"
+      "url": "https://github.com/egoist/gocut-support/releases/download/v0.2.8/gocut-0.2.8-windows-arm64.tar.gz",
+      "hash": "9b21dd115fe30a5fc04f70d3a99995b2300fc0b32053bbd3ae9aff8edd7f8624"
     }
   },
   "bin": "gocut.exe",

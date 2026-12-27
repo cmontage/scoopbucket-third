@@ -1,9 +1,9 @@
 {
-  "version": "8.22.1",
+  "version": "8.22.2",
   "license": "MIT",
   "homepage": "https://github.com/sasjs/server",
-  "url": "https://github.com/sasjs/server/releases/download/v8.22.1/windows.zip",
-  "hash": "b009086c143b7bca27f116f86c1f92cf249085f270bb6c6b78eb56d0fb7161a9",
+  "url": "https://github.com/sasjs/server/releases/download/v8.22.2/windows.zip",
+  "hash": "7d3627efda7faa8547e2ffa89385369a0373b8860597c9f925d6c4668b88502b",
   "persist": [
     "sasjs_root",
     ".env"

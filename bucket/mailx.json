@@ -1,16 +1,16 @@
 {
-  "version": "0.9.11",
+  "version": "0.9.12",
   "description": "本地优先的 AI 原生邮件客户端",
   "homepage": "https://mailxapp.com",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/GuqierMcl/MailX/releases/download/v0.9.11/MailX_0.9.11_windows-x64-setup.exe#/dl.7z",
-      "hash": "ce8f5f36def3c57c8dbf8f4ee5d9160e0d97cbfbd75a91bc8816260dfffc00d9"
+      "url": "https://github.com/GuqierMcl/MailX/releases/download/v0.9.12/MailX_0.9.12_windows-x64-setup.exe#/dl.7z",
+      "hash": "cb0f3684a1d99404565f33755f64d8a91e211b491c95c385df288989d4ce3a8e"
     },
     "arm64": {
-      "url": "https://github.com/GuqierMcl/MailX/releases/download/v0.9.11/MailX_0.9.11_windows-arm64-setup.exe#/dl.7z",
-      "hash": "960e10b57b0fe147186067bb20b254db10e4546cd3ff7e542610b75937d88f14"
+      "url": "https://github.com/GuqierMcl/MailX/releases/download/v0.9.12/MailX_0.9.12_windows-arm64-setup.exe#/dl.7z",
+      "hash": "e2cc463d2daa3b14dea6c13a3b73114161cdb32218e6391a55565cd22d1a06bb"
     }
   },
   "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",

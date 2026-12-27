@@ -1,16 +1,16 @@
 {
-  "version": "0.5.24",
+  "version": "0.5.27",
   "description": "pi agent in Golang - A CLI coding agent supporting headless script mode and interactive REPL.",
   "homepage": "https://github.com/smallnest/pigo",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/smallnest/pigo/releases/download/v0.5.24/pigo_0.5.24_Windows_x86_64.zip",
-      "hash": "11b73e3de478bb5cf6ada8ce5792ad75ce6c95e53add05c10b2d4d7810ed9e54"
+      "url": "https://github.com/smallnest/pigo/releases/download/v0.5.27/pigo_0.5.27_Windows_x86_64.zip",
+      "hash": "aecc72bdaf28a4248771a2a5d371eefa55b49b655266dc7386940547510a6ac3"
     },
     "arm64": {
-      "url": "https://github.com/smallnest/pigo/releases/download/v0.5.24/pigo_0.5.24_Windows_arm64.zip",
-      "hash": "8b1d36e762f159777ec97aa5e36df04201b9e401cf5a32f7aeb94c9985196e43"
+      "url": "https://github.com/smallnest/pigo/releases/download/v0.5.27/pigo_0.5.27_Windows_arm64.zip",
+      "hash": "c0550ca47495dc36376dbb18dc7e47ed156b4ab5608fde9a62342d59802b82ef"
     }
   },
   "bin": "pigo.exe",

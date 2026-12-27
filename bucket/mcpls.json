@@ -1,16 +1,16 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "Universal MCP to LSP bridge - expose Language Server Protocol capabilities as MCP tools for AI agents",
   "homepage": "https://github.com/bug-ops/mcpls",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/bug-ops/mcpls/releases/download/v0.11.0/mcpls-x86_64-pc-windows-msvc.zip",
-      "hash": "ff7e41c9c0eeb0ff7a243c6e770b80c1bb16448c640bbac4258c786b775a9485"
+      "url": "https://github.com/bug-ops/mcpls/releases/download/v0.12.0/mcpls-x86_64-pc-windows-msvc.zip",
+      "hash": "bdd0edf0d8bad3089e36c09f2267a2b3d97e131ab186d1216959b02b427d3cb5"
     },
     "arm64": {
-      "url": "https://github.com/bug-ops/mcpls/releases/download/v0.11.0/mcpls-aarch64-pc-windows-msvc.zip",
-      "hash": "afae773c1f8930af8c13023f7bc8a30279d173d93b5f80b1f7e653c34d698b96"
+      "url": "https://github.com/bug-ops/mcpls/releases/download/v0.12.0/mcpls-aarch64-pc-windows-msvc.zip",
+      "hash": "730572687a0b4a12bd2414b8815f8b2b67b491017d2ea6147cfd832256fcbe31"
     }
   },
   "bin": "mcpls.exe",

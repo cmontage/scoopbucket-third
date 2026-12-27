@@ -1,20 +1,20 @@
 {
-  "version": "0.1.17",
+  "version": "0.1.18",
   "description": "Desktop control plane for coding agents",
   "homepage": "https://t3.codes/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-x64.exe#/dl.7z",
-      "hash": "f880fbfe8fad8b880a751d4e658ba4e6ca5a4a3129a3f3b3748a1181790263e1",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-x64.exe#/dl.7z",
+      "hash": "e1081e9bf16df07e0db2b3bd590081a57af90f6439c8d815442aaf3059ef9397",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\" -Recurse -Force -ErrorAction SilentlyContinue"
       ]
     },
     "arm64": {
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.exe#/dl.7z",
-      "hash": "035e471041aa14df599987fd9aa6ae9a9e732af158792ff3340c4f78cae58ffc",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.exe#/dl.7z",
+      "hash": "81485a5528e14fee179c6f2eb677ce14a84ddb599415a3260274ca35ada83e92",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\" -Recurse -Force -ErrorAction SilentlyContinue"

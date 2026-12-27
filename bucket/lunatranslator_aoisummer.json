@@ -2,11 +2,11 @@
   "homepage": "https://github.com/HIllya51/LunaTranslator",
   "description": "Galgame translator",
   "license": "GPL-3.0",
-  "version": "12.1.4.11",
+  "version": "12.1.4.12",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.11/LunaTranslator_x64.zip",
-      "hash": "732d5c6a667cccdca0fe39e63591879ae5c9afbf988eee6b127632ed9d037402",
+      "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.12/LunaTranslator_x64.zip",
+      "hash": "3141fd435e6418b040fef09297a170eb9814722550a3bbdacc2927d7a97e83ce",
       "extract_dir": "LunaTranslator_x64"
     }
   },

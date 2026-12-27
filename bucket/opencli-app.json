@@ -2,7 +2,7 @@
   "version": "0.1.38",
   "description": "Desktop companion and tray app for OpenCLI with bundled runtime, Browser Bridge diagnostics, and login keepalive.",
   "homepage": "https://opencli.info/",
-  "license": "Proprietary",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
       "url": "https://github.com/jackwener/opencli-website/releases/download/app-v0.1.38/OpenCLIApp_0.1.38_x64-setup.exe#/dl.7z",

@@ -1,27 +1,23 @@
 {
-  "version": "0.1.20",
+  "version": "0.2.2",
   "description": "轻盈如羽，信达瞬息 — 基于 MyGo 纯 Go 零 CGO 打造的现代原生桌面邮件客户端",
   "homepage": "https://kevinxc5.github.io/plume-site",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/KevinXC5/plume/releases/download/v0.1.20/plume-0.1.20-windows-amd64.tar.gz",
-      "hash": "db2cb4c089f541434ffcddee98bd256bfe332adebebe7a061cbb877d15cfbb6a"
+      "url": "https://github.com/KevinXC5/plume/releases/download/v0.2.2/plume-0.2.2-windows-amd64.tar.gz",
+      "hash": "6eb93d2198ab803a641ca63a37379928ec78d7f8fd72f356c3e19b5995a72b7e"
     }
   },
   "bin": "Plume.exe",
-  "persist": [
-    "data"
-  ],
+  "persist": "data",
   "shortcuts": [
     [
       "Plume.exe",
       "Plume"
     ]
   ],
-  "pre_install": [
-    "if (!(Test-Path \"$dir\\data\")) { New-Item -ItemType Directory -Path \"$dir\\data\" | Out-Null }"
-  ],
+  "pre_install": "if (!(Test-Path \"$dir\\data\")) { New-Item -ItemType Directory -Path \"$dir\\data\" | Out-Null }",
   "env_set": {
     "PLUME_DATA_DIR": "$persist_dir\\data"
   },

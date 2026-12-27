@@ -1,12 +1,12 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "PiChamber monorepo workspace for web, ui, and desktop runtimes",
   "homepage": "https://github.com/RyderAsKing/PiChamber",
   "license": "MIT",
   "architecture": {
     "arm64": {
-      "url": "https://github.com/RyderAsKing/PiChamber/releases/download/v1.1.3/PiChamber-1.1.3-win-arm64.exe#/dl.7z",
-      "hash": "6e77986b2364ce769a48f0d1e4c580000faa29d4e9e6b660469d642dc0ec8b05",
+      "url": "https://github.com/RyderAsKing/PiChamber/releases/download/v1.1.4/PiChamber-1.1.4-win-arm64.exe#/dl.7z",
+      "hash": "b64b65ed64072d5cc48de4f5583af474a0ef048c30bba29bd464af0c8faeb02d",
       "installer": {
         "script": [
           "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
@@ -15,8 +15,8 @@
       }
     },
     "64bit": {
-      "url": "https://github.com/RyderAsKing/PiChamber/releases/download/v1.1.3/PiChamber-1.1.3-win-x64.exe#/dl.7z",
-      "hash": "1d9c4f7389ec9e4b964ac993be1d8a215d5f481721da756d9990aadcf59691eb",
+      "url": "https://github.com/RyderAsKing/PiChamber/releases/download/v1.1.4/PiChamber-1.1.4-win-x64.exe#/dl.7z",
+      "hash": "376cece963c9efcd0e92c8e4c66bb60dc55d0dd823a8e7069a9ec62cdbd18683",
       "installer": {
         "script": [
           "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",

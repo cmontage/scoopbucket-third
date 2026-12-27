@@ -1,5 +1,5 @@
 {
-  "version": "2.8.3-20261212-21afbc9",
+  "version": "2.8.4-20261226-c905be9",
   "description": "Fast, compact image and animation viewer. Can be used as a standalone application or integrated as a Total Commander Lister plugin.",
   "homepage": "https://www.nyam.pe.kr/dev/imagine/",
   "license": {
@@ -11,8 +11,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://raw.githubusercontent.com/nyam1003/imagine/21afbc97ce03dc163f7d3b166fed12c1b616e3df/x64/Imagine_2.8.3_x64_Unicode_Full.zip",
-      "hash": "f5a44b8ecb6556d0f32a59c41b990435bb9114b13afad8b1f077f674fe41c242",
+      "url": "https://raw.githubusercontent.com/nyam1003/imagine/c905be97fac69524735f4e4a07c3c765ce66b33a/x64/Imagine_2.8.4_x64_Unicode_Full.zip",
+      "hash": "bd4248b282e5210c0e65ef240fcb9e3f8f9d448423bbc98b90d7479e92049787",
       "bin": [
         "Imagine64.exe",
         [
@@ -28,8 +28,8 @@
       ]
     },
     "32bit": {
-      "url": "https://raw.githubusercontent.com/nyam1003/imagine/21afbc97ce03dc163f7d3b166fed12c1b616e3df/Imagine_2.8.3_Unicode_Full.zip",
-      "hash": "273fa9356346b641143322285edb654ef8f69dfba5afe024d7b11dca63087444",
+      "url": "https://raw.githubusercontent.com/nyam1003/imagine/c905be97fac69524735f4e4a07c3c765ce66b33a/Imagine_2.8.4_Unicode_Full.zip",
+      "hash": "8cd93314037ffb6345ff4a5272e1c5ee0f0c2503154837e2304506c8386e1314",
       "bin": "Imagine.exe",
       "shortcuts": [
         [
@@ -39,8 +39,8 @@
       ]
     },
     "arm64": {
-      "url": "https://raw.githubusercontent.com/nyam1003/imagine/21afbc97ce03dc163f7d3b166fed12c1b616e3df/arm64/Imagine_2.8.3_arm64_Unicode_Full.zip",
-      "hash": "d30dacaf42102a02f62230577974949efd1cea6f7415d6e7cb8e373dac23f6b2",
+      "url": "https://raw.githubusercontent.com/nyam1003/imagine/c905be97fac69524735f4e4a07c3c765ce66b33a/arm64/Imagine_2.8.4_arm64_Unicode_Full.zip",
+      "hash": "3728979170d430687c09da0561d6a4c9782448302df52eb587c6b293a26e9e99",
       "bin": [
         "ImagineA64.exe",
         [

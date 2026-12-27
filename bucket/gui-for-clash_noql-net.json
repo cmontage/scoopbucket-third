@@ -1,12 +1,12 @@
 {
-  "version": "1.29.0",
+  "version": "1.30.0",
   "description": "GUI for Clash",
   "homepage": "https://github.com/GUI-for-Cores/GUI.for.Clash",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.29.0/GUI.for.Clash-windows-amd64.zip",
-      "hash": "9a2db3efa2a3761d4126dce8bf4b54b806044a23fd655f9bb87605c5c58fb93e",
+      "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-windows-amd64.zip",
+      "hash": "49ed0cd6f0adb1423fd9ff0179932274d54903302981c493b0f6aed1b9ec626f",
       "installer": {
         "script": [
           ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
@@ -15,8 +15,8 @@
       }
     },
     "arm64": {
-      "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.29.0/GUI.for.Clash-windows-arm64.zip",
-      "hash": "8e9391044ca039a01c64e6587b59c3c88880e9ace30f4cf4e42d61cde59a79f5",
+      "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-windows-arm64.zip",
+      "hash": "1ab8667b094415c311d5061b0a7ca5be105ac1423e13aac4c1fa6307e46351dc",
       "installer": {
         "script": [
           ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",

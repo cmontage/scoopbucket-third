@@ -2,11 +2,11 @@
   "homepage": "https://u.tools/",
   "description": "Your productive tools set and launcher.",
   "license": "Proprietary",
-  "version": "8.0.2",
+  "version": "8.1.1",
   "architecture": {
     "64bit": {
-      "url": "https://open.u-tools.cn/download/uTools-8.0.2.exe#/dl.7z",
-      "hash": "fbbcc4b520d77b8f5ad336e98d89180ce868bf929583ee729c98f38c43809e44",
+      "url": "https://open.u-tools.cn/download/uTools-8.1.1.exe#/dl.7z",
+      "hash": "dc898123d4fd95587f68343d464222688cb01d5cd177e6ae53ae39bbd089d4d5",
       "installer": {
         "script": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR/app-64.7z\" \"$dir\""
       }

@@ -1,16 +1,16 @@
 {
-  "version": "1.13.7",
+  "version": "1.13.8",
   "description": "Native menu bar / system tray app that monitors Codex, Grok, and Claude Code subscription quota",
   "homepage": "https://github.com/Licoy/Quosparr",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Licoy/Quosparr/releases/download/v1.13.7/quosparr-1.13.7-windows-amd64.tar.gz",
-      "hash": "09c33e935433b968d9c6d4e017abf3f04a8f59f27cd86a492686279ff43e9baa"
+      "url": "https://github.com/Licoy/Quosparr/releases/download/v1.13.8/quosparr-1.13.8-windows-amd64.tar.gz",
+      "hash": "be823b18e01d22fab9061a1c8d07ba28555d826a1c7d29d1f625658de75b677e"
     },
     "arm64": {
-      "url": "https://github.com/Licoy/Quosparr/releases/download/v1.13.7/quosparr-1.13.7-windows-arm64.tar.gz",
-      "hash": "5fa1d1d4175213f84dc73b5c0cbd279cfca2dee26ebce011c1d295ebd1cb8cb6"
+      "url": "https://github.com/Licoy/Quosparr/releases/download/v1.13.8/quosparr-1.13.8-windows-arm64.tar.gz",
+      "hash": "c4954a0d217febc2bcc7ae64e5a332d2bb855d39e4472edc2eb2c457e9984e8c"
     }
   },
   "bin": "Quosparr.exe",
