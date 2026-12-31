@@ -4,7 +4,7 @@
   "homepage": "https://www.screentogif.com/",
   "license": "MS-PL",
   "suggest": {
-    "FFmpeg": "ffmpeg"
+    "ffmpeg": "ffmpeg"
   },
   "architecture": {
     "64bit": {
@@ -14,6 +14,10 @@
     "32bit": {
       "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x86.zip",
       "hash": "bb77f8b3eaea1277a6c4cafc06b75c8c9f2cbdce1324dede0b8aff8e94f0ff9b"
+    },
+    "arm64": {
+      "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.Arm64.zip",
+      "hash": "f47e3dde25e74bbdaa12d570228dea92922ac32a65c1042055739d23d7571ba6"
     }
   },
   "pre_install": [
@@ -44,6 +48,9 @@
       },
       "32bit": {
         "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/$version/ScreenToGif.$version.Portable.x86.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/$version/ScreenToGif.$version.Portable.Arm64.zip"
       }
     }
   }

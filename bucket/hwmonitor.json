@@ -5,7 +5,7 @@
   "license": "Unknown",
   "architecture": {
     "64bit": {
-      "url": "http://download.cpuid.com/hwmonitor/hwmonitor_1.69.zip",
+      "url": "https://download.cpuid.com/hwmonitor/hwmonitor_1.69.zip",
       "hash": "496ef0ac85acbbb659b683b20603a8962ae6cb016f90dbe6adbec11a8ec41982",
       "bin": [
         [
@@ -21,7 +21,7 @@
       ]
     },
     "32bit": {
-      "url": "http://download.cpuid.com/hwmonitor/hwmonitor_1.69.zip",
+      "url": "https://download.cpuid.com/hwmonitor/hwmonitor_1.69.zip",
       "hash": "496ef0ac85acbbb659b683b20603a8962ae6cb016f90dbe6adbec11a8ec41982",
       "bin": [
         [
@@ -41,10 +41,10 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "http://download.cpuid.com/hwmonitor/hwmonitor_$version.zip"
+        "url": "https://download.cpuid.com/hwmonitor/hwmonitor_$version.zip"
       },
       "32bit": {
-        "url": "http://download.cpuid.com/hwmonitor/hwmonitor_$version.zip"
+        "url": "https://download.cpuid.com/hwmonitor/hwmonitor_$version.zip"
       }
     }
   }
